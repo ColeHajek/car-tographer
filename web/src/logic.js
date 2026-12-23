@@ -79,3 +79,20 @@ export function withinLimits(o, F, monthly, otd) {
   if (F.minYear != null && o.vehicle.year != null && o.vehicle.year < F.minYear) return false;
   return true;
 }
+
+/**
+ * Where a quote the shopper added would land in the ranking ("≈#N"). The ranking puts offers anyone can get first,
+ * cheapest first, then offers with conditions (such as loyalty-only), cheapest first. A typed quote has no conditions,
+ * so it goes just before the first offer of the first group that costs more, and never after a conditional offer
+ * merely because that one is cheaper. The groups' boundary is where the monthly cost drops in rank order.
+ */
+export function rankIfAdded(offers, monthly, cost = (o) => o.true_cost.monthly_all_in) {
+  const ranked = offers.filter((o) => o.rank != null).sort((a, b) => a.rank - b.rank);
+  let prev = -Infinity;
+  for (const o of ranked) {
+    const c = cost(o);
+    if (c > monthly || c < prev) return o.rank;
+    prev = c;
+  }
+  return (ranked.at(-1)?.rank ?? 0) + 1;
+}

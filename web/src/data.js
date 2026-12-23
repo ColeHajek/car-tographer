@@ -1,4 +1,4 @@
-import { repriceOffer, dealersInArea } from './logic.js';
+import { repriceOffer, dealersInArea, rankIfAdded } from './logic.js';
 import { DEFAULT_ASSUMPTIONS } from '../../engine/rank/rank.mjs';
 
 import { rankOffers } from '../../engine/rank/rank.mjs';
@@ -159,7 +159,7 @@ function reprice() {
   }
   rankOffers(rec, { eligible_for: n.eligible_for || [], today: recordedOn(s, rec) });
   s._repriced = n;
-  for (const u of user) u._rankIf = 1 + rec.filter((o) => o.rank != null && trueMo(o) < trueMo(u)).length;
+  for (const u of user) u._rankIf = rankIfAdded(rec, trueMo(u), trueMo);
 }
 
 export { setData, applyPendingFilters, loadSearch, userLoyal, recordedOn, areaFilterFor, reprice };

@@ -123,6 +123,7 @@ function renderResults(detailId) {
     maxDueAll = Math.max(...dues, 0);
   const ranked = all.filter((o) => o.rank != null).length ? all.filter((o) => o.rank != null) : all.filter((o) => !isUser(o));
   const nUser = all.filter(isUser).length;
+  const nGoneShown = list.filter((o) => o.rank == null && !isUser(o)).length; // shown with "Show gone / stale", never ranked
   // "Best" only among offers this shopper can get: loyalty-only offers count only if they said they qualify
   const canGet = (o) => !o.flags?.loyalty_required || userLoyal();
   const shownRanked = list.filter((o) => o.rank != null && !isUser(o)); // the cards follow your limits and filters
@@ -184,7 +185,7 @@ function renderResults(detailId) {
   ${resultsHTML(list, best, s)}
   <div class="tiles d-only">
     <div class="tile"><div class="k">Best true monthly</div><div class="v">${usd(trueMo(best))}</div><div class="s">${esc(trimKey(best))} · ${esc(dealerOf(best).name)}</div></div>
-    <div class="tile"><div class="k">Median true monthly</div><div class="v">${usd(med)}</div><div class="s">across ${basePool.length} ${basePool === shownRanked ? 'offers shown' : 'ranked offers'}${nUser ? ' (your quotes not included)' : ''}</div></div>
+    <div class="tile"><div class="k">Median true monthly</div><div class="v">${usd(med)}</div><div class="s">across ${basePool.length} ${basePool === shownRanked ? 'ranked offers shown' : 'ranked offers'}${nUser ? ' (your quotes not included)' : ''}${nGoneShown ? ` · ${nGoneShown} gone or stale listed at the end, not counted` : ''}</div></div>
     <div class="tile"><div class="k">Above the advertised payment <span class="info" role="button" tabindex="0" aria-expanded="false" aria-label="What is this?" data-tip="On average, how much more per month you really pay than the advertised payment">?</span></div><div class="v">${avgHidden != null ? '+' + usd(avgHidden) : '–'}</div><div class="s">average gap, ad vs true</div></div>
     ${(() => {
       // If (nearly) every offer has a catch, "offers with a catch" says nothing; show the most common catch instead.

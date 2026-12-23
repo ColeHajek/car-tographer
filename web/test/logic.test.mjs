@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { repriceOffer, dealersInArea, scoreDemos, withinLimits } from '../src/logic.js';
+import { repriceOffer, dealersInArea, scoreDemos, withinLimits, rankIfAdded } from '../src/logic.js';
 import { makeGeo, validateArea } from '../../engine/lib/area.mjs';
 import { estimateTaxRate } from '../../engine/lib/intake-rules.mjs';
 
@@ -90,4 +90,23 @@ test('limits: purchases are capped by out the door, leases are not; odometer and
   assert.equal(withinLimits(used, { maxMiles: 60000 }, 400, 19800), false);
   assert.equal(withinLimits(used, { minYear: 2021 }, 400, 19800), false);
   assert.equal(withinLimits(used, { maxMiles: 70000, minYear: 2019 }, 400, 19800), true);
+});
+
+test('an added quote is placed by its true monthly cost, not behind cheaper loyalty-only offers', () => {
+  const o = (rank, m) => ({ rank, true_cost: { monthly_all_in: m } });
+  // #1-#10 anyone can get (up to $354), #11-#14 at $356, then loyalty-only offers that are cheaper
+  const list = [
+    ...Array.from({ length: 10 }, (_, i) => o(i + 1, 300 + i * 6)),
+    o(11, 356),
+    o(12, 356),
+    o(13, 356),
+    o(14, 356),
+    o(15, 290),
+    o(16, 320),
+  ];
+  assert.equal(rankIfAdded(list, 354), 11); // the live-test repro: $354 belongs before the $356 rows
+  assert.equal(rankIfAdded(list, 100), 1);
+  assert.equal(rankIfAdded(list, 999), 15); // after every unconditional offer, before the conditional group
+  assert.equal(rankIfAdded([...list, o(null, 1)], 354), 11); // unranked (gone) offers don't count
+  assert.equal(rankIfAdded([], 354), 1);
 });

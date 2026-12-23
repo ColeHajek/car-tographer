@@ -1,4 +1,5 @@
 import { filtered } from './offers.js';
+import { rankIfAdded as placeQuote } from './logic.js';
 import { DEFAULT_ASSUMPTIONS } from '../../engine/rank/rank.mjs';
 import { offerFromRow } from '../../engine/rank/rank.mjs';
 import { parseQuery } from '../../engine/lib/parse-rules.mjs';
@@ -31,14 +32,13 @@ function saveUserOffers(id, list) {
 const isUser = (o) => o.source === 'user_added' || o.verified?.status === 'user_added';
 function rankIfAdded(o) {
   const ranked = S.offers.filter((x) => x.rank != null && !isUser(x));
-  return { rank: 1 + ranked.filter((x) => trueMo(x) < trueMo(o)).length, of: ranked.length + 1 };
+  return { rank: placeQuote(ranked, trueMo(o), trueMo), of: ranked.length + 1 };
 }
 function mergeUserOffers() {
   if (!S.search) return;
   const mine = userOffersFor(S.search.id).filter((u) => !S.offers.some((o) => o.id === u.id));
   mine.forEach((u) => {
-    const r = rankIfAdded(u);
-    u._rankIf = u._rankIf || r.rank;
+    u._rankIf = rankIfAdded(u).rank; // always recomputed: a stored rank can be stale (or from an older rule)
   });
   S.offers.push(...mine);
 }

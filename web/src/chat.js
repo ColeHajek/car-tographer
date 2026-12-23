@@ -93,6 +93,13 @@ function addMsg(html, cls = '') {
   return d;
 }
 let chatCtx = null;
+// The hosted demo only has pre-written answers, so its placeholder is always one of them (never a question it refuses).
+// With the local engine your AI answers anything, so the general example stays.
+const PLACEHOLDER = chatIn.placeholder;
+const setPlaceholder = (q) =>
+  (chatIn.placeholder = S.api
+    ? PLACEHOLDER
+    : q || (S.search ? 'Run it locally to ask your own questions' : 'Open an example search to ask about it'));
 function chatRefresh() {
   const ctx = $('#chatCtx'),
     sugg = $('#chatSugg');
@@ -112,6 +119,7 @@ function chatRefresh() {
     return;
   }
   if (!S.search) {
+    setPlaceholder(null);
     ctx.textContent = 'No search yet';
     chatCtx = null;
     sugg.innerHTML = '<p class="hint" style="margin:0">Start a search, or open a recorded demo, to ask about its deals.</p>';
@@ -122,6 +130,7 @@ function chatRefresh() {
   chatCtx = S.search.id;
   S.chatHist = [];
   const ex = chatPool().slice(0, 4);
+  setPlaceholder(ex[0] && (ex[0].question || ex[0].q));
   sugg.innerHTML = ex.length
     ? ex.map((c) => `<button class="sugg" data-q="${esc(c.question || c.q)}">${esc(c.question || c.q)}</button>`).join('')
     : S.api

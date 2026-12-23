@@ -100,7 +100,7 @@ function renderHow(anchor) {
   view.innerHTML = `<div class="eyebrow">How it works</div><h1>A team of AI agents does the legwork</h1>
   <p class="lede">You run Car-tographer on your own computer with your own AI subscription. Nothing to code. Powered by Claude today (more models coming). The agents only read public dealer pages, slowly and politely, and respect each site's robots.txt rules.</p>
   <div class="pipeline">
-    <div class="pipe"><div class="ic">01 · FIND</div><h3>Find dealers</h3><p>List nearby dealerships that sell the cars you picked, or just the dealer sites you give it.</p></div>
+    <div class="pipe"><div class="ic">01 · SITES</div><h3>You pick the dealers</h3><p>Paste in the websites of the dealers you want searched. This release has no built-in dealer directory, so it only reads the sites you give it.</p></div>
     <div class="pipe"><div class="ic">02 · READ</div><h3>Read in parallel</h3><p>Several agents each take a dealer, open its specials page and read every offer. When prices are only in images, they read the images.</p></div>
     <div class="pipe"><div class="ic">03 · EXTRACT</div><h3>Pull out the fine print</h3><p>Fees, money down, loyalty rules, one-car-only deals and add-ons are turned into plain-English catches.</p></div>
     <div class="pipe"><div class="ic">04 · COST</div><h3>Work out the true cost</h3><p>Every dollar you would pay is turned into one level monthly payment with the same present value, so all offers are compared fairly.</p></div>

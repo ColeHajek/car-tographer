@@ -215,6 +215,8 @@ help.addEventListener('keydown', (e) => {
 });
 
 /* ---------------- global keys ---------------- */
+// ?, T, A and the G chords work on every page; the rest only in the search views below.
+const RESULT_VIEWS = /^#\/(results|offer|compare|run)(\/|$)/;
 let gPending = 0,
   lastTyped = 0;
 const keysOn = () => {
@@ -265,7 +267,6 @@ document.addEventListener('keydown', (e) => {
     typing = (t.matches?.('input,select,textarea') && !t.matches('input[type=checkbox], input[type=radio]')) || t.isContentEditable;
   if (typing || e.ctrlKey || e.metaKey || e.altKey || e.repeat || !pal.hidden) return;
   if (coarse.matches || Date.now() - lastTyped < 2500 || t.closest?.('.intake, .chat, #chat, .pk') || S.it?.busy) return;
-  if (e.key !== '?' && !/^#\/(results|offer|compare|run)\//.test(location.hash)) return; // single keys only in the results views
   if (e.key !== '?' && !keysOn()) return; // the user turned single-key shortcuts off
   const k = e.key.toLowerCase();
   if (gPending) {
@@ -302,6 +303,9 @@ document.addEventListener('keydown', (e) => {
     chatIn.focus();
     return;
   }
+  // Everything below acts on a search (skip the replay, compare, move through offers): only in those views.
+  // '#/results' with no id (the nav tab) counts too.
+  if (!RESULT_VIEWS.test(location.hash)) return;
   if (k === 's' && S.skip) {
     S.skip();
     return;

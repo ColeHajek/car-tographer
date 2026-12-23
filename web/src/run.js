@@ -214,10 +214,7 @@ function renderRun() {
         read++;
         offers += j.d.offers_found || 0;
       }
-      if (st === 'blocked') {
-        read++;
-        blocked++;
-      }
+      if (st === 'blocked') blocked++; // a blocked site was visited, not read (matches the results' 'N of M dealers read')
       if (st === 'travel' || st === 'reading') {
         lanes[j.a] = { j, st };
         busy++;

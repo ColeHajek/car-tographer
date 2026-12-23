@@ -786,6 +786,14 @@ async function intakeAnswer(ans, label) {
     });
     return redrawIntake(prevQ.chips?.length ? '.it-chips button' : '#itIn');
   }
+  // A typed correction to something else ("actually make it 12k miles") while a question is on screen: the rules
+  // mark that question asked anyway, so it would never come back. If it is still unanswered, ask it again
+  // (after the "Updated: …" notice). A typed "none" is an answer, so it is left alone.
+  if (typed && prevQ?.slot && JSON.stringify({ ...T.search, meta: null }) !== prevS && !Intake.isNoneAnswer(ans.text)) {
+    const asked = (T.search.meta?.asked || []).filter((k) => k !== prevQ.slot);
+    const probe = { ...T.search, meta: { ...T.search.meta, asked } };
+    if (Intake.missingSlots(probe).includes(prevQ.slot)) T.search = { ...probe, meta: { ...probe.meta, pending: prevQ.slot } };
+  }
   rulesNext();
   redrawIntake(focusTarget());
 }

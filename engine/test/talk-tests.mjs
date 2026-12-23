@@ -273,7 +273,7 @@ await t("FRESH2-3: mixed English/Spanish first message: third row, dealer financ
   const s1 = seedSearch(F23_A);
   assert.equal(s1.deal, "new"); assert.deepEqual(s1.vehicles.map((v) => v.model), ["Odyssey", "Sienna", "Pacifica"]);
   assert.ok(s1.must_haves.includes("third_row")); assert.equal(s1.financing.type, "dealer"); assert.equal(s1.budget.max_out_the_door, 45000);
-  assert.ok(turnNotices(s1).includes("I understand Spanish partly in this mode; for full Spanish, run Car-tographer with your AI."));
+  assert.ok(turnNotices(s1).includes("I understand Spanish partly in this mode; for full Spanish, run Car-tographer on your computer."));
   assert.notEqual(nextQuestion(s1)?.slot, "financing", "'Finance with dealer' is never asked again");
   const r = await turn(null, F23_A);
   assert.match(r.question?.text ?? r.message, /I understand Spanish partly/);

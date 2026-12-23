@@ -11,7 +11,7 @@
 
 - **Ranks by what you'd actually pay.** Money down, taxes, fees, registration and mileage penalties are folded into one comparable monthly number, and the catches are spelled out in plain English.
 - **Shows its work.** A live map and agent log show every dealer being read, and every offer links back to its source.
-- **Runs on your machine, with your AI.** It uses your own Claude plan through Claude Code (other providers are planned). The hosted demo replays three simulated example searches. All dealers and offers in this demo are fictional.
+- **Runs on your machine, on your own Claude plan.** It works through Claude Code (other providers are planned). The hosted demo replays three simulated example searches. All dealers and offers in this demo are fictional.
 
 | Describe what you want | Watch the agents work | Compare by true cost |
 |---|---|---|
@@ -37,7 +37,7 @@
 2. **Agents read dealer sites in parallel.** You paste in the dealer websites to search (this release has no built-in dealer directory). Several agents each take a batch and read the dealers' offer pages in a fresh, signed-out browser at a slow, polite pace, fine print included.
 3. **True monthly cost.** Plain, tested code computes the cost; the AI never does the math. It folds in money down, taxes, fees, registration and any mileage penalty, and accounts for the time value of money. That puts a "$199/mo with $4,999 down" ad and a "$279/mo with $0 down" ad on equal footing.
 4. **Ranked, with the catches in plain English.** "One car at this price." "Acquisition fee not in the advertised payment." Offers open to anyone rank first; offers with conditions follow unless you qualify.
-5. **Ask your AI about the results**, for example "Is the Sport worth $20 more than the LX?"
+5. **Chat about the results**, for example "Is the Sport worth $20 more than the LX?"
 6. **Add a quote you found elsewhere.** Paste it, upload it, or type the numbers. Car-tographer reads only what you give it and never contacts the source.
 
 **Two search modes.** *Thorough* (the default) has AI agents read each dealer's site page by page, each agent working through its own small batch of dealers. *Fast (beta)* has code pull out the offer text and makes one short model call per dealer. In two small real tests it found 26 of 30, then 18 of 18, of the offers thorough mode found, with every number matching. How much usage it saves depends on the site, so thorough stays the default.

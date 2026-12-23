@@ -1,7 +1,7 @@
 // A small Spanish lexicon for the rules-only intake (browser demo, or no model). Pure ES module.
 // It rewrites common car-shopping Spanish into the English the rules parser reads. It is partial on purpose: with a
-// model (the engine with your AI), any language is understood and the reply comes back in the user's language.
-export const SPANISH_NOTE = "I understand Spanish partly in this mode; for full Spanish, run Car-tographer with your AI.";
+// model (the engine on your computer), any language is understood and the reply comes back in the user's language.
+export const SPANISH_NOTE = "I understand Spanish partly in this mode; for full Spanish, run Car-tographer on your computer.";
 
 const ES_WORDS = /\b(financiar con|quiero|quisiera|busco|comprar|compra|arrendar|arrendamiento|nuev[oa]s?|usad[oa]s?|seminuev[oa]s?|tercera fila|millas|mensualidad|enganche|financiamiento|financiar|cerca de|tengo|tenemos|en casa|para cambiar|a cuenta|camioneta|coche|carro|menos de|al mes|por mes|pago mensual)\b/i;
 /** True when the text looks Spanish enough to translate. */

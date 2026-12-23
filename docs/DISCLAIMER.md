@@ -15,10 +15,10 @@ The fictional dealer names were invented for this demo and checked against real 
 **Your responsibility.** If you run Car-tographer yourself, you are responsible for how you use it. That includes:
 - following each website's terms of use and robots.txt;
 - following the law where you live;
-- following Anthropic's terms for your Claude account (or your AI provider's terms).
+- following Anthropic's terms for your Claude account (or the terms of the AI provider you run it with).
 
 Use it only for your own personal shopping research. Don't republish or sell what it collects, and stop using it on any site that blocks it or asks you to stop. See [RESPONSIBLE_USE.md](RESPONSIBLE_USE.md).
 
-**AI usage.** Car-tographer runs on your own computer, through your own AI account. With Claude, that means Anthropic's official Claude Code, signed in by you. Car-tographer never sees or handles your login. Usage counts against your own plan and is governed by your agreement with your provider.
+**AI usage.** Car-tographer runs on your own computer, through your own Claude plan (or the AI provider you run it with). With Claude, that means Anthropic's official Claude Code, signed in by you. Car-tographer never sees or handles your login. Usage counts against your own plan and is governed by your agreement with that provider.
 
 **Use at your own risk.** The software is provided "as is", without warranty of any kind, as stated in the [MIT License](../LICENSE). The authors are not liable for any loss or damage arising from its use.

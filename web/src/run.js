@@ -303,7 +303,7 @@ function renderRun() {
 
 /* ---------------- live run (local engine, Server-Sent Events) ---------------- */
 const isDemoId = (id) => S.searches.some((x) => x.id === id);
-const modeLabel = () => (S.apiMode === 'dry-run' ? 'Engine dry run · fictional data' : 'Local engine · your AI');
+const modeLabel = () => (S.apiMode === 'dry-run' ? 'Engine dry run · fictional data' : 'Local engine · live search');
 const laneName = (letter) => {
   const m = /^[A-Za-z]?(\d+)$/.exec(String(letter));
   return m ? `Agent ${m[1]}` : `Agent ${letter}`;
@@ -323,7 +323,7 @@ function renderLiveRun(id) {
     <div class="counter"><div class="k">Dealers read</div><div class="v" id="cDealers">0<small>/–</small></div></div>
     <div class="counter"><div class="k">Offers found</div><div class="v" id="cOffers">0</div></div>
     <div class="counter"><div class="k">Blocked <span class="info" role="button" tabindex="0" aria-expanded="false" aria-label="What is this?" data-tip="Sites that refused automated reading. Car-tographer skips them politely and never forces its way in.">?</span></div><div class="v" id="cBlocked">0</div></div>
-    <div class="counter"><div class="k">Plan usage (5 h) <span class="info" role="button" tabindex="0" aria-expanded="false" aria-label="What is this?" data-tip="How much of your AI plan's 5-hour allowance is used. The run stops itself at 90%.">?</span></div><div class="v" id="cUsage">–</div><div class="hint" id="cUsageNote"></div></div>
+    <div class="counter"><div class="k">Plan usage (5 h) <span class="info" role="button" tabindex="0" aria-expanded="false" aria-label="What is this?" data-tip="How much of your Claude plan's 5-hour allowance is used. The run stops itself at 90%.">?</span></div><div class="v" id="cUsage">–</div><div class="hint" id="cUsageNote"></div></div>
   </div>
   <div class="run-grid">
     <section class="panel" aria-label="Agent map">

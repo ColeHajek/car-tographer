@@ -94,7 +94,7 @@ function addMsg(html, cls = '') {
 }
 let chatCtx = null;
 // The hosted demo only has pre-written answers, so its placeholder is always one of them (never a question it refuses).
-// With the local engine your AI answers anything, so the general example stays.
+// With the local engine any question is answered, so the general example stays.
 const PLACEHOLDER = chatIn.placeholder;
 const setPlaceholder = (q) =>
   (chatIn.placeholder = S.api
@@ -107,7 +107,7 @@ function chatRefresh() {
     $('#chatNote').textContent =
       S.apiMode === 'dry-run'
         ? 'Engine dry run: answers come through the local engine (fictional data).'
-        : 'Local engine connected: your AI answers from this search.';
+        : 'Local engine connected: answers come from this search.';
   if (S.chatLive) {
     ctx.innerHTML = '<span class="dot-live"></span>Live run in progress';
     if (chatCtx !== 'live:' + S.chatLive) {
@@ -135,7 +135,7 @@ function chatRefresh() {
     ? ex.map((c) => `<button class="sugg" data-q="${esc(c.question || c.q)}">${esc(c.question || c.q)}</button>`).join('')
     : S.api
       ? ''
-      : '<p class="hint" style="margin:0">No pre-written questions for this search in the demo. Run Car-tographer locally to ask your AI anything.</p>';
+      : '<p class="hint" style="margin:0">No pre-written questions for this search in the demo. Run Car-tographer on your computer to ask anything.</p>';
   if (chatLog.children.length) addMsg(`<span class="faint">Now asking about: ${esc(S.search.title)}</span>`, 'sys');
 }
 $('#chatSugg').onclick = (e) => {
@@ -184,7 +184,7 @@ async function ask(q) {
       m.innerHTML =
         mdLite(j.answer) +
         ADVICE +
-        `<span class="src">${j.dry_run ? 'engine dry run' : `your AI${j.provider ? ` (${esc(j.provider)})` : ''}`}</span>`;
+        `<span class="src">${j.dry_run ? 'engine dry run' : `answered on your computer${j.provider ? ` (${esc(j.provider)})` : ''}`}</span>`;
       chatLog.scrollTop = chatLog.scrollHeight;
       return;
     } catch {
@@ -199,7 +199,7 @@ async function ask(q) {
   } catch {}
   m.innerHTML = b
     ? `${mdLite(b.answer || b.a)}${ADVICE}<span class="src">pre-written demo answer to: "${esc(b.question || b.q)}"${S.search?._repriced ? " · uses the example's numbers, before re-pricing for your answers" : ''}</span>`
-    : `The hosted demo only has pre-written answers, and this question isn't one of them. Run Car-tographer with your own AI to ask anything about your results.${chatPool().length ? ' Questions it can answer here are listed above.' : ''}<span class="src">demo</span>`;
+    : `The hosted demo only has pre-written answers, and this question isn't one of them. Run Car-tographer on your computer to ask anything about your results.${chatPool().length ? ' Questions it can answer here are listed above.' : ''}<span class="src">demo</span>`;
   chatLog.scrollTop = chatLog.scrollHeight;
 }
 $('#chatForm').onsubmit = (e) => {

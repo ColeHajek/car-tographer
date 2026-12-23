@@ -157,7 +157,7 @@ function openQuote(tab = 'type', prefill = null, note = '') {
       ${
         tab === 'paste'
           ? `<label class="hint" for="qText">Paste the listing or quote text you copied</label><textarea class="input" id="qText" rows="8" placeholder="e.g. 2026 Civic Sport lease $249/mo, $2,999 due at signing, 36 months, 10,000 mi/yr. Excludes tax, title, $650 acquisition fee…">${esc(S.qPaste || '')}</textarea>
-          <div class="row ask-go"><button class="btn primary" id="qRead">${S.api ? 'Read it with your AI' : 'Pull out the numbers'}</button><span class="hint">${S.api ? 'Your AI reads only this text.' : 'Hosted demo: no AI here, so I pick out the obvious numbers and you check them.'}</span></div>`
+          <div class="row ask-go"><button class="btn primary" id="qRead">${S.api ? 'Read it' : 'Pull out the numbers'}</button><span class="hint">${S.api ? 'Only this text is read.' : 'Hosted demo: no AI here, so I pick out the obvious numbers and you check them.'}</span></div>`
           : tab === 'file'
             ? `<label class="hint" for="qFile">${S.api ? 'A saved web page (.html), a PDF or a screenshot (PNG/JPG), up to 8 MB' : 'A saved web page (.html) or text file. PDFs and screenshots need the local engine.'}</label>
           <input type="file" class="input" id="qFile" accept="${S.api ? '.html,.htm,.txt,.pdf,.png,.jpg,.jpeg' : '.html,.htm,.txt'}"/>

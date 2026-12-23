@@ -45,7 +45,7 @@ const SLOT_LABEL = {
   agents: 'Agents',
 };
 const SCAN_MODES = {
-  thorough: ['Thorough', 'Reads each dealer like a person would; most complete; uses more of your AI plan.'],
+  thorough: ['Thorough', 'Reads each dealer like a person would; most complete; uses more of your Claude plan.'],
   fast: [
     'Fast (beta)',
     'Reads only the offer text; about 15× less AI usage in our tests, but may miss some offers such as national-offer carousels.',
@@ -66,7 +66,7 @@ const manyOk = () => nAgents() <= 4 || !!S.form?.agentsOk;
 function localControl(slot) {
   if (slot === 'max_dealers')
     return `<div class="seg sm" role="group" aria-label="Maximum dealers to read">${[5, 10, 20, 40].map((n) => `<button type="button" data-maxd="${n}" aria-pressed="${maxDealers() === n}">${n}</button>`).join('')}</div>
-    <span class="hint">${S.form?.pick?.n ? `${S.form.pick.n} picked on the map; the nearest ${dealerCount()} are read. ` : ''}The most dealers this search will read${S.est?.data?.dealers != null ? ` (the estimate finds ${S.est.data.dealers} in your area)` : ''}. Each dealer is one site visit by your AI.</span>`;
+    <span class="hint">${S.form?.pick?.n ? `${S.form.pick.n} picked on the map; the nearest ${dealerCount()} are read. ` : ''}The most dealers this search will read${S.est?.data?.dealers != null ? ` (the estimate finds ${S.est.data.dealers} in your area)` : ''}. Each dealer is one site visit.</span>`;
   const n = nAgents(),
     d = dealerCount(),
     each = Math.ceil(d / n);
@@ -102,8 +102,8 @@ function estimateHTML() {
   } else bar = '<p class="hint" style="margin:4px 0 0">% of your plan limit is shown after your first search.</p>';
   const plain =
     pl && pl.projected_high_pct != null
-      ? `Uses about <b>${rng(pl.projected_low_pct ?? pl.projected_high_pct, pl.projected_high_pct, (x) => Math.round(x))}%</b> of your AI plan's ${pl.window_hours || 5}-hour allowance`
-      : 'Your first search shows how much of your AI plan it uses';
+      ? `Uses about <b>${rng(pl.projected_low_pct ?? pl.projected_high_pct, pl.projected_high_pct, (x) => Math.round(x))}%</b> of your Claude plan's ${pl.window_hours || 5}-hour allowance`
+      : 'Your first search shows how much of your Claude plan it uses';
   const mins = d.minutes_est?.mid != null ? `, about ${(+d.minutes_est.mid).toFixed(0) || 1} min` : '';
   if (noSites())
     return `<div class="est" id="est" aria-live="polite"><p class="est-plain catch"><b>${esc(d.coverage?.message || 'No dealer websites here yet')}.</b> Add the dealer sites you want searched (Dealer sites → Edit).</p></div>`;
@@ -392,7 +392,7 @@ function fmtSlot(slot, value, s, row = null) {
   }
 }
 
-/* ---- slot editors (used by Edit on the summary card and by "Use the form") ---- */
+/* ---- slot editors (used by Edit on the summary card and by "Form") ---- */
 const opt = (v, label, cur) => `<option value="${esc(v)}" ${String(cur) === String(v) ? 'selected' : ''}>${esc(label)}</option>`;
 const chk = (name, v, label, on) =>
   `<label class="check"><input type="checkbox" data-f="${name}" value="${esc(v)}" ${on ? 'checked' : ''}/>${esc(label)}</label>`;
@@ -670,7 +670,7 @@ function noteSource(src) {
   if (src === 'llm') T.everLlm = true;
   if (T.everLlm && src !== 'llm' && !T.fellBack) {
     T.fellBack = true;
-    T.thread.push({ role: 'ai', text: "Your AI didn't answer this turn, so I'm using the built-in questions for now." });
+    T.thread.push({ role: 'ai', text: "The chat didn't get an answer this turn, so I'm using the built-in questions for now." });
   }
 }
 function setQuestion(q, msg = null) {
@@ -782,7 +782,7 @@ async function intakeAnswer(ans, label) {
     T.sel = [];
     T.thread.push({
       role: 'ai',
-      text: `I couldn't match "${String(ans.text).slice(0, 60)}" to an answer. ${prevQ.chips?.length ? 'Tap one of the choices below, or use simple words like the ones on them.' : 'Try simpler words.'} (The demo understands keywords; your own AI understands full sentences.)`,
+      text: `I couldn't match "${String(ans.text).slice(0, 60)}" to an answer. ${prevQ.chips?.length ? 'Tap one of the choices below, or use simple words like the ones on them.' : 'Try simpler words.'} (The demo understands keywords; run it on your computer and it understands full sentences.)`,
     });
     return redrawIntake(prevQ.chips?.length ? '.it-chips button' : '#itIn');
   }
@@ -820,8 +820,8 @@ function intakePanel() {
   return `<section class="panel intake" aria-labelledby="itH">
     <div class="panel-h"><h2 id="itH">What are you looking for?</h2>
       <div class="seg" role="group" aria-label="How to enter your search">
-        <button type="button" data-inmode="ask" aria-pressed="${askMode}">Ask the AI</button>
-        <button type="button" data-inmode="form" aria-pressed="${!askMode}">Use the form</button>
+        <button type="button" data-inmode="ask" aria-pressed="${askMode}">Chat</button>
+        <button type="button" data-inmode="form" aria-pressed="${!askMode}">Form</button>
       </div></div>
     <div class="panel-b">
     ${
@@ -843,7 +843,7 @@ function intakePanel() {
         <input id="itIn" autocomplete="off" placeholder="${ss ? (q ? 'Or type your answer…' : 'Add anything else…') : 'e.g. lease a sedan near 94103 under $350'}" ${T.busy ? 'readonly aria-busy="true"' : ''}/>
         <button type="submit" class="send" aria-label="Send">&#x203A;</button>
       </form>
-      ${!S.api && T.search && !T.nonCar ? '<p class="hint demo-kw">Demo mode understands simple keywords. Tap a choice above, or run Car-tographer with your own AI for full conversation.</p>' : ''}
+      ${!S.api && T.search && !T.nonCar ? '<p class="hint demo-kw">Demo mode understands simple keywords. Tap a choice above, or run Car-tographer on your computer to just type what you want.</p>' : ''}
       ${!T.thread.length ? `<div class="ask-sugg" aria-label="Example requests">${ASK_EXAMPLES.map((x) => `<button type="button" class="sugg" data-askex="${esc(x)}">${esc(x)}</button>`).join('')}</div>` : ''}
       ${ss && !T.nonCar ? summaryCard(ss) : ''}`
         : `<div class="it-form">${FORM_SLOTS(ss)
@@ -870,7 +870,7 @@ function intakePanel() {
               )}"`
         }>Search dealers &rarr;</button>
         <button type="button" class="btn" id="itReset">Start over</button>
-        <span class="hint" style="flex:1 1 200px">${!S.api ? 'Hosted demo: shows the closest example search. All dealers and offers in this demo are fictional.' : S.apiMode === 'dry-run' ? 'Engine dry run: the full flow with fictional data.' : 'Local engine: a real search with your AI. Time and usage are in the estimate above.'}</span></div>`
+        <span class="hint" style="flex:1 1 200px">${!S.api ? 'Hosted demo: shows the closest example search. All dealers and offers in this demo are fictional.' : S.apiMode === 'dry-run' ? 'Engine dry run: the full flow with fictional data.' : 'Local engine: a real search. Time and usage are in the estimate above.'}</span></div>`
           : T.thread.length
             ? '<div class="row ask-go"><button type="button" class="btn" id="itReset">Start over</button></div>'
             : ''
@@ -935,7 +935,7 @@ function summaryCard(s) {
     ],
     T = S.it;
   return `<div class="it-sum" aria-label="Search summary" tabindex="-1">
-    <div class="it-sum-h"><span>Your search</span><span class="ask-src" data-tip="${T.everLlm || T.source === 'llm' ? 'Your AI phrased the questions and read your answers' : 'A fixed list of questions; no AI is used for this part'}">${T.everLlm || T.source === 'llm' ? 'questions by your AI' : 'built-in questions'}</span></div>
+    <div class="it-sum-h"><span>Your search</span><span class="ask-src" data-tip="${T.everLlm || T.source === 'llm' ? 'The questions were written live from your answers' : 'A fixed list of questions; no AI is used for this part'}">${T.everLlm || T.source === 'llm' ? 'live questions' : 'built-in questions'}</span></div>
     ${rows
       .map(
         (r) => `<div class="it-row ${T.editing === r.slot ? 'open' : ''}" data-slot="${r.slot}">
@@ -1080,7 +1080,7 @@ function bindIntake() {
         redrawIntake(`[data-setdeal="${b.dataset.setdeal}"]`);
       }),
   );
-  // "Use the form": every editor writes straight into the search as you change it
+  // "Form": every editor writes straight into the search as you change it
   if (S.inputMode === 'form')
     $$('.it-form [data-ed]').forEach((ed) => {
       ed.addEventListener('change', () => {
@@ -1445,7 +1445,7 @@ function demoOfferHTML(T) {
   return `<div class="notice demo-offer" id="demoOffer" role="alert">
     <p><b>The hosted demo can't search live.</b> No example search matches <q>${esc(o.request)}</q>. Here's an example instead. It is not your search.</p>
     <div class="row"><button type="button" class="btn primary sm" data-demo-play="${esc(o.best)}">Watch: ${esc(t(o.best))}</button>${o.others.map((id) => `<button type="button" class="btn sm" data-demo-play="${esc(id)}">${esc(t(id))}</button>`).join('')}</div>
-    <p class="hint" style="margin:6px 0 0">To search <q>${esc(o.request)}</q> for real, <a href="#/how/install">run Car-tographer on your computer</a> with your own AI plan.</p></div>`;
+    <p class="hint" style="margin:6px 0 0">To search <q>${esc(o.request)}</q> for real, <a href="#/how/install">run Car-tographer on your computer</a> with your own Claude plan.</p></div>`;
 }
 const repriceNote = (s) => {
   const n = s._repriced;

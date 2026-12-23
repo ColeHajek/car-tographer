@@ -1623,7 +1623,7 @@ function renderSearch() {
       <h1 id="heroH">Find the real cost<br/><span class="glow">of a car deal</span></h1>
       <p class="lede">AI agents read local dealers' offers, fine print included, and rank them by what you'd <em>actually</em> pay each month.</p>
       ${!S.api ? manifesto() : ''}
-      <div class="row hero-cta"><button class="btn primary lg" id="tryDemo">${S.api ? 'Start a search' : 'Try the demo'} &rarr;</button><a class="btn lg" href="#/how/install">How it works</a></div>
+      <div class="row hero-cta"><button class="btn primary lg" id="tryDemo">${S.api ? 'Start a search' : 'Try the demo'} &rarr;</button><a class="btn lg d-only" href="#/how/install">How it works</a><small class="m-only m-cta-note">${S.api ? 'Replays an example first · fictional dealers' : 'Replays an example search · fictional dealers'}</small></div>
       <ul class="tech" aria-label="What it does">${['Agents read in parallel', 'Reads the fine print', 'True monthly cost', 'Runs on your computer', 'No tracking'].map((t) => `<li>${t}</li>`).join('')}</ul>
       ${AUTHOR_LINKS.length ? `<p class="author-links">${AUTHOR_LINKS.map((l) => `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(' · ')}</p>` : ''}
     </div>

@@ -28,6 +28,8 @@
     <a href="#/how" data-nav="how">How it works</a>
   </nav>
   <div class="top-actions">
+    <button class="icon-btn m-hdr" id="mAsk" aria-label="Ask about these deals (chat)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></svg></button>
+    <a class="icon-btn m-hdr" href="#/how" aria-label="How it works"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.2v.1"/></svg></a>
     <button class="kbd-btn" id="openPalette" data-tip="Command palette: jump anywhere, open any offer">
       <span>Search commands</span><kbd>Ctrl</kbd><kbd>K</kbd>
     </button>
@@ -64,6 +66,12 @@
   </div>
 </aside>
 </div>
+<nav class="m-tabs" id="mTabs" aria-label="Sections">
+  <a href="#/search" data-tab="search"><svg class="m-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Search</a>
+  <a href="#/run" data-tab="run"><svg class="m-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>Run</a>
+  <a href="#/results" data-tab="results"><svg class="m-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r=".8"/><circle cx="4" cy="12" r=".8"/><circle cx="4" cy="18" r=".8"/></svg>Results</a>
+  <a href="#/compare" data-tab="compare"><span class="m-badge-wrap"><svg class="m-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg><span class="m-cnt" id="mSavedCnt" aria-hidden="true" hidden></span></span>Saved</a>
+</nav>
 
 <div class="overlay" id="palette" hidden>
   <div class="palette" role="dialog" aria-modal="true" aria-label="Command palette">

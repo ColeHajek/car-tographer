@@ -2,6 +2,7 @@ import { $, $$, BD_KEYS, KEY, S, esc, usd } from './util.js';
 import { advertised, dealerOf, hidden, term, trimKey, trueMo, usd2, verifiedBadge } from './offers.js';
 import { renderSearch } from './intake.js';
 import { view } from './shell.js';
+import { compareHTML, syncSaved } from './mobile.js';
 
 /* ---------------- compare ---------------- */
 function saveCompare() {
@@ -19,6 +20,7 @@ function updateCompareCount() {
     t.hidden = !S.compare.length;
     t.textContent = `Compare (${S.compare.length})`;
   }
+  syncSaved();
 }
 function toggleCompare(id) {
   const i = S.compare.indexOf(id);
@@ -80,7 +82,7 @@ function renderCompare() {
     )
       .sort((a, b) => trueMo(a) - trueMo(b))
       .slice(0, 3);
-    view.innerHTML = `<div class="eyebrow">05 · Compare</div><h1>Compare offers side by side</h1><p class="lede">Pick 2 to 4 offers with the checkbox in the results table (or press <kbd>X</kbd> on a row). Handy for "is the higher trim worth +$20 a month?"</p>
+    view.innerHTML = `<div class="eyebrow">05 · Compare</div><h1>Compare offers side by side</h1><p class="lede"><span class="d-only">Pick 2 to 4 offers with the checkbox in the results table (or press <kbd>X</kbd> on a row).</span><span class="m-only">Tap Save on 2 to 4 offers in Results; they collect here under Saved.</span> Handy for "is the higher trim worth +$20 a month?"</p>
       <div class="row" style="justify-content:flex-start;gap:8px"><a class="btn" href="#/results/${s.id}">&larr; Back to results</a>${suggest.length > 1 ? `<button class="btn primary" id="sugg">Compare the cheapest ${suggest.length} trims</button>` : ''}</div>`;
     if ($('#sugg'))
       $('#sugg').onclick = () => {
@@ -97,16 +99,18 @@ function renderCompare() {
   const cheapest = offers.find((o) => trueMo(o) === minT);
   const myMiles = s._repriced?.miles_per_year || s.assumptions?.miles_per_year || null;
   const milesDiffer = offers.some((o) => o.mode === 'lease' && o.price.miles_per_year && myMiles && o.price.miles_per_year !== myMiles);
-  view.innerHTML = `<div class="eyebrow">05 · Compare</div><h1>Side by side</h1>
-  <p class="lede">Cheapest here: <b>${esc(trimKey(cheapest))}</b> at ${esc(dealerOf(cheapest).name)}. ${offers
+  const verdict = `Cheapest here: <b>${esc(trimKey(cheapest))}</b> at ${esc(dealerOf(cheapest).name)}. ${offers
     .filter((o) => o !== cheapest)
     .map(
       (o) =>
         `The ${esc(trimKey(o))} at ${esc(dealerOf(o).name)} costs <b>${usd(trueMo(o) - minT)}/mo more</b> all-in${adGap(o, cheapest)}.`,
     )
-    .join(' ')}</p>
+    .join(' ')}`;
+  view.innerHTML = `<div class="eyebrow">05 · Compare</div><h1>Side by side</h1>
+  <p class="lede d-only">${verdict}</p>
+  ${compareHTML(offers, s, minT, verdict)}
   ${milesDiffer ? `<div class="notice" role="note">These leases allow different yearly miles. The comparison is priced for your ${myMiles.toLocaleString()} mi/yr${s._repriced ? ' (re-priced from the example)' : ''}, so a lower allowance includes the expected overage.</div>` : ''}
-  <section class="panel"><div class="tbl-wrap"><table class="cmp-table">
+  <section class="panel d-only"><div class="tbl-wrap"><table class="cmp-table">
     <thead><tr><th scope="row"></th>${offers.map((o) => `<th scope="col"><div style="font-size:15px">${esc(o.vehicle.model)} ${esc(o.vehicle.trim)}</div><div class="faint" style="font-weight:400">${o.vehicle.year ?? ''} · ${esc(dealerOf(o).name)}</div><div class="row" style="gap:6px;margin-top:6px;justify-content:flex-start"><a class="btn sm" href="#/offer/${s.id}/${o.id}">Details</a><button class="btn ghost sm" data-rm="${o.id}" aria-label="Remove ${esc(trimKey(o))} from compare">Remove</button></div></th>`).join('')}</tr></thead>
     <tbody>
       ${row('True $/month', (o) => `<span class="mono ${trueMo(o) === minT ? 'best' : ''}" style="font-size:20px">${usd(trueMo(o))}</span> ${trueMo(o) === minT ? '<span class="badge good">cheapest</span>' : `<span class="delta up">+${usd(trueMo(o) - minT)}</span>`}`, 'One level monthly payment with the same present value as everything you pay (5% a year)')}

@@ -19,6 +19,7 @@ import {
 import { isUser, removeUserOffer } from './quote.js';
 import { setTitle } from './shell.js';
 import { bdBar, toggleCompare } from './compare.js';
+import { bindSheet, detailActsHTML, detailCatchesHTML, detailTopHTML, isPhone } from './mobile.js';
 
 import { renderResults } from './results.js';
 
@@ -35,14 +36,16 @@ function openDetail(id) {
   const months = term(o);
   host.innerHTML = `<div class="drawer-bg" id="dBg"></div>
   <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+    <button type="button" class="m-grab m-only" aria-expanded="true" aria-label="Collapse offer detail"><i></i></button>
     <div class="drawer-h">
       <div style="flex:1"><div class="eyebrow">04 · Offer detail · ${isUser(o) ? `added by you · ≈#${o._rankIf ?? '?'} if it were in the list` : o.rank != null ? 'rank #' + o.rank : 'not ranked (gone or stale)'}</div><h2 id="dTitle" style="font-size:20px;margin:0">${esc(vName(o))} ${esc(o.vehicle.trim)}</h2>
       <div class="muted">${esc(d.name)} · ${esc(d.city)} · ${esc(MODES[o.mode] || o.mode)}${o.vehicle.vin ? ` · <span class="mono" data-tip="Vehicle ID number (fictional)">${esc(o.vehicle.vin)}</span>` : ''}</div></div>
-      <button class="btn sm" id="dCmp" aria-pressed="${S.compare.includes(o.id)}">${S.compare.includes(o.id) ? '✓ In compare' : '+ Compare'}</button>
+      <button class="btn sm d-only" id="dCmp" aria-pressed="${S.compare.includes(o.id)}">${S.compare.includes(o.id) ? '✓ In compare' : '+ Compare'}</button>
       <button class="icon-btn" id="dClose" aria-label="Close detail (Esc)">&times;</button>
     </div>
     <div class="drawer-b">
-      <div class="vs">
+      ${detailTopHTML(o)}
+      <div class="vs d-only">
         ${
           o.mode === 'lease'
             ? `<div class="box"><div class="hint">Advertised</div><div class="big">${a != null ? usd(a) : '–'}</div><div class="hint">per month · ${usd(o.price.due_at_signing)} ${gl('due at signing')}</div></div>
@@ -65,8 +68,9 @@ function openDetail(id) {
         ${o.mode === 'lease' && firstPay(o) ? `<p class="hint catch" style="margin:8px 0 0">${firstPay(o)}</p>` : ''}
         <p class="hint" style="margin:8px 0 0">${o.mode === 'lease' ? 'Lease: true monthly cost is the level monthly payment, paid at the start of each month at 5% a year, that has the same present value as everything you pay over the term.' : `Purchase: true monthly cost is the level monthly payment, paid at the start of each month at 5% a year, that has the same present value as everything you pay (price, tax, fees, registration, loan interest) over ${OWN_MONTHS} months of ownership, whatever the loan term, so cash and financed purchases compare fairly. Resale value is not subtracted yet.`}</p>
       </section>
-      <section><h3>Catches, in plain English</h3>${o.catches?.length ? `<ul class="catch-list">${o.catches.map((c) => `<li><span class="ic" aria-hidden="true">!</span><span>${glossify(c)}</span></li>`).join('')}</ul>` : '<p class="muted">No catches found in the fine print.</p>'}
+      <section><h3>Catches, in plain English</h3>${detailCatchesHTML(o)}${o.catches?.length ? `<ul class="catch-list d-only">${o.catches.map((c) => `<li><span class="ic" aria-hidden="true">!</span><span>${glossify(c)}</span></li>`).join('')}</ul>` : '<p class="muted">No catches found in the fine print.</p>'}
         <div class="badges" style="margin-top:8px">${badgesFor(o)}</div></section>
+      ${detailActsHTML(o)}
       ${o.mode === 'used' ? '<div class="notice" role="note"><b>History, title and warranty not checked.</b> Ask the dealer for a vehicle history report and what warranty is left before you buy.</div>' : ''}
       <section><h3>Fine print</h3><div class="fine">${glossify(o.fine_print || 'None published.')}</div></section>
       <section><h3>Offer facts</h3><dl class="kv">
@@ -92,7 +96,11 @@ function openDetail(id) {
     setTitle('results');
     history.replaceState({ keep: 1 }, '', `#/results/${S.search.id}`);
     $$('.nav a').forEach((x) => x.classList.toggle('on', x.dataset.nav === 'results'));
-    (document.querySelector(`tr[data-id="${o.id}"] .row-link`) || prevFocus)?.focus?.();
+    (
+      (isPhone() && document.querySelector(`.m-res [data-mopen="${o.id}"]`)) ||
+      document.querySelector(`tr[data-id="${o.id}"] .row-link`) ||
+      prevFocus
+    )?.focus?.();
   };
   $('#dClose').onclick = close;
   $('#dBg').onclick = close;
@@ -117,6 +125,7 @@ function openDetail(id) {
       f[0].focus();
     }
   });
+  bindSheet(dr);
   $('#dClose').focus();
 }
 

@@ -7,6 +7,7 @@ import { loadSearch } from './data.js';
 import { renderSearch } from './intake.js';
 import { renderResults } from './results.js';
 import { renderDisclaimer, renderHow } from './pages.js';
+import { syncTabs } from './mobile.js';
 
 /* ---------------- tooltip ---------------- */
 const tip = $('#tip');
@@ -101,6 +102,7 @@ async function route() {
   const [, page = 'search', a, b] = location.hash.replace(/^#\/?/, '#/').split('/');
   $$('.nav a').forEach((x) => x.classList.toggle('on', x.dataset.nav === page || (page === 'offer' && x.dataset.nav === 'results')));
   chatDefaultFor(page);
+  syncTabs(page);
   if (['run', 'results', 'offer'].includes(page)) {
     try {
       await loadMaps();
@@ -146,6 +148,7 @@ async function route() {
   routedOnce = true;
   if (page !== 'offer' && !(page === 'results' && history.state?.keep)) scrollTo(0, 0);
   updateCompareCount();
+  syncTabs(page);
   chatRefresh();
 }
 addEventListener('hashchange', route);

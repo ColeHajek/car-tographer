@@ -24,6 +24,7 @@ import { go, view } from './shell.js';
 import { userLoyal } from './data.js';
 import { renderTray, toggleCompare } from './compare.js';
 import { openDetail } from './detail.js';
+import { bindMobileResults, resultsHTML } from './mobile.js';
 
 /* ---------------- results ---------------- */
 // How many offers the budget filters alone hide (everything else unchanged)
@@ -180,7 +181,8 @@ function renderResults(detailId) {
     <button class="btn sm" id="addQuote" data-tip="Found a deal yourself? Add its numbers and see how it ranks. Car-tographer never visits that site.">+ Add a quote you found</button>
     <div class="row" style="flex:0 0 auto" ${s._live ? 'hidden' : ''}><a class="btn sm" href="#/run/${esc(s.id)}">&#9654; Replay run</a><select class="input" id="pickSearch" aria-label="Switch demo search" style="width:auto">${S.searches.map((x) => `<option value="${esc(x.id)}" ${x.id === s.id ? 'selected' : ''}>${esc(x.title)} (${dataInfo(x).tag})</option>`).join('')}</select></div>
   </div>
-  <div class="tiles">
+  ${resultsHTML(list, best, s)}
+  <div class="tiles d-only">
     <div class="tile"><div class="k">Best true monthly</div><div class="v">${usd(trueMo(best))}</div><div class="s">${esc(trimKey(best))} · ${esc(dealerOf(best).name)}</div></div>
     <div class="tile"><div class="k">Median true monthly</div><div class="v">${usd(med)}</div><div class="s">across ${basePool.length} ${basePool === shownRanked ? 'offers shown' : 'ranked offers'}${nUser ? ' (your quotes not included)' : ''}</div></div>
     <div class="tile"><div class="k">Above the advertised payment <span class="info" role="button" tabindex="0" aria-expanded="false" aria-label="What is this?" data-tip="On average, how much more per month you really pay than the advertised payment">?</span></div><div class="v">${avgHidden != null ? '+' + usd(avgHidden) : '–'}</div><div class="s">average gap, ad vs true</div></div>
@@ -195,11 +197,11 @@ function renderResults(detailId) {
       return `<div class="tile"><div class="k">Most common catch</div><div class="v">${n}<small class="faint" style="font-size:13px"> of ${ranked.length}</small></div><div class="s" data-tip="${esc(top)}">${esc(top.length > 60 ? top.slice(0, 58) + '…' : top)}</div></div>`;
     })()}
   </div>
-  <h3>Best deal per trim</h3>
-  <div class="trims" role="list">${bestPerTrim.map((o) => `<button class="trim-card" role="listitem" data-open="${o.id}"><div class="n">${esc(trimKey(o))}</div><div class="p">${usd(trueMo(o))}<span class="faint" style="font-size:12px">/mo true</span></div><div class="d">${advertised(o) != null ? `ad ${usd(advertised(o))}/mo · ` : ''}${esc(dealerOf(o).name)}</div></button>`).join('')}</div>
+  <h3 class="d-only">Best deal per trim</h3>
+  <div class="trims d-only" role="list">${bestPerTrim.map((o) => `<button class="trim-card" role="listitem" data-open="${o.id}"><div class="n">${esc(trimKey(o))}</div><div class="p">${usd(trueMo(o))}<span class="faint" style="font-size:12px">/mo true</span></div><div class="d">${advertised(o) != null ? `ad ${usd(advertised(o))}/mo · ` : ''}${esc(dealerOf(o).name)}</div></button>`).join('')}</div>
   <div class="res-grid">
-    <aside class="panel filters" aria-label="Filters">
-      <a class="skip-in" href="#tbl" id="skipOffers">Skip to offers</a><div class="panel-h"><h3>Filters</h3><button class="btn ghost sm" id="clearF" data-tip="Clears these filters. Your own limits stay.">Reset</button>${Object.keys(LIMITS).some((k) => F[k] != null) || (F.inArea !== false && S.areaInside?.id === s.id) ? '<button class="btn ghost sm" id="clearLimits">Clear my limits</button>' : ''}</div>
+    <div class="m-shade" id="mFiltShade" hidden></div><aside class="panel filters" id="filtersPanel" aria-label="Filters">
+      <a class="skip-in" href="#tbl" id="skipOffers">Skip to offers</a><div class="m-grab-row m-only"><button type="button" class="m-btn m-done" id="mFiltClose">Done</button></div><div class="panel-h"><h3>Filters</h3><button class="btn ghost sm" id="clearF" data-tip="Clears these filters. Your own limits stay.">Reset</button>${Object.keys(LIMITS).some((k) => F[k] != null) || (F.inArea !== false && S.areaInside?.id === s.id) ? '<button class="btn ghost sm" id="clearLimits">Clear my limits</button>' : ''}</div>
       <div class="panel-b">
         <div class="field"><label for="fq">Search <kbd>/</kbd></label><input class="input" id="fq" placeholder="trim, dealer, city…" value="${esc(F.q)}" /></div>
         <div class="field"><span class="lbl">Model</span>${models.map((m) => `<label class="check"><input type="checkbox" data-model="${esc(m)}" ${F.models.has(m) ? 'checked' : ''}/>${esc(m)} <span class="faint">${all.filter((o) => model(o) === m).length}</span></label>`).join('')}</div>
@@ -217,7 +219,7 @@ function renderResults(detailId) {
         ${F.dealer ? `<div class="field"><span class="lbl">Dealer</span><span class="chip">${esc(S.dealerById[F.dealer]?.name)}<button id="clrDealer" aria-label="Clear dealer filter">&times;</button></span></div>` : ''}
       </div>
     </aside>
-    <section class="panel" aria-label="Ranked offers">
+    <section class="panel d-only" aria-label="Ranked offers">
       <div class="res-tools"><a class="btn sm" href="#resMap" id="skipMap">Skip to map</a><a class="btn sm primary cmp-top" id="cmpTop" href="#/compare/${esc(s.id)}" ${S.compare.length ? '' : 'hidden'}>Compare (${S.compare.length})</a></div>
       <div class="panel-h"><h3>${list.length} offer${list.length === 1 ? '' : 's'}${bh ? ` <span class="faint" style="text-transform:none;letter-spacing:0;font-weight:400">(over your limits: ${bh} hidden · <button type="button" class="linkish" data-show-budget>show</button>)${ah ? ` <span class="faint" style="text-transform:none;letter-spacing:0;font-weight:400">(${ah} outside your area hidden · <button type="button" class="linkish" data-show-area>show</button>)</span>` : ''}</span>` : ''}${!F.showGone && all.some((o) => o.rank == null && !isUser(o)) ? ` <span class="faint" style="text-transform:none;letter-spacing:0;font-weight:400" data-tip="Offers that were gone or could not be confirmed are hidden; tick 'Show gone / stale' to see them">(${all.filter((o) => o.rank == null && !isUser(o)).length} gone or stale hidden)</span>` : ''} <span class="faint" style="text-transform:none;letter-spacing:0;font-weight:400">· <kbd>J</kbd><kbd>K</kbd> move · <kbd>Enter</kbd> open · <kbd>X</kbd> compare</span></h3>
         <div class="legend hide-sm"><span><svg width="26" height="10" aria-hidden="true"><rect y="2" width="26" height="6" rx="3" fill="var(--bar-muted)"/></svg> true cost</span><span><svg width="8" height="12" aria-hidden="true"><rect x="3" width="2" height="12" fill="var(--text)"/></svg> advertised</span></div></div>
@@ -265,6 +267,8 @@ function renderResults(detailId) {
   </div>
   <div id="drawerHost"></div>`;
   bindResults(list);
+  S.rerender = renderResults;
+  bindMobileResults();
   renderTray();
   if (detailId) openDetail(detailId);
 }

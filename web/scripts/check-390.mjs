@@ -42,7 +42,7 @@ for (const mobile of [false, true]) {
             r.width &&
             r.right > W + 1 &&
             getComputedStyle(e).position !== 'fixed' &&
-            !e.closest('.nav, .leaflet-container, .trims, .tbl-wrap pre, .install-steps pre, #chat, .tray')
+            !e.closest('.nav, .leaflet-container, .trims, .m-swipe, .tbl-wrap pre, .install-steps pre, #chat, .tray')
           );
         })
         .slice(0, 4)

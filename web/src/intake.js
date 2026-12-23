@@ -1605,6 +1605,13 @@ function runDate(id) {
     minute: '2-digit',
   });
 }
+// The author's note and the demo disclosure (hosted demo only). Opinion; names no dealer and no person.
+const manifesto = () => `<section class="manifesto" aria-labelledby="whyH">
+        <div class="mf-label" id="whyH">// why this exists</div>
+        <p class="mf-text">i HATE dealerships. they rely on people not knowing there's a better deal down the street, then they wrap things in hidden fees. their sites are a maze of widgets and fine print that normal scrapers can't make sense of. so i built a tool that uses an llm to read dealer sites for deals, checks the fine print, and gives you the info they hope you don't have.</p>
+        <p class="mf-sig">— the author</p>
+      </section>
+      <p class="mf-note">Demo build. Every dealer, price and offer on this site is fictional. Parts of the full tool (the real dealer directory and a dataset built from real advertised prices) are withheld from this public version for legal reasons.</p>`;
 function renderSearch() {
   const s0 = S.searches[0] || {};
   S.form ||= { agents: 4 };
@@ -1615,6 +1622,7 @@ function renderSearch() {
       <div class="eyebrow">Car-tographer · maps car deals by true cost</div>
       <h1 id="heroH">Find the real cost<br/><span class="glow">of a car deal</span></h1>
       <p class="lede">AI agents read local dealers' offers, fine print included, and rank them by what you'd <em>actually</em> pay each month.</p>
+      ${!S.api ? manifesto() : ''}
       <div class="row hero-cta"><button class="btn primary lg" id="tryDemo">${S.api ? 'Start a search' : 'Try the demo'} &rarr;</button><a class="btn lg" href="#/how/install">How it works</a></div>
       <ul class="tech" aria-label="What it does">${['Agents read in parallel', 'Reads the fine print', 'True monthly cost', 'Runs on your computer', 'No tracking'].map((t) => `<li>${t}</li>`).join('')}</ul>
       ${AUTHOR_LINKS.length ? `<p class="author-links">${AUTHOR_LINKS.map((l) => `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(' · ')}</p>` : ''}

@@ -21,11 +21,13 @@
 
 ## Why I built this
 
-A car ad says "$199/mo". Then the fine print adds money due at signing, an acquisition fee, a doc fee, sales tax, registration, a mileage cap and sometimes a loyalty requirement. Working out the real monthly cost means reading dozens of dealer sites one by one.
+`// why this exists`
 
-Dealers and lenders do this math every day. Most shoppers do it once every few years, by hand, under time pressure. That **information asymmetry** makes the market worse for everyone: when it's hard to compare honestly, the honest offer doesn't win. I wanted a tool that does the tedious reading and the math, shows its work, and lets the shopper decide.
+> i HATE dealerships. they rely on people not knowing there's a better deal down the street, then they wrap things in hidden fees. their sites are a maze of widgets and fine print that normal scrapers can't make sense of. so i built a tool that uses an llm to read dealer sites for deals, checks the fine print, and gives you the info they hope you don't have.
+>
+> — the author
 
-To show the idea, the demo's **simulated** Bay Area lease example (fictional dealers and prices, not real market data) has 248 ranked lease offers whose true monthly cost runs $94–$334 above the advertised payment, with a median of about $181 a month.
+<sub>Demo build. Every dealer, price and offer on this site is fictional. Parts of the full tool (the real dealer directory and a dataset built from real advertised prices) are withheld from this public version for legal reasons.</sub>
 
 ---
 

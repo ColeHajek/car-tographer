@@ -28,7 +28,8 @@ export const okCoord = (d) => isFinite(d?.lat) && isFinite(d?.lng);
 let tilesOk = null;
 
 export function baseMap(el, opts = {}) {
-  const map = L.map(el, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, zoomSnap: 0.25, ...opts });
+  // maxZoom: the cluster plugin throws without one when no tile layer sets it (tiles blocked -> outline basemap)
+  const map = L.map(el, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, zoomSnap: 0.25, maxZoom: 18, ...opts });
   map.attributionControl.setPrefix(false);
   if (tilesOk === false) {
     outlineBase(map);

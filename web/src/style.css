@@ -3923,3 +3923,37 @@ body.has-tray #view {
     0 0 3px var(--map-bg),
     0 0 3px var(--map-bg);
 }
+
+/* home: the author's note (hosted demo), terminal feel with the accent */
+.manifesto {
+  margin: 0 0 8px;
+  padding: 12px 14px;
+  max-width: 70ch;
+  background: var(--map-bg);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace;
+}
+.mf-label {
+  color: var(--accent);
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+.mf-text {
+  margin: 0;
+  color: var(--text);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+.mf-sig {
+  margin: 6px 0 0;
+  color: var(--accent);
+  font-size: 12.5px;
+}
+.mf-note {
+  margin: 0 0 16px;
+  max-width: 70ch;
+  color: var(--text-2);
+  font-size: 12px;
+}

@@ -25,7 +25,7 @@ const STATES = { AL: "alabama", AK: "alaska", AZ: "arizona", AR: "arkansas", CA:
 const STATE_BY_NAME = Object.fromEntries(Object.entries(STATES).map(([k, v]) => [v, k]));
 const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
 
-/** Build lookups from the raw data files (places.json, counties.json, zip-county.json, directory/zcta.json, regions.json). */
+/** Build lookups from the raw data files (places.json, counties.json, zip-county.json, zcta.json, regions.json; all in engine/geo). */
 export function makeGeo({ places = {}, counties = {}, zipCounty = {}, zcta = {}, regions = {} } = {}) {
   const placeByName = new Map();
   for (const [st, list] of Object.entries(places)) for (const [name, lat, lng, aland, pop = null] of list) {

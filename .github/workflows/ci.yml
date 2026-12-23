@@ -29,7 +29,7 @@ jobs:
           npm run lint
           npm run format:check
           npm test
-      - name: Validate the dealer directory
+      - name: No dealer directory or real-data example in this release
         run: |
-          node directory/tools/validate.mjs
-          node directory/tools/test.mjs
+          test ! -e directory/dealers.json && test ! -e directory/osm && test ! -e demo-data/offers-lease-civic-accord-ca.json
+          node -e "const s=require('./demo-data/searches.json'); const bad=s.filter(x=>x.data_note?.kind!=='fictional'); if(bad.length){console.error('non-fictional demo searches:',bad.map(x=>x.id)); process.exit(1)}"

@@ -6,29 +6,19 @@ import { isUser } from './quote.js';
 import { userLoyal } from './data.js';
 
 /* ---------------- where a demo search's numbers come from (searches.json data_note) ----------------
-   data_note may be a string ("Real, anonymized lease numbers…") or an object {kind: "real"|"fictional", text}. */
+   data_note may be a string or an object {kind, text}. Every demo search in this release is simulated (fictional). */
 function dataInfo(s) {
   const n = s?.data_note;
   const text = typeof n === 'string' ? n : n?.text || '';
-  const kind =
-    typeof n === 'object' && n?.kind ? n.kind : /\breal\b/i.test(text) && !/\bfully fictional\b/i.test(text) ? 'real' : 'fictional';
-  return kind === 'real'
-    ? {
-        real: true,
-        text,
-        tag: 'Real numbers, fictional dealers',
-        long: 'Example built from real advertised numbers, with fictional dealer names',
-        tip: 'An example built from real advertised offers. Dealer names and locations are fictional, and it was not a live run of the tool.',
-      }
-    : {
-        real: false,
-        text,
-        tag: 'Simulated example',
-        long: 'Simulated example (fictional dealers and prices)',
-        tip: 'A simulated example: the dealers, prices and fine print are invented to show how Car-tographer works. It was not a real run.',
-      };
+  return {
+    real: false,
+    text,
+    tag: 'Simulated example',
+    long: 'Simulated example (fictional dealers and prices)',
+    tip: 'A simulated example: the dealers, prices and fine print are invented to show how Car-tographer works. It was not a real run.',
+  };
 }
-// the full honesty label (simulated vs built from real ads)
+// the full honesty label (every demo search is simulated)
 const dataLong = (s) => dataInfo(s).long || dataInfo(s).tag;
 const dataTag = (s) => {
   const d = dataInfo(s);

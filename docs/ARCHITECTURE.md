@@ -4,10 +4,9 @@ How the system is built, what's tested, and what isn't yet. The HTTP API is docu
 
 ## Real-world runs
 
-**In short:** this engine has been tested on real dealer sites in small runs only (up to 3 dealers per search; about 35 searches against real dealer sites during development and testing). The demo's fictional searches are generated (simulated). Its one "real" search is anonymized data from a hand-run collection made before this engine existed.
+**In short:** this engine has been tested on real dealer sites in small runs only (up to 3 dealers per search; about 35 searches against real dealer sites during development and testing). The demo's searches are all generated (simulated): all dealers and offers in the demo are fictional.
 
-- **Where the method came from (before this engine).** The approach was first run by hand with Claude agents, outside this engine, on a real lease search: 127 California Honda dealer sites, 8 parallel agents, about 15 minutes, about 830 advertised offers collected. The engine did not run that search, and its directory discovery has never run at that scale.
-- **The California demo search** is that data, anonymized (real December 2026 numbers, fictional dealer names). After checks and the exclusions, it keeps 658 offers from 110 dealers. Its true monthly cost runs **$103–$423 above the advertised payment, with a median of about $197**.
+- **Where the method came from (before this engine).** The approach was first run by hand with Claude agents, outside this engine, on a real lease search: 127 California Honda dealer sites, 8 parallel agents, about 15 minutes, about 830 advertised offers collected. The engine did not run that search, and none of that data is included in this release.
 - **This engine, end to end.** A real search ran through this engine on 3 Los Angeles-area dealer sites (supplied by URL), with 3 agents in about 2 minutes. It found 30 offers, none of the sites blocked it, and the results matched hand-checked numbers.
 - **Cost baseline.** That run used the **thorough** mode (agent sessions, the default): about 1.28M input and 27k output tokens, roughly 425k input tokens per dealer, about 2% of a 5-hour plan window.
 - **Fast mode (beta), latest measurement on the same 3 real dealers** (one run, n=1, so treat it as indicative):
@@ -23,7 +22,7 @@ How the system is built, what's tested, and what isn't yet. The HTTP API is docu
 flowchart LR
   UI["Web UI (web/)"] -- "POST /api/intake, /api/search" --> S["Local server 127.0.0.1<br/>pipeline.mjs: our orchestrator"]
   S -- "SSE: stage / progress / usage / tool / done" --> UI
-  S -- "discovery" --> DIR[("Dealer directory<br/>directory/ (open data)")]
+  S -- "dealers" --> DIR[("Dealer websites<br/>pasted by the user<br/>(no built-in directory)")]
   S -- "efficient scan: code extraction" --> BR
   S -- "complete(): one call per dealer" --> P{{"Provider adapter"}}
   S -- "runAgent(brief, toolset): fallback / agent mode" --> P
@@ -39,7 +38,7 @@ flowchart LR
 ```
 
 **Run flow:**
-1. **Discover.** If the user supplied dealer URLs, those are the dealers. Otherwise the public dealer directory (`directory/`) is filtered by ZIP radius and make in plain code, with no model call. A maker-locator agent is the fallback, and asking the user to paste dealer URLs is the last resort.
+1. **Discover.** The dealers are the websites the user pastes (`dealer_urls`). This release ships no built-in dealer directory, so without them the intake, the estimate and `/api/search` all say "No built-in dealer directory in this version: add the dealer websites you want searched". A maker-locator agent runs only when asked for explicitly (`discovery: "locator"`). The directory code (`engine/lib/directory.mjs`: radius and make filtering in plain code, no model call) is kept and works with a locally installed directory, but none is published.
 2. **Batch** the dealers (`lib/store.makeBatches`, 4 workers by default).
 3. **Scan.** Thorough mode (default) uses agent sessions. Fast mode (beta) uses code extraction plus one small-model call per dealer, with agent fallbacks.
 4. **Rank**, then write `results.json`.
@@ -87,7 +86,7 @@ For each dealer:
 | Tools | `engine/tools/registry.mjs`, `tools/mcp-server.mjs` | `open_page`, `get_text`, `list_links`, `screenshot`, `add_rows`, `add_dealers`, `get_dealers` |
 | Policy | `engine/browser/policy.mjs` | robots.txt, rate limit, page cap, block detection, denylist, opt-out, private-network guard, host matching |
 | Browser | `engine/browser/playwright.mjs` | Installed Chrome via Playwright; CDP Fetch interception on every request; offer-content extraction |
-| Discovery | `engine/lib/directory.mjs`, `directory/` | Radius and make filter over the open-data directory, merged at run time |
+| Discovery | `engine/server/pipeline.mjs` (`dealer_urls`), `engine/lib/directory.mjs` | User-pasted dealer websites; radius and make filter over a locally installed directory, if any (none ships) |
 | Data | `engine/lib/schema.mjs`, `lib/store.mjs` | Validation, append-only run storage, no personal-information fields |
 | Math | `engine/rank/rank.mjs` | True monthly cost, ranking, catches as sentences (browser-safe) |
 | Intake | `engine/lib/intake-rules.mjs`, `server/intake.mjs` | Question tree (no LLM) and LLM-guided intake, same output object |
@@ -172,12 +171,11 @@ Each suite prints its own count when it runs. The table lists what each covers.
 | `parse-tests.mjs` | free-text query parser and its validator |
 | `policy-tests.mjs` | denylist, proxy hosts, lookalike hosts, robots redirect hops, private-network guard (incl. after DNS, IPv6 forms), shared per-host rate limit, Crawl-delay cap |
 | `intake-tests.mjs` | guided intake (rules and LLM paths, validation, edits, tax) |
-| `area-tests.mjs` | search areas: parser, include/exclude, polygons, ambiguous cities, map-picked dealers |
+| `area-tests.mjs` | search areas: parser, include/exclude, polygons, ambiguous cities, map-picked dealers (against a small fictional test directory), the no-directory default |
 | `talk-tests.mjs` | the intake conversation, using user testers' exact wording: questions, corrections, exclusions, Spanish, trade-ins, deal type "any" |
 | `import-tests.mjs` | "add a quote you found": same validator in browser and server; never fetches a URL |
-| `dealer-urls-tests.mjs` | user-supplied dealer URLs, directory discovery, opt-out |
+| `dealer-urls-tests.mjs` | user-supplied dealer URLs, the no-directory refusal, opt-out |
 | `hardening-tests.mjs` | server limits and allow-lists, assumption ranges, CLI resolution, cost-model edge cases |
-| `directory/tools/test.mjs` (+ validator) | directory schema, sources, licenses, no person fields, opt-out, stable ids |
 | `browser-test.mjs` | policy + real Chrome on local fixture sites: redirects, frames, lookalikes, proxies, private network (every request), WebSockets off; offline |
 | `efficient-tests.mjs` | fast scan on fixture pages with a fake model: robots before the model, one call per dealer, widgets (robots-refused frames never read or photographed), fees, coverage, repair, fallback, page choice |
 
@@ -195,8 +193,8 @@ npm test             # everything, including the two Chrome suites (offline, loc
 | **Own worker pool**, not Claude subagents | Provider-neutral; per-batch restart; per-worker events for the live UI | More orchestration code to own |
 | **Thorough by default, fast (beta) opt-in** | Thorough (agent sessions) has the best measured recall. Fast (code extraction + one small-model call) used about 7.6% of the tokens on 3 real dealers | Fast found 87% of thorough's offers on that single run (n=1); it stays opt-in until more runs confirm it |
 | **Neutral Playwright browser**, not a browser extension in the user's real profile | Rules enforced in code; signed-out profile; works with any provider | More sites block an honest user agent in a fresh profile; those are reported as blocked, by design |
-| **No form tool at all** | Read only by construction | Some dealer locators need a typed ZIP. Discovery uses the open-data directory, and the user can paste dealer URLs |
-| **Open-data dealer directory** for discovery | Maker locators for several top brands refuse automated access; directory filtering is plain code | Coverage varies by state; many rows have no website on file |
+| **No form tool at all** | Read only by construction | Some dealer locators need a typed ZIP. The user pastes the dealer websites to search |
+| **No built-in dealer directory in this release**; the user pastes dealer websites | Nothing about real dealers is published; maker locators for several top brands refuse automated access | The shopper must know which dealers to search; the maker-locator agent runs only when asked for explicitly |
 | **LLM extracts, code computes** | Reproducible, testable numbers; the model can't invent math | The schema must anticipate every fee type |
 | **Compiled denylist, no unblock switch** | A "click to accept the risk" switch would itself raise legal risk | Unblocking needs a reviewed code change |
 | **CDP Fetch interception** | Sees every redirect hop and frame before the request is sent | Chromium-specific |
@@ -211,7 +209,7 @@ npm test             # everything, including the two Chrome suites (offline, loc
   - A real scan worker against a local fictional dealer site.
   - The efficient scan on fixture pages (fake model) and once with a real small model.
   - A small real search: 3 dealer sites supplied by URL, 3 agents, agent scan; results matched hand-checked numbers.
-  - Small real searches during testing, some using directory discovery: about 35 against real dealer sites, 1 to 3 dealers each.
+  - Small real searches during testing: about 35 against real dealer sites, 1 to 3 dealers each.
 - **Not yet run on real sites:**
   - any search larger than 3 dealers (the 127-site search above was the hand-run method, not this engine).
 - **Usage:** about 425k input tokens per dealer in thorough mode. Fast mode (beta) used about 7.6% of that on the same dealers and found 87% of the offers (one run, n=1).

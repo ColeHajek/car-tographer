@@ -8,9 +8,10 @@ They are used offline. Nothing is looked up online.
 | `places.json` | Each state's cities and towns as `[name, lat, lng, land sq mi]`. Unincorporated places under 2 sq mi are left out. | US Census Bureau, [2024 Gazetteer, places](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip) | Public domain (US Government work) |
 | `counties.json` | County FIPS code mapped to `[state, name, lat, lng]` | US Census Bureau, [2024 Gazetteer, counties](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip) | Public domain (US Government work) |
 | `zip-county.json` | ZIP (ZCTA) mapped to the county that holds most of its land, nested by the first 3 digits | US Census Bureau, [2020 ZCTA to county relationship file](https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt) | Public domain (US Government work) |
+| `zcta.json` | ZIP-like centroids (Census ZCTAs, close to but not the same as USPS ZIP codes) as `zcta[first 3 digits][last 2 digits] = [lat, lng]` | US Census Bureau, [2024 Gazetteer, ZCTAs](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_zcta_national.zip) | Public domain (US Government work) |
 | `regions.json` | Named regions such as `socal`, `bay_area` and `central_valley`, each defined as a list of counties | Written for this project. These are common usage, not official boundaries. Edit freely. | CC0 1.0 |
 
-The ZIP centroids come from `directory/zcta.json`, which uses the same Census source.
+`zcta.json` is not rebuilt by the script below; it was prepared once from the ZCTA Gazetteer file linked above.
 
 To rebuild after a new Census release, download the three files above, unzip them into one folder, then run:
 

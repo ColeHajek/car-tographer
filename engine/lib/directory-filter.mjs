@@ -1,12 +1,16 @@
 // Browser-safe directory filtering (no Node APIs). The UI can import this file directly:
 //   import { makeGeo } from "./area.mjs";
 //   import { filterRows, prepareRows } from "./directory-filter.mjs";
-//   const geo = makeGeo({ zcta: (await fetch("directory/zcta.json").then(r => r.json())).zcta,
+//   const geo = makeGeo({ zcta: (await fetch("engine/geo/zcta.json").then(r => r.json())).zcta,
 //                         zipCounty: (await fetch("engine/geo/zip-county.json").then(r => r.json())).zip_county, ... });
-//   const rows = prepareRows([...dealers.json .dealers, ...osm/dealers-osm.json .dealers], geo);
+//   const rows = prepareRows(directoryRows, geo);
+// This release ships no dealer directory (directory/ holds only the opt-out list); the code works on any rows given.
 //   filterRows(rows, { bbox: [south, west, north, east], states: ["CA"], makes: ["Honda"], area, has_website: true }, geo)
 // Every row keeps its stable directory `id`; send chosen ids to POST /api/search as dealer_ids / exclude_dealer_ids.
 import { locate, areaContains, miles } from "./area.mjs";
+
+/** What intake, estimate and search say when no dealer directory is installed (this release ships none). */
+export const NO_DIRECTORY_MSG = "No built-in dealer directory in this version: add the dealer websites you want searched";
 
 /** Add _pt = {lat, lng, zip, state, fips} to each row once (position from the row, else its ZIP centroid). */
 export function prepareRows(rows, geo) {

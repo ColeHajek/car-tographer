@@ -1,14 +1,14 @@
-name: "Dealer: remove my listing / never visit my site"
-description: "For dealerships: remove your listing from the Car-tographer directory, or ask Car-tographer never to visit your website."
+name: "Dealer: never visit my site"
+description: "For dealerships: ask Car-tographer never to visit your website."
 title: "[dealer opt-out] "
 labels: ["dealer-optout"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reaching out. Requests are reviewed by hand, and we aim to act within about 7 days. We store **only your domain, the level, the date and how a never-visit request was verified** (never your name or email) in `directory/optout.json`. See `docs/DEALERS.md`.
+        Thanks for reaching out. Requests are reviewed by hand, and we aim to act within about 7 days. This release publishes no dealer directory, so there is no listing to remove. We store **only your domain, the level, the date and how the request was verified** (never your name or email) in `directory/optout.json`. See `docs/DEALERS.md`.
         **This issue is public.** Please don't include personal names, phone numbers or email addresses.
-        **"Never visit" needs proof that the request comes from the dealership:** we reply with a short token, and you put it in a plain-text file at `https://<your domain>/car-tographer-optout.txt`. Removing a listing needs no proof.
+        **"Never visit" needs proof that the request comes from the dealership:** we reply with a short token, and you put it in a plain-text file at `https://<your domain>/car-tographer-optout.txt`.
         You can also block only Car-tographer at once, with no request, by adding `User-agent: car-tographer` and `Disallow: /` to your robots.txt.
   - type: input
     id: domain
@@ -23,16 +23,15 @@ body:
     attributes:
       label: "What would you like?"
       options:
-        - "Remove my listing from the directory (remove_listing)"
-        - "Remove my listing AND never visit my website (never_visit; needs the site token)"
-        - "Correct my listing (for example, our specials page or website moved)"
+        - "Never visit my website (never_visit; needs the site token)"
+        - "Undo an earlier never_visit request for my website"
     validations:
       required: true
   - type: textarea
     id: details
     attributes:
       label: "Details (optional)"
-      description: "For corrections, the new URL. For never_visit, tell us once the token file is in place. Please don't include personal names, phone numbers or email addresses here; this issue is public."
+      description: "For never_visit, tell us once the token file is in place. Please don't include personal names, phone numbers or email addresses here; this issue is public."
   - type: checkboxes
     id: confirm
     attributes:

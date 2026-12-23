@@ -37,9 +37,9 @@ if (clean) {
   rmSync(pubDisc, { force: true });
   console.log('[copy-data] no clean DISCLAIMER.md yet; the page uses its built-in text');
 }
-// Map picker pins (public dealer directory) and the browser geography pack.
-const { buildDirectory } = await import('./build-directory.mjs');
-buildDirectory();
+// The browser geography pack (Census data from engine/geo). This release ships no dealer directory.
+const { buildGeo } = await import('./build-geo.mjs');
+buildGeo();
 // Outline basemap for pages where street tiles are blocked.
 const { buildBasemap } = await import('./build-basemap.mjs');
 buildBasemap();

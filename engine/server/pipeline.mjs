@@ -13,7 +13,7 @@ import { makeToolset } from "../tools/registry.mjs";
 import { demoOfferToRow } from "../lib/demo.mjs";
 import { getProvider } from "../providers/index.mjs";
 import { isBlocklisted, isProxyHost, isOptedOut, isPrivateHost } from "../browser/policy.mjs";
-import { findDealers } from "../lib/directory.mjs";
+import { findDealers, hasDirectory, NO_DIRECTORY_MSG } from "../lib/directory.mjs";
 import { areaPreposition } from "../lib/area.mjs";
 import { recordCalibration } from "./estimate.mjs";
 
@@ -162,6 +162,8 @@ export class Run extends EventEmitter {
       toolset: { spec: { runId: this.id, headless: !!p.headless, ...spec }, create: () => makeToolset({ runId: this.id, headless: !!p.headless, browser: "neutral", ...spec }) },
     });
 
+    // This release ships no dealer directory: a search needs dealer_urls (or an explicit discovery: "locator").
+    if (!p.dealer_urls?.length && (p.discovery ?? "auto") !== "locator" && !hasDirectory()) throw new Error(NO_DIRECTORY_MSG);
     if (p.dealer_urls?.length) {
       // "Search these dealer sites": no discovery. Each URL is one dealer (website = its origin + path, name = host;
       // the scanner reports the real name in its rows). Workers may open only these hosts; every policy rule applies.
@@ -192,7 +194,7 @@ export class Run extends EventEmitter {
       }), { role: "discover" }, "discovery");
     }
     this.dealers = readJsonl(path.join(this.dir, "dealers.jsonl"));
-    if (!this.dealers.length) throw new Error("No dealers found nearby in the dealer directory or through the maker's locator. Paste the dealers' website addresses (\"Search these dealer sites\") and search again.");
+    if (!this.dealers.length) throw new Error(hasDirectory() ? "No dealers found nearby in the dealer directory or through the maker's locator. Paste the dealers' website addresses (\"Search these dealer sites\") and search again." : `${NO_DIRECTORY_MSG}. The maker's locator found none either.`);
     if (this.stopReason) return;
 
     // Our own orchestrator: N workers, one batch each, all in parallel (default 4, the responsible-use limit).

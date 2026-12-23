@@ -5,7 +5,7 @@ import { outcome, unfinishedRuns, markInterrupted, listRunSummaries } from "../s
 import { cleanUserOffers, buildSystem } from "../server/chat.mjs";
 import { estimate, PRIORS, coverageNote } from "../server/estimate.mjs";
 import { trueCost as tc, offerFromRow as ofr, excessRateIn, firstPaymentIn } from "../rank/rank.mjs";
-import { findDealers, loadGeo } from "../lib/directory.mjs";
+import { findDealers, loadGeo, hasDirectory, NO_DIRECTORY_MSG } from "../lib/directory.mjs";
 import { parseAreaText, validateArea } from "../lib/area.mjs";
 import { runDir, setRunsDir, RUNS, ENGINE as ENGINE_DIR, pinSourceUrl, registrableDomain, writeRows, readJsonl, earliestExpiry } from "../lib/store.mjs";
 import { spawnSync } from "node:child_process";
@@ -283,7 +283,7 @@ t("out the door = price + tax + doc and dealer fees + first-year registration/ti
 });
 
 t("R3-4: an offer's own overage rate is used ($0.20/mi -> $1,200 at 12k on 10k/yr x 36 mo); unstated -> $0.25 with a catch", () => {
-  const demo = JSON.parse(fs.readFileSync(path.join(ENGINE_DIR, "..", "demo-data", "offers-lease-civic-accord-ca.json"), "utf8")).find((o) => o.id === "c-0078");
+  const demo = JSON.parse(fs.readFileSync(path.join(ENGINE_DIR, "..", "demo-data", "offers-lease-civic-accord-sf.json"), "utf8")).find((o) => o.id === "o-0137");
   assert.equal(demo.price.excess_mile_fee, 0.2);
   assert.equal(tc(demo, { tax_rate: 0.0975, miles_per_year: 12000 }).breakdown.mileage_penalty, 1200);
   assert.equal(excessRateIn("Excess mileage $0.20 per mile."), 0.2); assert.equal(excessRateIn("15 cents per mile over"), 0.15); assert.equal(excessRateIn("no rate"), null);
@@ -317,13 +317,15 @@ t("R3-3: your own loan rate prices purchases too; the cheaper way is the true co
   assert.equal(c.price.apr, 6.5); assert.ok(c.true_cost.notes.some((x) => /your own loan at 6.5% APR for 60 months/.test(x)));
 });
 
-t("R3-1/R3-3: directory coverage is reported honestly (Brooklyn, Phoenix) and agents are capped at the dealer count", () => {
+t("R3-1/R3-3: no built-in directory in this release: area lookups find nothing and say so; coverage notes; agents capped at the dealer count", () => {
   const geo = loadGeo();
-  const count = (text, makes) => { const r = findDealers({ area: validateArea(parseAreaText(text, geo), geo).area, makes, max: 500 }); return [r.total_with_website, r.nearby_without_website]; };
-  const [bk, bkNo] = count("Brooklyn", ["Honda", "Toyota"]);
-  const cov = coverageNote({ dealers: bk, noSite: bkNo, makes: ["Honda", "Toyota"] });
-  assert.ok(bkNo > bk, "NY state-list rows are placed in Brooklyn but have no websites on file");
-  assert.equal(cov.thin, true); assert.match(cov.message, /^Our directory has only \d+ dealer websites? for Honda\/Toyota here \(\d+ more dealers? nearby have no website on file\)\. Add dealer websites you know, or widen the area\.$/);
+  assert.equal(hasDirectory(), false, "this release ships no dealer directory");
+  const r = findDealers({ area: validateArea(parseAreaText("Brooklyn", geo), geo).area, makes: ["Honda", "Toyota"], max: 500 });
+  assert.deepEqual(r.dealers, []); assert.equal(r.no_directory, true); assert.equal(r.message, NO_DIRECTORY_MSG);
+  assert.ok(r.center, "the area itself still resolves from the Census geography");
+  assert.equal(NO_DIRECTORY_MSG, "No built-in dealer directory in this version: add the dealer websites you want searched");
+  const cov = coverageNote({ dealers: 1, noSite: 4, makes: ["Honda", "Toyota"] });
+  assert.equal(cov.thin, true); assert.match(cov.message, /^Our directory has only 1 dealer website for Honda\/Toyota here \(4 more dealers nearby have no website on file\)\. Add dealer websites you know, or widen the area\.$/);
   assert.equal(coverageNote({ dealers: 12, noSite: 3 }).thin, false);
   assert.equal(estimate({ dealers: 2, scan_mode: "fast", agents: 2 }, []).agents, 2);
 });

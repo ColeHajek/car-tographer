@@ -46,9 +46,9 @@ for dp, dns, fns in os.walk(ROOT):
                     if what == "phone number (non-555)" and re.search(r"(?i)(vin|msrp|seed|\d{5,}\.\d|lat|lng|\"id\"|localhost|ipv4|127\.|0x7f|privacy-scan: ignore)", line):
                         continue
                     print(f"{what:22s} {rel}:{i}: {line.strip()[:120]}"); hits += 1
-            # directory/*.json: public business facts from open data; personal-terms check would just punch a revealing hole
+            # engine/geo and the built web data: Census geography and fictional demo data; a personal-terms check would just punch a revealing hole
             _r = rel.replace("\\", "/")
-            if _r.endswith(".json") and (_r.startswith("directory/") or _r.startswith("engine/geo/") or _r.startswith("web/public/data/")):
+            if _r.endswith(".json") and (_r.startswith("engine/geo/") or _r.startswith("web/public/data/")):
                 continue
             for t in terms:
                 if re.search(r"(?<![A-Za-z0-9])" + re.escape(t) + r"(?![A-Za-z0-9])", line, re.I):

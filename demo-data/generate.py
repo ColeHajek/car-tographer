@@ -2,10 +2,8 @@
 """Generate the fictional Car-tographer demo data. Standard library only, fixed seed.
 
 REGENERATE WITH (from the repo root):
-    py demo-data/generate.py && node engine/tools/build-real-demo.mjs && node engine/tools/reprice-demo.mjs
-    (python3 instead of py off Windows). build-real-demo.mjs is OPTIONAL: it only runs when the env var
-    CAR_TOGRAPHER_PRIVATE_CSV points at the owner's private collected CSV; otherwise it does nothing and the committed
-    real-data search (offers-lease-civic-accord-ca.json, dealers-ca.json) is kept as is.
+    py demo-data/generate.py && node engine/tools/reprice-demo.mjs
+    (python3 instead of py off Windows).
 
 This script invents dealers and offers (advertised numbers, flags, fine print). The ENGINE is the single source of
 truth for the money math: engine/tools/reprice-demo.mjs then recomputes every true_cost, the cost figures in the
@@ -701,13 +699,6 @@ def main():
     ]
     chat = chat_examples(sf_offers, sf)
 
-    # Keep searches built from real collected data (engine/tools/build-real-demo.mjs); this script only owns the
-    # fictional ones and must not drop the others when it regenerates.
-    try:
-        old = json.loads((OUT / "searches.json").read_text(encoding="utf-8"))
-        searches += [x for x in old if x.get("collected") and x["id"] not in {y["id"] for y in searches}]
-    except FileNotFoundError:
-        pass
     write("searches.json", searches)
     write("chat-examples.json", chat)
     for s, d, o in zip(searches, (sf, atx, sea), (sf_offers, atx_offers, sea_offers)):

@@ -11,7 +11,7 @@
 
 - **Ranks by what you'd actually pay.** Money down, taxes, fees, registration and mileage penalties are folded into one comparable monthly number, and the catches are spelled out in plain English.
 - **Shows its work.** A live map and agent log show every dealer being read, and every offer links back to its source.
-- **Runs on your machine, with your AI.** It uses your own Claude plan through Claude Code (other providers are planned). The hosted demo replays example searches: three simulated ones (fictional dealers and prices) and one built from real advertised numbers with every dealer anonymized.
+- **Runs on your machine, with your AI.** It uses your own Claude plan through Claude Code (other providers are planned). The hosted demo replays three simulated example searches. All dealers and offers in this demo are fictional.
 
 | Describe what you want | Watch the agents work | Compare by true cost |
 |---|---|---|
@@ -25,14 +25,14 @@ A car ad says "$199/mo". Then the fine print adds money due at signing, an acqui
 
 Dealers and lenders do this math every day. Most shoppers do it once every few years, by hand, under time pressure. That **information asymmetry** makes the market worse for everyone: when it's hard to compare honestly, the honest offer doesn't win. I wanted a tool that does the tedious reading and the math, shows its work, and lets the shopper decide.
 
-The demo includes a search built from **real December 2026 California lease numbers, with every dealer anonymized**. Across its 658 offers, the true monthly cost ran **$103–$423 above the advertised payment, with a median of about $197 a month**.
+To show the idea, the demo's **simulated** Bay Area lease example (fictional dealers and prices, not real market data) has 248 ranked lease offers whose true monthly cost runs $94–$334 above the advertised payment, with a median of about $181 a month.
 
 ---
 
 ## How it works
 
 1. **A short interview.** You type something loose, like "cheapest Civic or Accord lease near 94103, under $350 all-in". The assistant asks only what changes the answer: miles per year, money down, credit range, and loyalty or other programs. It asks one question at a time, with quick-reply buttons and a summary card you can edit. It never asks for an SSN, income or date of birth.
-2. **Agents read dealer sites in parallel.** Dealers come from an open-data directory or from links you paste in. Several agents each take a batch and read the dealers' offer pages in a fresh, signed-out browser at a slow, polite pace, fine print included.
+2. **Agents read dealer sites in parallel.** You paste in the dealer websites to search (this release has no built-in dealer directory). Several agents each take a batch and read the dealers' offer pages in a fresh, signed-out browser at a slow, polite pace, fine print included.
 3. **True monthly cost.** Plain, tested code computes the cost; the AI never does the math. It folds in money down, taxes, fees, registration and any mileage penalty, and accounts for the time value of money. That puts a "$199/mo with $4,999 down" ad and a "$279/mo with $0 down" ad on equal footing.
 4. **Ranked, with the catches in plain English.** "One car at this price." "Acquisition fee not in the advertised payment." Offers open to anyone rank first; offers with conditions follow unless you qualify.
 5. **Ask your AI about the results**, for example "Is the Sport worth $20 more than the LX?"
@@ -80,7 +80,7 @@ Car-tographer reads public pages the way a careful shopper would, and the rules 
 
 It's built for your own shopping research on the public websites of individual businesses. See [RESPONSIBLE_USE.md](docs/RESPONSIBLE_USE.md).
 
-**Dealerships:** to be removed from the directory or never visited, see [DEALERS.md](docs/DEALERS.md).
+**Dealerships:** to ask Car-tographer never to visit your site, see [DEALERS.md](docs/DEALERS.md).
 
 ---
 
@@ -94,13 +94,13 @@ cd engine && npm test                # unit, parser, policy, intake, import and 
 
 **Built with** Node.js, Playwright (driving your installed Chrome), Claude Code, Vite, Leaflet and OpenStreetMap.
 
-**Data and credits:** map tiles © OpenStreetMap contributors; the fallback outline map uses US Census Bureau boundaries (public domain) via us-atlas and topojson-client (ISC); dealer directory sources and licenses are in [directory/SOURCES.md](directory/SOURCES.md); fonts are Barlow Semi Condensed (SIL Open Font License).
+**Data and credits:** map tiles © OpenStreetMap contributors; the fallback outline map uses US Census Bureau boundaries (public domain) via us-atlas and topojson-client (ISC); search-area geography is US Census Bureau data (public domain, see [engine/geo](engine/geo/README.md)); fonts are Barlow Semi Condensed (SIL Open Font License).
 
 ---
 
 ## Disclaimer
 
-Car-tographer is an independent, experimental open-source project. **It is not financial, legal or tax advice.** Every figure is an estimate from advertised offers and may be wrong or out of date, so confirm everything with the dealer in writing. It is not affiliated with Anthropic or with any vehicle manufacturer, dealership or website platform, and trademarks belong to their owners. Demo data is fictional or anonymized. If you run it, you're responsible for following each site's terms and the law. Provided "as is", without warranty. **[Full disclaimer](docs/DISCLAIMER.md)**
+Car-tographer is an independent, experimental open-source project. **It is not financial, legal or tax advice.** Every figure is an estimate from advertised offers and may be wrong or out of date, so confirm everything with the dealer in writing. It is not affiliated with Anthropic or with any vehicle manufacturer, dealership or website platform, and trademarks belong to their owners. Demo data is fictional. If you run it, you're responsible for following each site's terms and the law. Provided "as is", without warranty. **[Full disclaimer](docs/DISCLAIMER.md)**
 
 ## License
 

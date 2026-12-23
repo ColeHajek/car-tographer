@@ -13,6 +13,8 @@
 // The LLM path (POST /api/intake) writes the SAME object and is checked by validateCarSearch + missingSlots.
 import { parseQuery } from "./parse-rules.mjs";
 import { parseAreaText, validateArea, plainArea, areaCenter, describeArea, stateCode, nearestZip } from "./area.mjs";
+import { NO_DIRECTORY_MSG } from "./directory-filter.mjs";
+export { NO_DIRECTORY_MSG };
 const nearestZipOf = (c) => nearestZip(GEO, c.lat, c.lng);
 import { vehicleTax, placeRow, PLACES as PLACES_IN } from "./vehicle-tax.mjs";
 import { fromSpanish, SPANISH_NOTE } from "./intake-es.mjs";
@@ -904,7 +906,8 @@ export function summary(s) {
     ...(s.deal === "used" ? [st("used_prefs", [s.used.max_mileage ? `under ${s.used.max_mileage.toLocaleString("en-US")} miles` : null, s.used.min_year ? `${s.used.min_year} or newer` : null,
       s.used.cpo_only ? "certified pre-owned only" : null, s.used.accident_free ? "no accidents" : null].filter(Boolean).join(", ") || null, "no limits")] : []),
     st("must_haves", s.must_haves), st("timing", s.timing, "flexible"), st("trade_in", s.trade_in && typeof s.trade_in === "object" ? `${[s.trade_in.year, s.trade_in.make, s.trade_in.model].filter(Boolean).join(" ")}${s.trade_in.tentative ? " (maybe)" : ""}` : s.trade_in, false),
-    st("dealer_urls", s.dealer_urls?.length ? s.dealer_urls : null, "find dealers in the area"),
+    // this release ships no dealer directory: without pasted dealer websites there is nothing to search
+    st("dealer_urls", s.dealer_urls?.length ? s.dealer_urls : null, NO_DIRECTORY_MSG),
   ];
 }
 

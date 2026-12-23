@@ -74,7 +74,7 @@ test('demo choice ranks shared models first, then the same state', () => {
     { state: 'CA', zip: null, bay: false },
     zipState,
   );
-  assert.equal(socal[0].x.id, 'lease-civic-accord-ca'); // California but not the Bay Area
+  assert.equal(socal[0].x.id, 'lease-civic-accord-sf'); // the only California example (same models, same state)
   assert.equal(socal[0].match, true);
 });
 

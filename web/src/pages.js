@@ -1,5 +1,4 @@
 import { REPO_URL } from './config.js';
-import { dataInfo } from './offers.js';
 
 import { $, S, esc } from './util.js';
 import { view } from './shell.js';
@@ -12,7 +11,7 @@ const DISCLAIMER_FALLBACK = `# Disclaimer
 
 **Results can be wrong or out of date.** Offers are read automatically from dealer websites and can be misread, incomplete or changed since they were read.
 
-**About this demo.** The hosted demo only shows example searches; nothing is fetched live. Dealer names, locations, VINs, phone numbers and ad text in the demo are fictional. One search (Honda Civic & Accord leases, California) uses real advertised lease numbers from December 2026 with the dealers anonymized; those numbers may contain errors. The other searches are fully fictional.
+**About this demo.** The hosted demo only shows example searches; nothing is fetched live. All dealers and offers in this demo are fictional: dealer names, locations, prices, VINs, phone numbers and ad text are invented (simulated data).
 
 **No affiliation.** Car-tographer is not affiliated with, endorsed by or sponsored by any vehicle manufacturer, dealership or dealer-website provider, or by Anthropic. Makes, models and other trademarks belong to their owners and are used only to identify the vehicles being compared.
 
@@ -112,7 +111,7 @@ function renderHow(anchor) {
       <div class="formula"><b>Lease:</b> true monthly = (money due at signing + every monthly payment + sales tax + fees + registration for each year + expected mileage overage), turned into the level monthly payment, paid at the start of each month at 5% a year, that has the same present value. It is not simply the total divided by the months.<br/><br/><b>Buy new or used:</b> true monthly = (price + tax + fees + registration + loan interest), turned the same way into a level monthly payment over 60 months of ownership. (Resale value is not subtracted yet.)</div>
       <p class="muted">Why: a "$199/month" lease with $4,000 due at signing and a $650 fee is really closer to $340/month. Car-tographer shows that number first, so the advertised payment isn't the only number you see.</p></div></section>
     <section class="panel"><div class="panel-h"><h2>Good to know</h2></div><div class="panel-b"><ol class="steps-mini">
-      ${!S.api ? `<li><span class="stepnum">i</span><span><b>This site is a demo.</b> It shows example searches (simulated, or built from real ads); nothing is fetched live. Where the numbers come from:<ul class="demo-src">${S.searches.map((x) => `<li>${esc(x.title)}: ${dataInfo(x).real ? 'Real Dec 2026 California numbers; dealer names, locations and ad text are fictional.' : 'Fictional demo data.'}</li>`).join('')}</ul></span></li>` : S.apiMode === 'dry-run' ? '<li><span class="stepnum">i</span><span><b>Engine dry run.</b> The local engine is running, but it replays fictional demo data instead of reading real sites.</span></li>' : '<li><span class="stepnum">i</span><span><b>Running locally.</b> Searches read real public dealer pages with your AI.</span></li>'}
+      ${!S.api ? `<li><span class="stepnum">i</span><span><b>This site is a demo.</b> It shows simulated example searches; nothing is fetched live. All dealers and offers in this demo are fictional.</span></li>` : S.apiMode === 'dry-run' ? '<li><span class="stepnum">i</span><span><b>Engine dry run.</b> The local engine is running, but it replays fictional demo data instead of reading real sites.</span></li>' : '<li><span class="stepnum">i</span><span><b>Running locally.</b> Searches read real public dealer pages with your AI.</span></li>'}
       <li><span class="stepnum">i</span><span><b>Real searches run locally.</b> Your AI does the reading; nothing is sent to us.</span></li>
       <li><span class="stepnum">i</span><span><b>Always confirm with the dealer.</b> Offers change daily. This is not financial advice.</span></li>
     </ol><p style="margin-top:14px"><a class="btn primary" href="#/search">${S.api ? 'Start a search' : 'Try the demo'} &rarr;</a></p></div></section>

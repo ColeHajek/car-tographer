@@ -106,7 +106,7 @@ function estimateHTML() {
       : 'Your first search shows how much of your AI plan it uses';
   const mins = d.minutes_est?.mid != null ? `, about ${(+d.minutes_est.mid).toFixed(0) || 1} min` : '';
   if (noSites())
-    return `<div class="est" id="est" aria-live="polite"><p class="est-plain catch"><b>No dealer websites here yet.</b> Add dealer sites you know (Dealer sites → Edit), or widen the area.</p></div>`;
+    return `<div class="est" id="est" aria-live="polite"><p class="est-plain catch"><b>${esc(d.coverage?.message || 'No dealer websites here yet')}.</b> Add the dealer sites you want searched (Dealer sites → Edit).</p></div>`;
   const cov = d.coverage?.thin && d.coverage.message ? `<p class="hint catch" style="margin:4px 0">${esc(d.coverage.message)}</p>` : '';
   return `<div class="est" id="est" aria-live="polite"><p class="est-plain">${plain}${mins}.</p>${cov}<details><summary>Details</summary>${head.replace('<div class="est" id="est" aria-live="polite">', '<div>')}<span><b class="mono">${rng(t.low, t.high, k)}</b> tokens · ${d.minutes_est?.mid != null ? `<b class="mono">≈ ${(+d.minutes_est.mid).toFixed(1).replace(/\.0$/, '')}</b> min <span class="faint">(${rng(d.minutes_est.low, d.minutes_est.high, (x) => (+x).toFixed(1).replace(/\.0$/, ''))})</span>` : `<b class="mono">${rng(m.low, m.high, (x) => Math.round(x))}</b> min`} · ${d.dealers != null ? `${d.dealers} dealers` : 'about 10 dealers (found at search time)'}</span></div>${bar}${d.basis ? `<p class="hint" style="margin:4px 0 0">${esc(/(\d+) past search/.test(d.basis) ? `Calibrated from ${d.basis.match(/(\d+) past search/)[1]} past search${d.basis.match(/(\d+) past search/)[1] === '1' ? '' : 'es'} like this one (same search mode), not from all your past searches.` : `Based on ${d.basis}.`)}</p>` : ''}</div></details></div>`;
 }
@@ -373,7 +373,7 @@ function fmtSlot(slot, value, s, row = null) {
       return localControl(slot);
     case 'dealer_urls': {
       const u = s.dealer_urls || [];
-      if (!u.length) return 'Find dealers for me';
+      if (!u.length) return S.api ? esc(Intake.NO_DIRECTORY_MSG) : 'None (the demo shows an example search)';
       const hosts = u.map((x) => {
         try {
           return new URL(x).host.replace(/^www\./, '');
@@ -415,7 +415,7 @@ function editorHTML(slot, s) {
       return `<div class="row"><div style="flex:3 1 260px"><label class="hint" for="ed-where">City, ZIP, county or region</label><input class="input" id="ed-where" data-f="where" autocomplete="off" value="${esc(areaText(s))}" placeholder="e.g. Fresno, CA · 94103 · Bay Area · SoCal excluding San Diego"/></div>
         <div><label class="hint" for="ed-radius">Radius (cities, ZIPs)</label><select class="input" id="ed-radius" data-f="radius">${[10, 25, 50, 75, 100, 150].map((r) => opt(r, r + ' miles', areaRadius(s))).join('')}</select></div>
         <div><label class="hint" for="ed-tax">Sales tax %</label><input class="input mono" id="ed-tax" data-f="tax" inputmode="decimal" value="${s.tax_rate != null ? +(s.tax_rate * 100).toFixed(4) : ''}"/></div></div>
-        <div class="row pick-row"><button type="button" class="btn sm" data-pickmap>&#9711; Pick on map…</button><span class="hint">${S.form?.pick?.n ? `${S.form.pick.n.toLocaleString()} dealers picked on the map. <button type="button" class="btn ghost sm" data-unpick>Clear the picks</button>` : 'Draw around the dealers you want, or pick a region.'}</span></div>
+        <div class="row pick-row"><span class="hint">${S.api ? esc(Intake.NO_DIRECTORY_MSG) + ' (Dealer sites → Edit).' : 'All dealers and offers in this demo are fictional.'}</span></div>
         <span class="hint" id="taxNote">${esc(Intake.estimateTaxRate(taxZip(s))?.note || 'Sales tax is estimated from your area; edit it to your exact rate.')}</span>`;
     case 'budget':
       return `<div class="row">${
@@ -447,7 +447,7 @@ function editorHTML(slot, s) {
     case 'financing':
       return `<div class="row"><div><label class="hint" for="ed-fin">Paying with</label><select class="input" id="ed-fin" data-f="fin">${opt('', 'Pick one', s.financing?.type ?? '')}${Intake.FINANCING.map((f) => opt(f, L_FIN[f], s.financing?.type)).join('')}</select></div>${num('apr', 'Your APR % (if financing)', s.financing?.apr, '')}</div>`;
     case 'dealer_urls':
-      return `<label class="hint" for="ed-urls">Search these dealer sites instead of finding dealers for you (optional): one link per line, up to 40.</label><textarea class="input mono" id="ed-urls" data-f="urls" rows="4" placeholder="https://a-dealer-near-you.example/specials">${esc((s.dealer_urls || []).join('\n'))}</textarea><span class="hint">${S.api ? 'Each site is read politely (robots.txt, slow pace, at most 40 pages); sites that block reading are skipped.' : 'Used only when Car-tographer runs on your computer; the hosted demo replays recorded searches.'}</span>`;
+      return `<label class="hint" for="ed-urls">Dealer sites to search: one link per line, up to 40. This version has no built-in dealer directory, so these are the dealers Car-tographer reads.</label><textarea class="input mono" id="ed-urls" data-f="urls" rows="4" placeholder="https://a-dealer-near-you.example/specials">${esc((s.dealer_urls || []).join('\n'))}</textarea><span class="hint">${S.api ? 'Each site is read politely (robots.txt, slow pace, at most 40 pages); sites that block reading are skipped.' : 'Used only when Car-tographer runs on your computer; the hosted demo replays recorded searches.'}</span>`;
     case 'scan_mode':
       return `<div class="checks scan-modes" role="radiogroup" aria-label="Search mode">${Object.entries(SCAN_MODES)
         .map(
@@ -833,7 +833,6 @@ function intakePanel() {
           ? `<div class="it-chips" role="group" aria-label="Quick answers${q.multi ? ' (pick all that apply)' : ''}">
           ${q.chips.map((c, i) => `<button type="button" class="chip-q" data-qi="${i}" ${q.multi && !isNoneChip(c) ? `aria-pressed="${T.sel.includes(i)}"` : ''}>${esc(chipLabel(c.label))}</button>`).join('')}
           ${q.multi ? `<button type="button" class="btn primary sm" id="itDone" ${T.sel.length ? '' : 'disabled'}>Done</button>` : ''}
-          ${q.slot === 'area' ? '<button type="button" class="btn sm" data-pickmap>&#9711; Pick on map</button>' : ''}
           ${q.skippable ? `<button type="button" class="btn sm" data-skip="Skip">Skip, use default</button><button type="button" class="btn sm" data-skip="Not sure">Not sure</button>` : ''}
         </div>`
           : ''
@@ -870,7 +869,7 @@ function intakePanel() {
               )}"`
         }>Search dealers &rarr;</button>
         <button type="button" class="btn" id="itReset">Start over</button>
-        <span class="hint" style="flex:1 1 200px">${!S.api ? 'Hosted demo: shows the closest example search (simulated or built from real ads), with fictional dealer names.' : S.apiMode === 'dry-run' ? 'Engine dry run: the full flow with fictional data.' : 'Local engine: a real search with your AI. Time and usage are in the estimate above.'}</span></div>`
+        <span class="hint" style="flex:1 1 200px">${!S.api ? 'Hosted demo: shows the closest example search. All dealers and offers in this demo are fictional.' : S.apiMode === 'dry-run' ? 'Engine dry run: the full flow with fictional data.' : 'Local engine: a real search with your AI. Time and usage are in the estimate above.'}</span></div>`
           : T.thread.length
             ? '<div class="row ask-go"><button type="button" class="btn" id="itReset">Start over</button></div>'
             : ''
@@ -1480,7 +1479,7 @@ function demoBanner(s) {
       return miss.length && !modelsDiffer ? `<span>This example has no ${esc(miss.join(' or '))} offers.</span>` : '';
     })() +
     (S.form?.pick?.n
-      ? `<span><b>These example offers are not from the dealers you picked.</b> The map showed real dealer locations; the offers here are examples with fictional dealer names.</span>`
+      ? `<span><b>These example offers are not from the dealers you picked.</b> All dealers and offers in this demo are fictional.</span>`
       : '') +
     (S.areaInside?.id === s.id
       ? `<span>Only dealers inside your area are shown.</span>`

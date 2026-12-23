@@ -1,7 +1,12 @@
 // Search areas: parser, include/exclude filter, polygons, map-picked dealer ids, and the intake's no-repeat rule.
-// Run: node engine/test/area-tests.mjs   (offline; uses the shipped Census data and directory)
+// Run: node engine/test/area-tests.mjs   (offline; uses the shipped Census data)
+// This release ships no dealer directory, so the directory code is tested against a small FICTIONAL directory written
+// to a temp folder (invented names, .example websites, real city coordinates only).
 import assert from "node:assert/strict";
-import { loadGeo, loadDirectory, findDealers } from "../lib/directory.mjs";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { loadGeo, loadDirectory, findDealers, hasDirectory } from "../lib/directory.mjs";
 import { parseAreaText, validateArea, areaContains, locate, pointInPolygon, describeArea, plainArea } from "../lib/area.mjs";
 import { prepareRows, filterRows } from "../lib/directory-filter.mjs";
 import { seedSearch, applyAnswer, nextQuestion, summary, toSearchRequest, setAreaGeo, validateCarSearch } from "../lib/intake-rules.mjs";
@@ -9,8 +14,33 @@ import { seedSearch, applyAnswer, nextQuestion, summary, toSearchRequest, setAre
 let n = 0;
 const t = (name, fn) => { fn(); n++; console.log("ok -", name); };
 const geo = loadGeo();
-const dir = loadDirectory();
 setAreaGeo(geo);
+
+// A fictional dealer directory: [id, name, city, state, lat, lng, makes, website?]
+const FAKE = [
+  ["fx-sd1", "Harborlight Motors", "San Diego", "CA", 32.7157, -117.1611, ["Honda"], true],
+  ["fx-sd2", "Mesa Verde Auto Sales", "Chula Vista", "CA", 32.6401, -117.0842, ["Toyota"], true],
+  ["fx-la1", "Silverlake Honda Motors", "Los Angeles", "CA", 34.0522, -118.2437, ["Honda"], true],
+  ["fx-la2", "Arroyo Auto Sales", "Pasadena", "CA", 34.1478, -118.1445, ["Toyota"], true],
+  ["fx-oc1", "Lantern Bay Motors", "Irvine", "CA", 33.6846, -117.8265, ["Honda"], true],
+  ["fx-rv1", "Citrus Grove Auto", "Riverside", "CA", 33.9806, -117.3755, ["Honda"], true],
+  ["fx-fr1", "Raisin Valley Motors", "Fresno", "CA", 36.7378, -119.7871, ["Honda"], true],
+  ["fx-fr2", "Sierra Foothill Auto", "Clovis", "CA", 36.8252, -119.7029, ["Toyota"], true],
+  ["fx-fr3", "Orchard Lane Motors", "Fresno", "CA", 36.75, -119.8, ["Honda"], false],
+  ["fx-sf1", "Fogwren Motors", "San Francisco", "CA", 37.79, -122.40, ["Honda"], true],
+  ["fx-sf2", "Outer Sunset Auto Sales", "San Francisco", "CA", 37.755, -122.49, ["Toyota"], true],
+  ["fx-oa1", "Bramble Auto Sales", "Oakland", "CA", 37.8044, -122.2712, ["Honda"], true],
+  ["fx-sj1", "Orchard City Motors", "San Jose", "CA", 37.3382, -121.8863, ["Honda"], true],
+  ["fx-sa1", "Capitol Bend Motors", "Sacramento", "CA", 38.5816, -121.4944, ["Honda"], true],
+  ["fx-ny1", "Hudson Pier Motors", "New York", "NY", 40.7506, -73.9972, ["Honda"], true],
+  ["fx-rm1", "Removed Listing Motors", "Fresno", "CA", 36.74, -119.78, ["Honda"], true],
+];
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ct-fake-dir-"));
+fs.writeFileSync(path.join(tmp, "dealers.json"), JSON.stringify({ dealers: FAKE.map(([id, name, city, state, lat, lng, makes, site]) =>
+  ({ id, name, city, state, lat, lng, makes, website: site ? `https://www.${id}.example/` : null, source: "fictional" })) }));
+fs.writeFileSync(path.join(tmp, "optout.json"), JSON.stringify({ entries: [{ domain: "fx-rm1.example", level: "remove_listing" }] }));
+const dir = loadDirectory(tmp);
+const find = (q) => findDealers(q, tmp);
 const strip = (a) => plainArea(a);
 const area = (text) => { const a = parseAreaText(text, geo); assert.ok(a, `parses: ${text}`); return validateArea(a, geo).area; };
 const fipsOf = (r) => locate(geo, { lat: r.lat, lng: r.lng, zip: r.zip }).fips;
@@ -54,19 +84,30 @@ t("validation: unknown places, bad radius and bad polygons are rejected with a r
   assert.equal(v.errors.length, 6, v.errors.join("\n"));
 });
 
+t("no directory shipped: the default directory is empty, findDealers finds nothing and says why; ZIP centroids come from engine/geo", () => {
+  assert.equal(hasDirectory(), false);
+  const r = findDealers({ area: area("Fresno") });
+  assert.deepEqual(r.dealers, []); assert.equal(r.no_directory, true); assert.match(r.message, /^No built-in dealer directory in this version/);
+  assert.ok(geo.zipPt["94103"], "ZIP centroids load from engine/geo/zcta.json");
+  assert.equal(hasDirectory(tmp), true, "a locally installed directory is still used");
+});
+
 t("Southern California excluding San Diego: no San Diego County dealer, everything else in SoCal kept", () => {
-  const all = findDealers({ area: area("Southern California"), max: 5000 });
-  const minus = findDealers({ area: area("Southern California excluding San Diego"), max: 5000 });
+  const all = find({ area: area("Southern California"), max: 5000 });
+  const minus = find({ area: area("Southern California excluding San Diego"), max: 5000 });
   const sd = all.dealers.filter((d) => fipsOf(d) === "06073");
-  assert.ok(sd.length > 0, "the directory has San Diego County dealers to exclude");
+  assert.equal(sd.length, 2, "the fictional directory has two San Diego County dealers to exclude");
   assert.equal(minus.dealers.filter((d) => fipsOf(d) === "06073").length, 0);
   assert.equal(minus.total_with_website, all.total_with_website - sd.length);
   assert.ok(minus.dealers.every((d) => d.state === "CA"));
+  assert.equal(all.no_directory, undefined);
 });
 
 t("a city with no ZIP works: 'Fresno' finds Fresno-area dealers; the intake accepts it and never asks for a ZIP", () => {
-  const r = findDealers({ area: area("Fresno") });
-  assert.ok(r.dealers.length > 0 && r.dealers.every((d) => d.distance_miles <= 26));
+  const r = find({ area: area("Fresno") });
+  assert.deepEqual(r.dealers.map((d) => d.id).sort(), ["fx-fr1", "fx-fr2"]);
+  assert.ok(r.dealers.every((d) => d.distance_miles <= 26));
+  assert.equal(r.nearby_without_website, 1);
   let s = seedSearch("lease a Honda Civic");
   let q = nextQuestion(s); assert.equal(q.slot, "area");
   s = applyAnswer({ ...s, meta: { ...s.meta, pending: "area" } }, { text: "Fresno" });
@@ -77,9 +118,14 @@ t("a city with no ZIP works: 'Fresno' finds Fresno-area dealers; the intake acce
   assert.deepEqual(seeded.area.include, [{ city: "Fresno", state: "CA", radius_miles: 25 }]);
 });
 
+t("opt-out: a remove_listing domain is never returned", () => {
+  assert.ok(dir.removed.includes("fx-rm1.example"));
+  assert.ok(!find({ area: area("Fresno"), max: 5000 }).dealers.some((d) => d.id === "fx-rm1"));
+});
+
 t("Bay Area and Sacramento: the union of both parts", () => {
-  const both = findDealers({ area: area("Bay Area and Sacramento"), max: 5000 });
-  const bay = findDealers({ area: area("Bay Area"), max: 5000 }), sac = findDealers({ area: area("Sacramento"), max: 5000 });
+  const both = find({ area: area("Bay Area and Sacramento"), max: 5000 });
+  const bay = find({ area: area("Bay Area"), max: 5000 }), sac = find({ area: area("Sacramento"), max: 5000 });
   const ids = new Set(both.dealers.map((d) => d.id));
   assert.ok(bay.dealers.length && sac.dealers.length);
   for (const d of [...bay.dealers, ...sac.dealers]) assert.ok(ids.has(d.id), d.name);
@@ -107,32 +153,33 @@ t("polygons: point in polygon, include, exclude, and several parts as a multi-po
   assert.equal(multi.length, inSf.length + inOak.length);
   // a polygon mixed with a named place: polygon include, county exclude
   const a = validateArea({ include: [{ polygon: [[38.2, -123], [38.2, -121.5], [37.2, -121.5], [37.2, -123]] }], exclude: [{ county: "San Francisco", state: "CA" }] }, geo).area;
-  assert.ok(filterRows(rows, { area: a }, geo).every((r) => r._pt.fips !== "06075"));
+  const kept = filterRows(rows, { area: a }, geo);
+  assert.ok(kept.length > 0 && kept.every((r) => r._pt.fips !== "06075"));
+  assert.ok(areaContains(a, { lat: 37.8044, lng: -122.2712 }, geo));
 });
 
 t("map picker: dealer_ids searches exactly those dealers (with websites); exclude_dealer_ids always wins; ids are stable and unique", () => {
   const ids = dir.rows.map((r) => r.id);
   assert.equal(new Set(ids).size, ids.length, "ids unique");
-  assert.ok(ids.every((x) => /^(ct|ny|wd|osm)-[A-Za-z0-9-]+$/.test(x)));
-  const withSite = dir.rows.filter((r) => r.website && r.state === "CA").slice(0, 3).map((r) => r.id);
-  const noSite = dir.rows.find((r) => !r.website).id;
-  const r = findDealers({ dealer_ids: [...withSite, noSite] });
+  assert.ok(ids.every((x) => /^[a-z]{2,4}-[A-Za-z0-9-]{1,40}$/.test(x)), "ids match the /api/search dealer_ids format");
+  const withSite = ["fx-sf1", "fx-oa1", "fx-sj1"];
+  const r = find({ dealer_ids: [...withSite, "fx-fr3"] });
   assert.deepEqual(r.dealers.map((d) => d.id).sort(), withSite.slice().sort());
   assert.equal(r.nearby_without_website, 1);
-  const r2 = findDealers({ dealer_ids: withSite, exclude_dealer_ids: [withSite[0]] });
+  const r2 = find({ dealer_ids: withSite, exclude_dealer_ids: [withSite[0]] });
   assert.deepEqual(r2.dealers.map((d) => d.id).sort(), withSite.slice(1).sort());
-  const fres = findDealers({ area: area("Fresno") });
-  const r3 = findDealers({ area: area("Fresno"), exclude_dealer_ids: [fres.dealers[0].id] });
+  const fres = find({ area: area("Fresno") });
+  const r3 = find({ area: area("Fresno"), exclude_dealer_ids: [fres.dealers[0].id] });
   assert.equal(r3.dealers.length, fres.dealers.length - 1);
   // browser-safe filter by bbox, state and make
   const bb = filterRows(prepareRows(dir.rows, geo), { bbox: [37.2, -122.6, 38.0, -121.7], makes: ["Honda"], has_website: true }, geo);
-  assert.ok(bb.length > 0 && bb.every((x) => x.makes.includes("Honda") && x.website && x._pt.lat >= 37.2 && x._pt.lat <= 38));
-  assert.ok(filterRows(prepareRows(dir.rows.slice(0, 500), geo), { states: ["NY"] }, geo).every((x) => x.state === "NY"));
+  assert.deepEqual(bb.map((x) => x.id).sort(), ["fx-oa1", "fx-sf1", "fx-sj1"]);
+  assert.deepEqual(filterRows(prepareRows(dir.rows, geo), { states: ["NY"] }, geo).map((x) => x.id), ["fx-ny1"]);
 });
 
 t("back-compat: zip + radius_miles gives the same dealers as the area form", () => {
-  const a = findDealers({ zip: "94103", radius_miles: 20 });
-  const b = findDealers({ area: { include: [{ zip: "94103", radius_miles: 20 }], exclude: [] } });
+  const a = find({ zip: "94103", radius_miles: 20 });
+  const b = find({ area: { include: [{ zip: "94103", radius_miles: 20 }], exclude: [] } });
   assert.deepEqual(a.dealers.map((d) => d.id), b.dealers.map((d) => d.id));
   assert.ok(a.dealers.length > 0);
 });
@@ -210,4 +257,5 @@ t("ambiguous city names: the clearly most populous wins; otherwise ask once with
   assert.match(validateArea({ include: [{ city: "Springfield" }], exclude: [] }, geo).errors[0], /ambiguous city Springfield: Springfield, MO or Springfield, MA or Springfield, IL\? Add the state/);
 });
 
+fs.rmSync(tmp, { recursive: true, force: true });   // the fictional directory written above
 console.log(`${n} area tests passed`);

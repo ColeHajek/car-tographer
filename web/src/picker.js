@@ -1,4 +1,6 @@
-// "Pick on map": choose dealers by drawing on a map of the public dealer directory.
+// "Pick on map": choose dealers by drawing on a map of a dealer directory.
+// NOT REACHABLE in this release: no dealer directory ships with it (no public/data/dir), so the intake shows no
+// "Pick on map" button. Kept for builds that install a directory locally.
 // Lazy-loaded (with Leaflet + Leaflet.markercluster, MIT) only when the user opens the picker.
 // Pins come from public/data/dir/{cc0,osm}/<ST>.json, loaded per state as the map moves.
 // Shapes: polygon (click points, double-click to close), lasso (press and drag), circle (press at the centre, drag).
@@ -151,7 +153,7 @@ export async function openPicker({ area = null, makes = [], pick = null, hosted 
     <div class="pk-map leaf" id="pkMap" aria-label="Map of dealer locations. Use the region buttons or type a place to choose dealers without a pointer."></div>
     <div class="pk-f">
       <div class="pk-count" role="status" aria-live="polite" id="pkCount">Loading dealer locations…</div>
-      <div class="hint pk-src">Dealer locations from public open data (CC0)<span id="pkOsm"> and <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors (ODbL)</span>. Not every dealer is listed.${hosted ? ' Hosted demo: these are real dealer locations, but Search shows example results with fictional dealer names; none of the example offers come from the dealers you pick.' : ''}</div>
+      <div class="hint pk-src">Dealer locations from a locally installed dealer directory<span id="pkOsm"></span>. Not every dealer is listed.${hosted ? ' All dealers and offers in this demo are fictional.' : ''}</div>
       <div class="row"><button type="button" class="btn" id="pkCancel">Cancel</button><button type="button" class="btn primary" id="pkUse" disabled>Use these dealers</button></div>
     </div>
   </div>`;

@@ -15,7 +15,7 @@ import { intakeTurn } from "./intake.mjs";
 import { importQuote, cleanAssumptions } from "./import.mjs";
 import { getProvider, providerNames, validateProvider, validateLlmParams } from "../providers/index.mjs";
 import { validateModel } from "../providers/validate.mjs";
-import { loadGeo, loadDirectory, findDealers } from "../lib/directory.mjs";
+import { loadGeo, loadDirectory, findDealers, hasDirectory, NO_DIRECTORY_MSG } from "../lib/directory.mjs";
 import { estimate, coverageNote } from "./estimate.mjs";
 import { validateArea, parseAreaText, plainArea, areaCenter, describeArea } from "../lib/area.mjs";
 
@@ -160,7 +160,7 @@ function validateSearch(b) {
   if (p.dealer_ids && !errs.length) {
     const known = new Set(loadDirectory().rows.map((r) => r.id));
     const unknown = p.dealer_ids.filter((x) => !known.has(x));
-    if (unknown.length) errs.push(`dealer_ids not in the directory: ${unknown.slice(0, 5).join(", ")}`);
+    if (unknown.length) errs.push(hasDirectory() ? `dealer_ids not in the directory: ${unknown.slice(0, 5).join(", ")}` : NO_DIRECTORY_MSG);
     if (!p.dealer_ids.length) errs.push("dealer_ids is empty");
   }
   const geo = loadGeo();
@@ -198,6 +198,9 @@ function validateSearch(b) {
   if (!(p.max_dealers >= 1 && p.max_dealers <= 150)) errs.push("max_dealers 1-150");
   if (p.dealer_urls !== undefined) errs.push(...checkDealerUrls(p.dealer_urls));
   if (!["auto", "directory", "locator"].includes(p.discovery)) errs.push("discovery: auto, directory or locator");
+  // No dealer directory ships with this release: without dealer_urls there is nothing to search (the maker-locator
+  // agent runs only when asked for explicitly with discovery: "locator").
+  else if (!p.dealer_urls?.length && !p.dealer_ids?.length && p.discovery !== "locator" && !hasDirectory()) errs.push(NO_DIRECTORY_MSG);
   if (!["thorough", "fast"].includes(p.scan_mode)) errs.push("scan_mode: thorough or fast (beta)");
   if (p.scan_model) { const me = validateModel(p.scan_model, p.provider); if (me) errs.push("scan_" + me); }
   if (!(p.agents >= 1 && p.agents <= 8)) errs.push("agents 1-8");
@@ -222,7 +225,8 @@ function estimateFor(b) {
   else if (Array.isArray(b.dealer_ids) && b.dealer_ids.length) {
     dealers = findDealers({ dealer_ids: b.dealer_ids.map(String).slice(0, 150), exclude_dealer_ids: Array.isArray(b.exclude_dealer_ids) ? b.exclude_dealer_ids.map(String) : null, max: 150 }).dealers.length;
     source = "dealer_ids";
-  } else if (b.area || b.zip) {
+  } else if (!hasDirectory() && (b.discovery ?? "auto") !== "locator") { dealers = 0; source = "no_directory"; }
+  else if (b.area || b.zip) {
     const geo = loadGeo();
     let area = b.area && typeof b.area === "object" ? b.area : null;
     if (area && !(Array.isArray(area.include) && area.include.length) && typeof area.text === "string") area = parseAreaText(area.text, geo) ?? area;
@@ -232,7 +236,8 @@ function estimateFor(b) {
     if (r.dealers.length) { dealers = r.dealers.length; source = "directory"; } else { locator = (b.discovery ?? "auto") !== "directory"; source = locator ? "maker_locator" : "directory"; dealers = locator ? null : 0; }
   } else source = "none";
   // honest coverage: the directory is thin in some places (state lists without websites, sparse open data)
-  const coverage = source === "directory" || source === "maker_locator" ? coverageNote({ dealers, noSite: noSite ?? 0, makes }) : null;
+  const coverage = source === "no_directory" ? { with_website: 0, without_website: 0, thin: true, message: NO_DIRECTORY_MSG }
+    : source === "directory" || source === "maker_locator" ? coverageNote({ dealers, noSite: noSite ?? 0, makes }) : null;
   return { ...estimate({ dealers, scan_mode, agents: dealers ? Math.min(agents, dealers) : agents, locator, max_dealers: max }), dealer_source: source, ...(coverage ? { coverage } : {}),
     ...(dealers && agents > dealers ? { agents_capped: `${dealers} agent${dealers === 1 ? "" : "s"}: there's no use for more agents than dealers` } : {}),
     ...(Number(b.agents) > 4 ? { needs_confirmation: "more than 4 parallel workers uses your plan much faster; the search needs confirm_many_agents: true" } : {}) };

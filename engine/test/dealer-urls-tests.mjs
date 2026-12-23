@@ -61,24 +61,14 @@ await t("a run with dealer_urls skips discovery, scans only those dealers, ranks
   fs.rmSync(run.dir, { recursive: true, force: true });   // this test's own run folder
 });
 
-await t("no dealer_urls: discovery comes from the dealer directory (no model, no locator); never_visit opt-outs are refused", async () => {
+await t("no dealer_urls and no built-in directory: the run stops with the no-directory message (no model, no locator); never_visit opt-outs are refused", async () => {
   const calls = [];
-  const fake = { name: "fake", capabilities: {}, async runAgent({ toolset }) {
-    calls.push(toolset.spec.role);
-    if (toolset.spec.role === "discover") throw new Error("the locator agent must not run");
-    const ts = toolset.create(); const by = Object.fromEntries(ts.tools.map((x) => [x.name, x]));
-    for (const d of JSON.parse((await by.get_dealers.handler({})).text))
-      await by.add_rows.handler({ rows: [{ dealer_id: d.id, dealer_name: d.name, status: "NO_OFFERS", checked_at: "2026-12-22 15:00" }] });
-    await ts.close(); return { text: "" };
-  } };
+  const fake = { name: "fake", capabilities: {}, async runAgent({ toolset }) { calls.push(toolset.spec.role); throw new Error("no agent may run"); } };
   const run = new Run({ mode: "lease", zip: "10001", radius_miles: 20, vehicles: ["Toyota Camry"], tax_rate: 0.08875, agents: 2, scan_mode: "thorough" }, { provider: fake });
   await run.start();
-  assert.equal(run.state, "done", JSON.stringify(run.events.at(-1)));
-  const st = run.events.find((e) => e.type === "stage" && e.stage === "discover");
-  assert.equal(st.reason, "dealer directory"); assert.ok(st.found >= 1);
-  assert.ok(!calls.includes("discover"));
-  const stored = readJsonl(path.join(run.dir, "dealers.jsonl"));
-  assert.ok(stored.every((d) => /^https?:/.test(d.website) && /dealer directory/.test(d.notes)));
+  assert.equal(run.state, "error", JSON.stringify(run.events.at(-1)));
+  assert.match(JSON.stringify(run.events.at(-1)), /No built-in dealer directory in this version: add the dealer websites you want searched/);
+  assert.deepEqual(calls, [], "neither the locator agent nor a scan agent ran");
   fs.rmSync(run.dir, { recursive: true, force: true });
   const { setNeverVisitForTests, isOptedOut, Policy } = await import("../browser/policy.mjs");
   setNeverVisitForTests(["optedout-dealer.example"]);

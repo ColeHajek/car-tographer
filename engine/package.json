@@ -15,9 +15,9 @@
     "start": "node server",
     "dry-run": "node server --dry-run",
     "doctor": "node bin/car-tographer.mjs doctor",
-    "test": "node test/run-tests.mjs && node test/parse-tests.mjs && node test/policy-tests.mjs && node test/intake-tests.mjs && node test/area-tests.mjs && node test/talk-tests.mjs && node test/import-tests.mjs && node test/dealer-urls-tests.mjs && node test/hardening-tests.mjs && node ../directory/tools/validate.mjs && node ../directory/tools/test.mjs && node test/browser-test.mjs && node test/efficient-tests.mjs",
+    "test": "node test/run-tests.mjs && node test/parse-tests.mjs && node test/policy-tests.mjs && node test/intake-tests.mjs && node test/area-tests.mjs && node test/talk-tests.mjs && node test/import-tests.mjs && node test/dealer-urls-tests.mjs && node test/hardening-tests.mjs && node test/browser-test.mjs && node test/efficient-tests.mjs",
     "test:agent": "node test/agent-smoke.mjs",
-    "test:ci": "node test/run-tests.mjs && node test/parse-tests.mjs && node test/policy-tests.mjs && node test/intake-tests.mjs && node test/area-tests.mjs && node test/talk-tests.mjs && node test/import-tests.mjs && node test/dealer-urls-tests.mjs && node test/hardening-tests.mjs && node ../directory/tools/validate.mjs && node ../directory/tools/test.mjs"
+    "test:ci": "node test/run-tests.mjs && node test/parse-tests.mjs && node test/policy-tests.mjs && node test/intake-tests.mjs && node test/area-tests.mjs && node test/talk-tests.mjs && node test/import-tests.mjs && node test/dealer-urls-tests.mjs && node test/hardening-tests.mjs"
   },
   "optionalDependencies": {
     "playwright-core": "^1.66.1"

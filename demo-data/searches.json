@@ -118,54 +118,5 @@
    "kind": "fictional",
    "text": "Fully fictional demo data."
   }
- },
- {
-  "id": "lease-civic-accord-ca",
-  "title": "Honda Civic & Accord leases, California",
-  "mode": "lease",
-  "area": {
-   "label": "California (6 metro areas)",
-   "zip": "90012",
-   "radius_miles": 500,
-   "center": {
-    "lat": 34.0614,
-    "lng": -118.2385
-   }
-  },
-  "vehicles": [
-   "Honda Civic",
-   "Honda Accord"
-  ],
-  "assumptions": {
-   "tax_rate": 0.0975,
-   "miles_per_year": 10000,
-   "registration_first_year": 450,
-   "registration_renewal": 300,
-   "discount_rate": 0.05
-  },
-  "run": {
-   "started": "2026-12-18T10:00:00-08:00",
-   "minutes": 15,
-   "agents": 8,
-   "dealers_found": 110,
-   "dealers_read": 110,
-   "dealers_blocked": 0,
-   "offers_found": 658
-  },
-  "offers_file": "offers-lease-civic-accord-ca.json",
-  "dealers_file": "dealers-ca.json",
-  "data_note": {
-   "kind": "real",
-   "text": "Real advertised lease offers collected from California Honda dealers in December 2026. Dealer names, locations, VINs and ad text are fictional or removed; numbers may contain errors."
-  },
-  "collected": "2026-12",
-  "collected_by": {
-   "method": "hand-run Claude agents, before this engine existed (not an engine run)",
-   "sites_visited": 127,
-   "offers_collected": 830,
-   "offers_in_demo": 658,
-   "dealers_in_demo": 110,
-   "note": "After checks and exclusions, this demo keeps the offers and dealers counted in run."
-  }
  }
 ]

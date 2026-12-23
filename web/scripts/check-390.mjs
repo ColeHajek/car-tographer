@@ -12,7 +12,6 @@ const routes = [
   '#/results/lease-civic-accord-sf',
   '#/results/new-rav4-camry-austin',
   '#/results/used-model3-modely-seattle',
-  '#/results/lease-civic-accord-ca',
   '#/offer/lease-civic-accord-sf/o-0137',
   '#/compare/lease-civic-accord-sf',
   '#/how',

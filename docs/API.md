@@ -8,7 +8,7 @@ The web UI runs in one of three modes, decided by `GET /api/health`:
 
 | Mode | How the UI knows | Behaviour |
 |---|---|---|
-| **Demo** (GitHub Pages or any static host) | `/api/health` fails, isn't 200, or returns HTML | Recorded searches with fictional (or anonymized) data; a replayed run animation; canned chat answers. The UI never calls `/api/search`. |
+| **Demo** (GitHub Pages or any static host) | `/api/health` fails, isn't 200, or returns HTML | Recorded searches with fictional (simulated) data; a replayed run animation; canned chat answers. The UI never calls `/api/search`. |
 | **Local** | health JSON with `engine: "car-tographer"` and `mode: "local"` | Real searches with the user's own AI. If `ok` is false, the UI shows `problems` as a setup checklist. |
 | **Dry run** | health JSON with `mode: "dry-run"` (engine started with `--dry-run`) | The local flow, but the engine replays fictional demo data and never calls a model. |
 
@@ -62,8 +62,8 @@ Starts a search.
 | `mode` | yes | `lease`, `new`, `used` or `any`. `any` means the shopper is open to leasing or buying, new or used: every kind of offer is read, each row keeps its own mode, and all are ranked together by true monthly cost. |
 | `area` | yes* | Where to search: `{ include: [AreaPart], exclude: [AreaPart], text }`. See **Search areas** below. |
 | `zip`, `radius_miles` | | The older form of a ZIP-plus-radius area, still accepted when `area` is absent. `radius_miles` is 1–200 and defaults to 50. |
-| `dealer_ids` | | **Picked on the map.** 1–150 directory ids such as `osm-n123` or `ct-1234`. Searches exactly those directory dealers that have a website; there is no make filter and no locator. Unknown ids get `400`. |
-| `exclude_dealer_ids` | | Directory ids that are never searched, whether they come from the area or from `dealer_ids`. |
+| `dealer_ids` | | Ids from a locally installed dealer directory (1–150, e.g. `osm-n123`). **This release ships no directory**, so any id gets `400` with "No built-in dealer directory in this version: add the dealer websites you want searched". |
+| `exclude_dealer_ids` | | Directory ids that are never searched (only meaningful with a locally installed directory). |
 | `vehicles` | yes | 1–6 `"Make Model"` strings, e.g. `["Honda Civic", "Honda Accord"]` |
 | `tax_rate` | yes | A fraction, e.g. `0.08625` |
 | `area_label` | | Display text. Defaults to `area.text`, or to a description of the area. |
@@ -74,14 +74,16 @@ Starts a search.
 | `credit_tier` | | `800+`, `740-799`, `680-739`, `below_680`, `building`, `no_history` or `skip`. `building` and `no_history` add the catch "Advertised specials assume top-tier credit…". The two lower tiers add the catch "advertised payment/APR assumes top-tier credit". |
 | `money_down` | | `minimum`, `some` or `any`. `minimum` flags offers needing $3,000 or more at signing. |
 | `max_due`, `max_monthly`, `max_price` | | `max_due` flags offers over it. All three are stored for result filters. |
-| `dealer_urls` | | **"Search these dealer sites."** 1–40 http(s) URLs, one per dealer. Discovery is skipped. Each host becomes a dealer, and a URL with a path is that dealer's first page. Workers may open only these hosts. Denylisted, proxy/cache, opted-out or private-network URLs get `400`. |
-| `discovery` | | `auto` (default), `directory` or `locator`; used when there are no `dealer_urls` or `dealer_ids`. `auto` tries the open-data dealer directory first (filtered by the area and the makes, with no model call), then the maker-locator agent, which searches around the area's center. If both find nothing, the run ends asking for dealer URLs. Directory dealers are taken nearest the area's center first, up to `max_dealers`. |
+| `dealer_urls` | yes** | **"Search these dealer sites."** 1–40 http(s) URLs, one per dealer. Discovery is skipped. Each host becomes a dealer, and a URL with a path is that dealer's first page. Workers may open only these hosts. Denylisted, proxy/cache, opted-out or private-network URLs get `400`. |
+| `discovery` | | `auto` (default), `directory` or `locator`; used when there are no `dealer_urls`. This release ships no dealer directory, so `auto` and `directory` without `dealer_urls` get `400` with "No built-in dealer directory in this version: add the dealer websites you want searched". `locator` (explicit opt-in) runs the maker-locator agent around the area's center. With a locally installed directory, `auto` filters it by the area and the makes (no model call, nearest first, up to `max_dealers`) before falling back to the locator. |
 | `scan_mode` | | `thorough` (default): one agent session per batch reads the pages. `fast` (beta): code extracts each dealer's offer content and makes one short small-model call, with agent fallback when it reads nothing or the rows fail checks. On 3 real dealers (one run, n=1) fast mode used about 7.6% of thorough's input tokens and found 87% of its offers (26 of 30), with no agent fallbacks. An earlier run, before a content-cap fix, found 53%. Known gap: some national-offer pages. Fast mode is implemented in `engine/scan/efficient.mjs`. |
 | `scan_model` | | Model for fast mode's extraction calls (default `haiku`). |
 | `model`, `provider` | | Model and provider for agent sessions (discovery and fallbacks). |
 | `demo_id` | | Dry run only: which demo search to replay. |
 
 \* An area is required unless `dealer_ids` or `dealer_urls` is given. In that case an area only labels the results and sets the tax state.
+
+\*\* Required in this release (no built-in dealer directory) unless `discovery: "locator"` is set.
 
 ### Search areas
 
@@ -118,13 +120,14 @@ The engine also accepts `body`, `open_to_any`, `avoid_makes`, `must_haves`, `ter
 - `dealer_count`;
 - `dealer_urls`;
 - `dealer_ids` (only those with a website);
-- the directory, for `area` (or `zip`) plus the makes in `vehicles`, capped at `max_dealers`.
+- with no dealer directory installed (this release) and no `discovery: "locator"`: `dealers: 0`, `dealer_source: "no_directory"` and `coverage.message` "No built-in dealer directory in this version: add the dealer websites you want searched";
+- a locally installed directory, for `area` (or `zip`) plus the makes in `vehicles`, capped at `max_dealers`.
 
-If the directory has none, the maker's locator would find them; the count is then unknown and 10 is assumed.
+With `discovery: "locator"` (or a directory that has none), the maker's locator would find them; the count is then unknown and 10 is assumed.
 
 **Response:**
 ```
-{ "dealers": n | null, "dealer_source": "dealer_count" | "dealer_urls" | "dealer_ids" | "directory" | "maker_locator",
+{ "dealers": n | null, "dealer_source": "dealer_count" | "dealer_urls" | "dealer_ids" | "no_directory" | "directory" | "maker_locator",
   "scan_mode": "thorough" | "fast", "agents": 1-8,
   "tokens_in_est": {low, mid, high}, "tokens_out_est": {low, mid, high}, "tokens": {low, high},
   "minutes_est": {low, mid, high}, "minutes": {low, high}, "seconds_est": {low, mid, high},
@@ -134,7 +137,7 @@ If the directory has none, the maker's locator would find them; the count is the
   "coverage"?: { with_website, without_website, thin, message? }, "agents_capped"? }
 ```
 
-- **Coverage is reported honestly.** When fewer than 5 dealer websites match, `coverage.message` says, for example, "Our directory has only 1 dealer website for Honda/Toyota here (9 more dealers nearby have no website on file). Add dealer websites you know, or widen the area." New York's state list has no websites, so Brooklyn is thin.
+- **Coverage is reported honestly.** With no directory installed, `coverage` is `{ with_website: 0, without_website: 0, thin: true, message: "No built-in dealer directory in this version: add the dealer websites you want searched" }`. With a locally installed directory and fewer than 5 matching dealer websites, `coverage.message` says, for example, "Our directory has only 1 dealer website for Honda/Toyota here (9 more dealers nearby have no website on file). Add dealer websites you know, or widen the area."
 - **Agents are capped at the dealer count.** `agents_capped` says so when the cap applies.
 
 **Per-dealer priors** (from measured runs):
@@ -170,7 +173,7 @@ Each message has a named `event:` and a `data:` JSON object that always includes
 | Event | Data (besides `type`, `at`) |
 |---|---|
 | `start` | `id, dry_run, params` |
-| `stage` | `stage: "discover" \| "scan" \| "rank"`. Discover may carry `skipped: true` with a `reason` (`"dealer_urls given"` or `"dealer directory"`), `found` and `nearby_without_website`. Scan carries `dealers: [{id, name, city, lat, lng, website}]`, `batches: [{letter, dealer_ids}]` and the progress fields. |
+| `stage` | `stage: "discover" \| "scan" \| "rank"`. Discover may carry `skipped: true` with a `reason` (`"dealer_urls given"`, or `"dealer directory"` with a locally installed directory), `found` and `nearby_without_website`. Scan carries `dealers: [{id, name, city, lat, lng, website}]`, `batches: [{letter, dealer_ids}]` and the progress fields. |
 | `progress` | `dealers_total, dealers_done, dealers_blocked, offers_found, done_ids[], blocked_ids[], usage_projected_5h?` |
 | `tool` | `who` (`"discovery"`, `"batch A"`…, `"fallback I"`…), `tool` (`open_page`, `get_text`, `list_links`, `screenshot`, `add_rows`, `add_dealers`), `url?`, `dealer_id?`, `dealer?`, `result?` |
 | `usage` | `five_hour, seven_day` (0–1, Claude plans only), `tokens_in, tokens_out`, `status`, `resets_at` (Unix seconds) |
@@ -352,13 +355,10 @@ These are pure ES modules with no Node APIs. The web UI imports them directly, s
 | `engine/lib/intake-rules.mjs` | `seedSearch`, `nextQuestion`, `questionFor`, `applyAnswer`, `isComplete`, `summary`, `toSearchRequest`, `validateCarSearch`, `estimateTaxRate`, plus the slot enums | The whole guided intake without a model |
 | `engine/lib/parse-rules.mjs` | `parseQuery`, `followUp`, `validateQuery`, `QUERY_SCHEMA` | The search bar without a model |
 | `engine/lib/area.mjs` | `makeGeo`, `parseAreaText`, `validateArea`, `areaContains`, `pointInPolygon`, `describeArea`, `areaCenter`, `plainArea` | Search areas (the geography data is passed in) |
-| `engine/lib/directory-filter.mjs` | `prepareRows(rows, geo)`, `filterRows(rows, { bbox, states, makes, area, ids, exclude_ids, has_website }, geo)` | Directory dealer pins for the map picker |
+| `engine/lib/directory-filter.mjs` | `prepareRows(rows, geo)`, `filterRows(rows, { bbox, states, makes, area, ids, exclude_ids, has_website }, geo)` | Filtering dealer rows by area, make or box; `NO_DIRECTORY_MSG`. No dealer rows ship with this release, and the map picker is hidden. |
 
-**Directory pins in the browser:**
-1. Fetch `directory/dealers.json`, `directory/osm/dealers-osm.json` and `directory/zcta.json`. For county, region or state filters on rows that have no state, also fetch `engine/geo/zip-county.json`, `counties.json` and `regions.json`.
-2. `geo = makeGeo({ zcta: zcta.zcta, zipCounty: zc.zip_county, counties: c.counties, regions: r.regions })`, then `rows = prepareRows([...a.dealers, ...b.dealers], geo)`.
-3. `filterRows(rows, { bbox: [south, west, north, east], makes: ["Honda"], has_website: true }, geo)`. Each row keeps its directory `id`; send the chosen ids as `dealer_ids`.
-- The ids are stable across rebuilds: `ct-<license>`, `ny-<facility>`, `wd-<Wikidata QID>` and `osm-<n|w|r><OSM id>`.
+**Geography in the browser:**
+- The ZIP centroids are `engine/geo/zcta.json`; county, region and state filters also use `engine/geo/zip-county.json`, `counties.json` and `regions.json` (`geo = makeGeo({ zcta: z.zcta, zipCounty: zc.zip_county, counties: c.counties, regions: r.regions })`).
 - To place free text ("Fresno") in the browser, add `places` to `makeGeo` (about 0.8 MB) and call `setAreaGeo(geo)` from `intake-rules.mjs`. Without it, the browser intake accepts ZIPs, "City, ST", counties and region names, and leaves a bare city name for the server to check.
 
 **Intake without an engine:**
@@ -382,11 +382,8 @@ These are pure ES modules with no Node APIs. The web UI imports them directly, s
 
 ## Demo data fields
 
-- `searches.json` entries carry `data_note: { kind: "real" | "fictional", text }`.
-  - `kind: "real"` marks the California search, built from real December 2026 advertised numbers with every dealer anonymized. It also carries `collected: "2026-12"` and `collected_by`. `collected_by` says the data came from a hand run with Claude agents before this engine existed: 127 sites visited, about 830 offers collected, and the counts kept in the demo. It is not an engine run.
-  - The other searches are generated (fictional, simulated).
+- `searches.json` entries carry `data_note: { kind: "fictional", text }`. Every demo search in this release is generated (fictional, simulated): all dealers and offers in the demo are fictional.
   - `area.center: { lat, lng }` (the center of the shopper's area) is the hub of the run map.
-- In the real search, dealer `city` values are metro labels ("LA metro", "SF Bay Area", …), and each offer's `fine_print` is a generated fictional disclaimer.
 
 ## Running it
 

@@ -6,13 +6,11 @@
 
 **No affiliation.** Car-tographer is an independent project. It is not affiliated with, endorsed by or sponsored by any vehicle manufacturer, dealership, dealer-website platform or Anthropic. Vehicle makes, models and other trademarks named in this project belong to their owners and are used only to identify the vehicles being compared.
 
-**About the demo data.** The hosted demo has two kinds of searches, and each is labeled on screen:
-- *Fictional demo data*: invented dealerships, prices, addresses, phone numbers and ad text.
-- *Real numbers, fictional dealers*: advertised lease numbers collected from public dealer websites in California in December 2026. Every dealer name, location, VIN, link and line of ad text has been replaced or removed, so no result describes an identifiable dealer. The numbers themselves may contain errors.
+**About the demo data.** All dealers and offers in this demo are fictional: the dealerships, prices, addresses, phone numbers, VINs and ad text are invented (simulated data), and each search is labeled on screen.
 
 The fictional dealer names were invented for this demo and checked against real business names; they don't refer to any real dealership.
 
-**The dealer directory.** `directory/` lists publicly available facts about dealerships (business name, address and website) from the open-data sources named in [directory/SOURCES.md](../directory/SOURCES.md). It contains no prices, ratings, reviews, phone numbers, people's names or ad content. Listed makes come from a business's name or source tag and are not a statement of franchise status. Dealerships can ask to be removed or excluded; see [DEALERS.md](DEALERS.md).
+**No dealer directory.** This release publishes no dealer directory and lists no real dealerships. When you run Car-tographer yourself, it reads only the dealer websites you give it. Dealerships can ask never to be visited; see [DEALERS.md](DEALERS.md).
 
 **Your responsibility.** If you run Car-tographer yourself, you are responsible for how you use it. That includes:
 - following each website's terms of use and robots.txt;

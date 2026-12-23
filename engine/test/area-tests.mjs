@@ -28,7 +28,7 @@ const FAKE = [
   ["fx-fr2", "Sierra Foothill Auto", "Clovis", "CA", 36.8252, -119.7029, ["Toyota"], true],
   ["fx-fr3", "Orchard Lane Motors", "Fresno", "CA", 36.75, -119.8, ["Honda"], false],
   ["fx-sf1", "Fogwren Motors", "San Francisco", "CA", 37.79, -122.40, ["Honda"], true],
-  ["fx-sf2", "Outer Sunset Auto Sales", "San Francisco", "CA", 37.755, -122.49, ["Toyota"], true],
+  ["fx-sf2", "Outer Richmond Auto Sales", "San Francisco", "CA", 37.755, -122.49, ["Toyota"], true],
   ["fx-oa1", "Bramble Auto Sales", "Oakland", "CA", 37.8044, -122.2712, ["Honda"], true],
   ["fx-sj1", "Orchard City Motors", "San Jose", "CA", 37.3382, -121.8863, ["Honda"], true],
   ["fx-sa1", "Capitol Bend Motors", "Sacramento", "CA", 38.5816, -121.4944, ["Honda"], true],

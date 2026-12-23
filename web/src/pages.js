@@ -25,6 +25,9 @@ function mdToHtml(md) {
       .replace(/\*(.+?)\*/g, '<em>$1</em>')
       .replace(/`([^`]+)`/g, '<code>$1</code>')
       .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
+      .replace(/\[([^\]]+)\]\(([A-Z_]+\.md)\)/g, (m, t, f) =>
+        REPO_URL ? `<a href="${esc(REPO_URL)}/blob/main/docs/${f}" target="_blank" rel="noopener noreferrer">${t}</a>` : t,
+      )
       .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
   const out = [];
   let list = null;
@@ -89,8 +92,12 @@ function installHTML() {
       <li><b>Install Claude Code</b> and run <code>claude</code> once to sign in yourself (Car-tographer never sees your sign-in).</li>
       <li>Get the code and install it: <pre><code>git clone ${esc(REPO_URL ? REPO_URL.replace(/\/?$/, '.git') : 'https://github.com/ColeHajek/car-tographer.git')}
 cd car-tographer
-(cd engine &amp;&amp; npm install)        # uses your installed Chrome
-(cd web &amp;&amp; npm install &amp;&amp; npm run build)</code></pre></li>
+cd engine
+npm install
+cd ../web
+npm install
+npm run build
+cd ..</code></pre>One command per line, so it works in any terminal, PowerShell included. The engine uses the Chrome you already have.</li>
       <li>Try it free on demo data (no AI calls): <pre><code>node engine/server --dry-run      # then open http://127.0.0.1:4317</code></pre></li>
       <li>Run a real search: <pre><code>node engine/bin/car-tographer.mjs # checks setup, starts the server, opens your browser</code></pre>Before each search it shows how long it should take and how much of your AI plan it uses.</li>
     </ol>

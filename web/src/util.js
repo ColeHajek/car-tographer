@@ -23,6 +23,8 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const usd = (n, d = 0) =>
   n == null || isNaN(n) ? '–' : '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+// The difference between two dollar amounts as shown (each rounded first), so "$333 vs $330" never reads "$4 more".
+const usdDiff = (a, b) => usd(Math.round(a) - Math.round(b));
 const pct = (n) =>
   (n * 100)
     .toFixed((n * 100) % 1 ? 3 : 0)
@@ -132,6 +134,7 @@ export {
   $$,
   esc,
   usd,
+  usdDiff,
   pct,
   clamp,
   DATA,

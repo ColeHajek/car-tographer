@@ -342,4 +342,23 @@ await tt("tax: official local or statewide vehicle rates where known (NYC 8.875%
   assert.match(summary(seedSearch("lease a civic in Brooklyn")).find((r) => r.slot === "tax_rate").note, /estimate · check your local rate$/);
 });
 
+t("a typed correction to another field re-asks the question that was on screen (it used to be dropped)", () => {
+  let s = seedSearch("lease a Honda Civic near 94103 under $350");
+  let q = nextQuestion(s);
+  assert.equal(q.slot, "miles");
+  s = applyAnswer({ ...s, meta: { ...s.meta, pending: q.slot } }, 10000);
+  q = nextQuestion(s);
+  assert.equal(q.slot, "eligibility");
+  const at = { ...s, meta: { ...s.meta, pending: "eligibility" } };
+  const after = applyAnswer(at, { text: "actually make it 12k miles" });
+  assert.equal(after.miles_per_year, 12000);
+  const next = nextQuestion(after);
+  assert.equal(next.slot, "eligibility", "the loyalty question comes back");
+  assert.match(next.text, /^Updated: miles: 12,000 a year\./);
+  // a typed "none" answers it: not asked again
+  assert.notEqual(nextQuestion(applyAnswer(at, { text: "none of these" }))?.slot, "eligibility");
+  // a chip answer is unchanged
+  assert.notEqual(nextQuestion(applyAnswer(at, ["loyalty"]))?.slot, "eligibility");
+});
+
 console.log(`\n${n} intake tests passed`);

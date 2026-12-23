@@ -260,6 +260,12 @@ document.addEventListener('keydown', (e) => {
       if (phone.matches) setChat(false);
       return;
     }
+    const f = document.activeElement;
+    if (f?.matches?.('#view input:not([type=checkbox]):not([type=radio]), #view select, #view textarea') && !f.closest('.intake')) {
+      f.blur(); // Esc leaves the filter box, so the next shortcut letter isn't typed into it
+      lastTyped = 0;
+      return;
+    }
     if (S.skip) return S.skip();
     return;
   }

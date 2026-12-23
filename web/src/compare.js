@@ -1,4 +1,4 @@
-import { $, $$, BD_KEYS, KEY, S, esc, usd } from './util.js';
+import { $, $$, BD_KEYS, KEY, S, esc, usd, usdDiff } from './util.js';
 import { advertised, dealerOf, hidden, term, trimKey, trueMo, usd2, verifiedBadge } from './offers.js';
 import { renderSearch } from './intake.js';
 import { view } from './shell.js';
@@ -26,8 +26,12 @@ function toggleCompare(id) {
   const i = S.compare.indexOf(id);
   if (i >= 0) S.compare.splice(i, 1);
   else {
-    if (S.compare.length >= 4) S.compare.shift();
+    let dropped = null;
+    if (S.compare.length >= 4) dropped = S.compare.shift();
     S.compare.push(id);
+    // compare holds 4: say which one made room (it used to be unticked silently)
+    const o = dropped && S.offers.find((x) => x.id === dropped);
+    if (dropped) toast(`Compare holds 4 offers, so ${o ? `${trimKey(o)} from ${dealerOf(o).name}` : 'the oldest pick'} was taken out.`);
   }
   saveCompare();
   $$(`[data-cmp="${id}"]`).forEach((c) => (c.checked = S.compare.includes(id)));
@@ -38,6 +42,21 @@ function toggleCompare(id) {
     b.textContent = S.compare.includes(id) ? '✓ In compare' : '+ Compare';
   }
   renderTray();
+}
+// A short status message (visible and read out), for things that happen as a side effect of a tap
+function toast(msg) {
+  let t = $('#toast');
+  if (!t) {
+    t = document.createElement('div');
+    t.id = 'toast';
+    t.className = 'toast';
+    t.setAttribute('role', 'status');
+    document.body.appendChild(t);
+  }
+  t.textContent = msg;
+  t.hidden = false;
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => (t.hidden = true), 5000);
 }
 function renderTray() {
   let t = $('#tray');
@@ -103,7 +122,7 @@ function renderCompare() {
     .filter((o) => o !== cheapest)
     .map(
       (o) =>
-        `The ${esc(trimKey(o))} at ${esc(dealerOf(o).name)} costs <b>${usd(trueMo(o) - minT)}/mo more</b> all-in${adGap(o, cheapest)}.`,
+        `The ${esc(trimKey(o))} at ${esc(dealerOf(o).name)} costs <b>${usdDiff(trueMo(o), minT)}/mo more</b> all-in${adGap(o, cheapest)}.`,
     )
     .join(' ')}`;
   view.innerHTML = `<div class="eyebrow">05 · Compare</div><h1>Side by side</h1>
@@ -113,9 +132,9 @@ function renderCompare() {
   <section class="panel d-only"><div class="tbl-wrap"><table class="cmp-table">
     <thead><tr><th scope="row"></th>${offers.map((o) => `<th scope="col"><div style="font-size:15px">${esc(o.vehicle.model)} ${esc(o.vehicle.trim)}</div><div class="faint" style="font-weight:400">${o.vehicle.year ?? ''} · ${esc(dealerOf(o).name)}</div><div class="row" style="gap:6px;margin-top:6px;justify-content:flex-start"><a class="btn sm" href="#/offer/${s.id}/${o.id}">Details</a><button class="btn ghost sm" data-rm="${o.id}" aria-label="Remove ${esc(trimKey(o))} from compare">Remove</button></div></th>`).join('')}</tr></thead>
     <tbody>
-      ${row('True $/month', (o) => `<span class="mono ${trueMo(o) === minT ? 'best' : ''}" style="font-size:20px">${usd(trueMo(o))}</span> ${trueMo(o) === minT ? '<span class="badge good">cheapest</span>' : `<span class="delta up">+${usd(trueMo(o) - minT)}</span>`}`, 'One level monthly payment with the same present value as everything you pay (5% a year)')}
+      ${row('True $/month', (o) => `<span class="mono ${trueMo(o) === minT ? 'best' : ''}" style="font-size:20px">${usd(trueMo(o))}</span> ${trueMo(o) === minT ? '<span class="badge good">cheapest</span>' : `<span class="delta up">+${usdDiff(trueMo(o), minT)}</span>`}`, 'One level monthly payment with the same present value as everything you pay (5% a year)')}
       ${row('Advertised', (o) => `<span class="mono">${advertised(o) != null ? usd(advertised(o)) + '/mo' : usd(o.price.sale_price)}</span>`)}
-      ${row('Above the ad, per month', (o) => (hidden(o) != null ? `<span class="mono delta up">+${usd(hidden(o))}</span>` : '–'), 'True monthly minus the advertised monthly')}
+      ${row('Above the ad, per month', (o) => (hidden(o) != null ? `<span class="mono delta up">+${usdDiff(trueMo(o), advertised(o))}</span>` : '–'), 'True monthly minus the advertised monthly')}
       ${row('Due at signing', (o) => `<span class="mono">${usd(o.price.due_at_signing)}</span>`)}
       ${row('Term · miles/yr', (o) => `<span class="mono">${term(o) ?? '–'} mo · ${o.price.miles_per_year ? o.price.miles_per_year.toLocaleString() : '–'}${o.price.excess_mile_fee != null ? ` · ${usd2(o.price.excess_mile_fee)}/mi over` : ''}</span>${o.mode === 'lease' && myMiles && o.price.miles_per_year && o.price.miles_per_year !== myMiles ? `<div class="hint ${o.price.miles_per_year < myMiles ? 'catch' : ''}">Allows ${(o.price.miles_per_year / 1000).toLocaleString()}k mi/yr vs your ${(myMiles / 1000).toLocaleString()}k${o.price.miles_per_year < myMiles ? `; ${usd(o.true_cost.breakdown?.mileage_penalty || 0)} overage priced in` : ''}</div>` : ''}`, 'The yearly mileage the lease allows. True cost prices in the expected overage at your own miles per year.')}
       ${row('Present-value total', (o) => `<span class="mono">${usd(o.true_cost.total)}</span>`, "All costs, discounted to today's money. True $/month is the level monthly payment with this same present value.")}
@@ -138,7 +157,7 @@ function adGap(o, c) {
   const a = advertised(o),
     b = advertised(c);
   if (a == null || b == null) return '';
-  const g = a - b;
+  const g = Math.round(a) - Math.round(b); // as the ads are shown
   if (g < 0) return `, even though its ad looks ${usd(-g)}/mo cheaper`;
   if (g === 0) return ', even though the ads show the same payment';
   return ` (the ads show a ${usd(g)}/mo gap)`;
@@ -160,4 +179,4 @@ function bdLegendInline() {
   return `<div class="legend">${BD_KEYS.map(([, l, t], i) => `<span data-tip="${esc(t)}"><i class="sw sq" style="background:var(--s${i + 1})"></i>${l}</span>`).join('')}</div>`;
 }
 
-export { saveCompare, updateCompareCount, toggleCompare, renderTray, renderCompare, adGap, bdBar, bdLegendInline };
+export { toast, saveCompare, updateCompareCount, toggleCompare, renderTray, renderCompare, adGap, bdBar, bdLegendInline };

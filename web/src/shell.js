@@ -127,6 +127,12 @@ async function route() {
       go('#/run/' + id);
       return;
     }
+    if (st === 'missing') {
+      view.innerHTML = `<div class="eyebrow">Not found</div><h1>There's no example search called "${esc(id)}"</h1><p class="lede">The link may be mistyped or from an older version. These are the example searches:</p><div class="demo-cards">${S.searches.map((x) => `<a class="demo-card" href="#/${page === 'offer' ? 'results' : page}/${esc(x.id)}"><div class="t">${esc(x.title)}</div></a>`).join('')}</div><p style="margin-top:14px"><a class="btn" href="#/search">&larr; Back to search</a></p>`;
+      document.title = 'Not found · Car-tographer' + (S.api ? ' (local)' : ' (demo)');
+      syncTabs(page);
+      return;
+    }
     if (st === 'error') {
       view.innerHTML = `<div class="empty"><p>Could not load this search: ${esc(S.loadError || 'unknown error')}.</p><a class="btn" href="#/search">Back to search</a></div>`;
       return;

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { importQuote, _test } from "../server/import.mjs";
+import { importQuote, placeByCost, _test } from "../server/import.mjs";
 import { trueCost } from "../rank/rank.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -62,6 +62,16 @@ await t("rank_if_added against an existing search", async () => {
   const results = { search: { assumptions: { tax_rate: 0.08625 } }, offers: [300, 350, 450, 500].map((m, i) => ({ id: "x" + i, mode: "lease", rank: i + 1, true_cost: { monthly_all_in: m } })) };
   const r = await importQuote({ rows: [{ mode: "lease", make: "Honda", model: "Civic", trim: "Sport", year: 2026, monthly: 249, due_at_signing: 2999, term_months: 36, miles_per_year: 10000 }] }, { useLlm: false, results });
   assert.equal(r.rank_if_added[0].of, 5); assert.ok(r.rank_if_added[0].rank >= 1 && r.rank_if_added[0].rank <= 5);
+});
+
+await t("rank_if_added: an added quote goes by its true $/mo among offers anyone can get, not behind cheaper loyalty-only ones", async () => {
+  // #1-#4 anyone can get ($300-$356), then loyalty-only offers ranked after them although cheaper ($250, $280)
+  const live = [300, 340, 356, 356, 250, 280].map((m, i) => ({ id: "x" + i, mode: "lease", rank: i + 1, true_cost: { monthly_all_in: m } }));
+  assert.equal(placeByCost(live, 354), 3, "before the $356 rows (the old count said 5: it counted the cheaper loyalty offers)");
+  assert.equal(placeByCost(live, 100), 1);
+  assert.equal(placeByCost(live, 999), 5, "after every unconditional offer, before the conditional group");
+  assert.equal(placeByCost([...live, { rank: null, true_cost: { monthly_all_in: 1 } }], 354), 3, "unranked offers don't count");
+  assert.equal(placeByCost([], 354), 1);
 });
 
 await t("files: HTML is converted to text here (links are not followed); PDF/image go to the model as one readable file; size/type limits", async () => {

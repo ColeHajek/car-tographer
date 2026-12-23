@@ -248,6 +248,7 @@ export function applyAnswer(search, answer) {
   const s = applyAnswerCore(search, answer);
   // what the reply should say this turn (both the engine and the browser show these before the next question)
   const text = answer && typeof answer === "object" && !Array.isArray(answer) && "text" in answer ? String(answer.text ?? "") : null;
+  reaskIfUnanswered(search, s, text);
   const notes = [];
   const ch = describeChanges(search, s, search.meta?.pending ?? null, areaLabel).filter((c) => !(s.meta.deal_reply && c.startsWith("deal: ")));
   if (ch.length) notes.push(`${text && correctionCue(text) ? "Updated" : changeVerb(search, s)}: ${ch.join("; ")}.`);
@@ -266,6 +267,21 @@ export function applyAnswer(search, answer) {
   for (const k of s.meta.defaulted ?? []) if (!(search.meta.defaulted ?? []).includes(k) && s.meta.notes?.[k]) notes.push(s.meta.notes[k]);
   s.meta.notices = notes;
   return s;
+}
+// A typed correction to something else ("actually make it 12k miles") while a question is on screen: the core marks
+// that question asked, so it would never come back and later gets a default. If the turn changed other fields and the
+// question is still unanswered, keep it pending so it is asked again (after the "Updated: …" notice). A typed "none"
+// is an answer, so it is left alone.
+function reaskIfUnanswered(before, s, text) {
+  const slot = before.meta?.pending;
+  // required slots come back by themselves (with their own follow-up wording); this is for optional ones like loyalty
+  if (text == null || !slot || !SLOTS[slot] || SLOTS[slot].required(s) || isNoneAnswer(text)) return;
+  const strip = (x) => JSON.stringify({ ...x, meta: null });
+  if (strip(before) === strip(s)) return;
+  const asked = s.meta.asked.filter((k) => k !== slot);
+  if (!missingSlots({ ...s, meta: { ...s.meta, asked } }).includes(slot)) return;
+  s.meta.asked = asked;
+  s.meta.pending = slot;
 }
 /** "Updated" when the turn changed something the shopper had already set; "Noted" when it only filled empty fields. */
 export function changeVerb(a, b) {

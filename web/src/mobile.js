@@ -1,8 +1,8 @@
 // Phone layout (≤ 720px): a presentation layer over the same state and logic as the desktop views.
 // Bottom tab bar (Search / Run / Results / Saved), swipeable result cards, the filters and offer detail as bottom
 // sheets, and a compact compare table. Desktop markup is untouched; the phone-only parts are hidden above 720px.
-import { $, $$, S, clamp, esc, glossify, usd } from './util.js';
-import { advertised, dealerOf, financed, hidden, otd, trimKey, trueMo, vName } from './offers.js';
+import { $, $$, S, clamp, esc, glossify, usd, usdDiff } from './util.js';
+import { advertised, dealerOf, financed, otd, trimKey, trueMo, vName } from './offers.js';
 import { isUser } from './quote.js';
 
 const MQ = matchMedia('(max-width: 720px)');
@@ -80,7 +80,7 @@ function gapBar(o) {
   if (a == null || !(t > 0) || a > t) return '';
   const w = clamp(Math.round((a / t) * 100), 4, 100);
   return `<div class="m-gap" role="img" aria-label="Ad payment ${usd(a)} is ${w}% of the ${usd(t)} true monthly cost"><i class="a" style="width:${w}%"></i><i class="b" style="width:${100 - w}%"></i></div>
-    <div class="m-gaplg num"><span>Ad shows ${usd(a)}</span><span class="m-red">+${usd(hidden(o))} the ad leaves out</span></div>`;
+    <div class="m-gaplg num"><span>Ad shows ${usd(a)}</span><span class="m-red">+${usdDiff(t, a)} the ad leaves out</span></div>`;
 }
 function kv(o) {
   const lease = o.mode === 'lease',

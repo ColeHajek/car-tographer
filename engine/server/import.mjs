@@ -92,6 +92,20 @@ export function cleanAssumptions(input) {
 }
 
 /** Validate rows one by one (keep the good ones), price them, label them. */
+// Where an added offer would land among the ranked offers ("would rank #N"). The ranking puts offers anyone can get
+// first, cheapest first, then offers with conditions (loyalty-only and the like), cheapest first. An added quote has no
+// conditions, so it goes just before the first offer of the first group that costs more, never behind a cheaper
+// conditional offer. The groups' boundary is where the monthly cost drops in rank order. (Mirrors web/src/logic.js.)
+export function placeByCost(ranked, monthly) {
+  const list = ranked.filter((o) => o.rank != null).sort((a, b) => a.rank - b.rank);
+  let prev = -Infinity;
+  for (let i = 0; i < list.length; i++) {
+    const c = list[i].true_cost.monthly_all_in;
+    if (c > monthly || c < prev) return i + 1;
+    prev = c;
+  }
+  return list.length + 1;
+}
 function finish(rawRows, dealerName, assumptions, source, warnings, rankAgainst) {
   const rows = [], problems = [];
   const now = new Date().toISOString().slice(0, 16).replace("T", " ");
@@ -111,7 +125,7 @@ function finish(rawRows, dealerName, assumptions, source, warnings, rankAgainst)
   const out = { offers, rows, source, warnings };
   if (rankAgainst?.length) {
     const live = rankAgainst.filter((o) => o.rank);
-    out.rank_if_added = offers.map((o) => ({ id: o.id, rank: 1 + live.filter((x) => x.mode === o.mode && x.true_cost.monthly_all_in < o.true_cost.monthly_all_in).length, of: live.filter((x) => x.mode === o.mode).length + 1 }));
+    out.rank_if_added = offers.map((o) => { const same = live.filter((x) => x.mode === o.mode); return { id: o.id, rank: placeByCost(same, o.true_cost.monthly_all_in), of: same.length + 1 }; });
   }
   return out;
 }

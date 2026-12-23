@@ -79,6 +79,37 @@ function extractQuote(text) {
     fine_print: String(text).slice(0, 600),
   };
 }
+// The row validator speaks in field keys ("monthly must be a plain number, got -50"); say it in the form's words.
+const FIELD_LABEL = {
+  dealer_name: 'Dealer',
+  year: 'Year',
+  make: 'Make',
+  model: 'Model',
+  trim: 'Trim',
+  monthly: 'Monthly payment',
+  due_at_signing: 'Due at signing',
+  term_months: 'Term',
+  finance_term_months: 'Loan term',
+  miles_per_year: 'Miles per year',
+  sale_price: 'Price',
+  apr: 'APR',
+  msrp: 'MSRP',
+  acquisition_fee: 'Acquisition fee',
+  doc_fee: 'Doc fee',
+  fine_print: 'Fine print',
+};
+function plainError(e) {
+  const label = (k) => FIELD_LABEL[k] || k.replace(/_/g, ' ');
+  let m;
+  if ((m = /^(\w+) must be a plain number, got (.*)$/.exec(e)))
+    return /^"?-/.test(m[2]) ? `${label(m[1])} can't be negative.` : `${label(m[1])}: enter just the number, like 249 (no $ or letters).`;
+  if ((m = /^(\w+) must be a whole number$/.exec(e))) return `${label(m[1])}: use a whole number.`;
+  if ((m = /^(\w+) required for (\w+)$/.exec(e))) return `${label(m[1])} is needed for ${m[2] === 'lease' ? 'a lease' : 'this deal'}.`;
+  if ((m = /^(\w+) is longer than (\d+) chars/.exec(e))) return `${label(m[1])} is too long (${m[2]} characters at most).`;
+  if (/offers need sale_price, or monthly together with apr/.test(e))
+    return 'Add the price, or the monthly payment together with the APR and the loan term.';
+  return e.replace(/\b([a-z]+(?:_[a-z]+)+)\b/g, (k) => label(k));
+}
 function quoteForm(p = {}) {
   const mode = S.search?.mode || 'lease',
     lease = mode === 'lease';
@@ -113,7 +144,7 @@ function openQuote(tab = 'type', prefill = null, note = '') {
     <div class="drawer-b">
       <div class="seg" role="tablist" aria-label="How to add it">${[
         ['paste', 'Paste text'],
-        ['file', 'Upload a saved page or PDF'],
+        ['file', S.api ? 'Upload a saved page or PDF' : 'Upload a saved page'],
         ['type', 'Type the numbers'],
       ]
         .map(
@@ -256,7 +287,15 @@ function priceLocally(row, err, close) {
     // Same validator and required set as /api/import for user-added rows (source: "user_added").
     const errors = validateRows([row]).errors || [];
     if (errors?.length)
-      return err('Please check: <ul>' + errors.map((e) => `<li>${esc(e.replace(/^row 0 \([^)]*\):\s*/, ''))}</li>`).join('') + '</ul>');
+      return err(
+        'Please check: <ul>' +
+          // one message per field: a bad number also makes the field "missing", so drop that second message
+          [...new Set(errors.map((e) => e.replace(/^row 0 \([^)]*\):\s*/, '')))]
+            .filter((e, _i, all) => !(/ required for /.test(e) && all.some((x) => x.startsWith(e.split(' ')[0] + ' must be'))))
+            .map((e) => `<li>${esc(plainError(e))}</li>`)
+            .join('') +
+          '</ul>',
+      );
     const offer = offerFromRow(row, quoteAssumptions(), { id: 'u-' + Date.now().toString(36), source: 'user_added' });
     addUserOffers([{ ...offer, dealer_id: 'user-added', dealer_name: row.dealer_name }], close);
   }

@@ -5,7 +5,7 @@ import { rankOffers } from '../../engine/rank/rank.mjs';
 
 import { validateArea } from '../../engine/lib/area.mjs';
 import { S, getJSON } from './util.js';
-import { saveCompare } from './compare.js';
+import { renderCompare, saveCompare } from './compare.js';
 import { isUser, mergeUserOffers } from './quote.js';
 import { areaText, ensureAreaGeo, userPlace, zipState } from './intake.js';
 import { renderResults } from './results.js';
@@ -63,6 +63,8 @@ async function loadSearch(id) {
       return 'error';
     }
   }
+  // an id that names no example (a mistyped or old link) is reported, never swapped for the first example silently
+  if (id && !S.searches.some((x) => x.id === id)) return 'missing';
   const s = S.searches.find((x) => x.id === id) || S.searches[0];
   if (!s) return 'error';
   if (S.search?.id === s.id) {
@@ -91,6 +93,11 @@ const recordedOn = (s, offers) =>
       .pop() ||
     ''
   ).slice(0, 10) || null;
+// Re-draw whichever search view is showing after the area check finishes (never swap one view for another)
+function rerenderView() {
+  if (/^#\/compare\//.test(location.hash)) renderCompare();
+  else if (/^#\/(results|offer)\//.test(location.hash)) renderResults();
+}
 function areaFilterFor(s) {
   const n = S.demoNotice,
     ua = S.it?.search?.area;
@@ -109,12 +116,12 @@ function areaFilterFor(s) {
         n.areaApplies = false;
         n.areaNote = `This example is from ${s.area?.label || 'another area'}; your ${areaText(S.it.search) || 'search'} area isn't applied.`;
         S.areaInside = null;
-        if (/^#\/(results|offer|compare)\//.test(location.hash)) renderResults();
+        rerenderView(); // (the compare page used to be replaced by the results here)
         return;
       }
       n.areaNote = null;
       S.areaInside = { id: s.id, set: inside };
-      if (/^#\/(results|offer|compare)\//.test(location.hash)) renderResults();
+      rerenderView(); // (the compare page used to be replaced by the results here)
     })
     .catch(() => {});
 }

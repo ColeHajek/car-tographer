@@ -786,14 +786,7 @@ async function intakeAnswer(ans, label) {
     });
     return redrawIntake(prevQ.chips?.length ? '.it-chips button' : '#itIn');
   }
-  // A typed correction to something else ("actually make it 12k miles") while a question is on screen: the rules
-  // mark that question asked anyway, so it would never come back. If it is still unanswered, ask it again
-  // (after the "Updated: …" notice). A typed "none" is an answer, so it is left alone.
-  if (typed && prevQ?.slot && JSON.stringify({ ...T.search, meta: null }) !== prevS && !Intake.isNoneAnswer(ans.text)) {
-    const asked = (T.search.meta?.asked || []).filter((k) => k !== prevQ.slot);
-    const probe = { ...T.search, meta: { ...T.search.meta, asked } };
-    if (Intake.missingSlots(probe).includes(prevQ.slot)) T.search = { ...probe, meta: { ...probe.meta, pending: prevQ.slot } };
-  }
+  // (a typed correction that leaves the on-screen question unanswered: Intake.applyAnswer keeps it pending)
   rulesNext();
   redrawIntake(focusTarget());
 }
@@ -1342,6 +1335,10 @@ function userPlace(s) {
     /san francisco|bay area|oakland|san jose|berkeley|palo alto|fremont/.test(text);
   return { zip, state, bay };
 }
+// Body types of the example searches' models (the demo has no body field), for "an SUV" style requests
+const DEMO_BODY = { civic: 'sedan', accord: 'sedan', camry: 'sedan', rav4: 'suv', 'model 3': 'sedan', 'model y': 'suv' };
+const bodyFits = (x, s) =>
+  (s.body || []).some((b) => x.vehicles.some((v) => DEMO_BODY[v.toLowerCase().split(' ').slice(1).join(' ')] === b));
 function demoMatch(s) {
   return scoreDemos(s, S.searches, userPlace(s), zipState); // scoring rules: logic.js
 }
@@ -1484,13 +1481,24 @@ function demoBanner(s) {
         : '') +
     (() => {
       const miss = (n.userModelNames || []).filter((m) => !s.vehicles.some((v) => v.toLowerCase().includes(m.toLowerCase())));
-      return miss.length && !modelsDiffer ? `<span>This example has no ${esc(miss.join(' or '))} offers.</span>` : '';
+      if (miss.length && !modelsDiffer) return `<span>This example has no ${esc(miss.join(' or '))} offers.</span>`;
+      // models in the example that the shopper didn't ask for (e.g. Accords when they asked for a Civic)
+      const asked = (n.userModelNames || []).map((m) => m.toLowerCase());
+      const extra = asked.length && !modelsDiffer ? s.vehicles.filter((v) => !asked.some((m) => v.toLowerCase().includes(m))) : [];
+      return extra.length ? `<span>It also has ${esc(extra.join(' and '))} offers; untick them under Filters → Model.</span>` : '';
     })() +
     (S.form?.pick?.n
       ? `<span><b>These example offers are not from the dealers you picked.</b> All dealers and offers in this demo are fictional.</span>`
       : '') +
     (S.areaInside?.id === s.id
-      ? `<span>Only dealers inside your area are shown.</span>`
+      ? (() => {
+          // say what the area filter actually did: often every example dealer is already inside it
+          const n0 = S.dealers.length,
+            k = S.dealers.filter((d) => S.areaInside.set.has(d.id)).length;
+          return k >= n0
+            ? `<span>All ${n0} example dealers are inside your area, so none are hidden.</span>`
+            : `<span>Only the ${k} of ${n0} example dealers inside your area are shown.</span>`;
+        })()
       : areaText(S.it?.search)
         ? `<span>${esc(n.areaNote || `This example is from ${s.area?.label || 'another area'}; your ${areaText(S.it.search)} area isn't applied.`)}</span>`
         : '') +
@@ -1541,6 +1549,10 @@ async function startSearchFromIntake() {
           sameDeal = r;
           break;
         }
+    // An example that fits the body type (or models) AND the place beats one that only shares the deal type:
+    // "lease an SUV near 78701" is closer to the Austin RAV4 example than to the SF Civic leases.
+    const near = ranked.find((r) => r.place && (r.veh > 0 || bodyFits(r.x, s)));
+    if (near && near !== sameDeal && !(sameDeal && (sameDeal.veh > 0 || sameDeal.place))) sameDeal = near;
     if (!sameDeal) {
       T.demoOffer = { none: true, request, others: ranked.map((r) => r.x.id) };
       return redrawIntake('#demoOffer');

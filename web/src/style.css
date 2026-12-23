@@ -4816,3 +4816,25 @@ body.has-tray #view {
     opacity: 0;
   }
 }
+
+/* side-effect messages ("Compare holds 4 offers, so … was taken out") */
+.toast {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 78px;
+  z-index: 50;
+  max-width: min(520px, calc(100vw - 24px));
+  padding: 10px 14px;
+  background: var(--surface-1);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--label);
+  box-shadow: var(--shadow);
+  font-size: 14px;
+}
+@media (max-width: 720px) {
+  .toast {
+    bottom: calc(var(--tab-h) + 12px + env(safe-area-inset-bottom));
+  }
+}

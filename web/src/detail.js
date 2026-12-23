@@ -1,4 +1,4 @@
-import { $, $$, BD_KEYS, MODES, S, esc, gl, glossify, pct, usd } from './util.js';
+import { $, $$, BD_KEYS, MODES, S, esc, gl, glossify, pct, usd, usdDiff } from './util.js';
 import {
   OWN_MONTHS,
   advertised,
@@ -18,12 +18,20 @@ import {
 } from './offers.js';
 import { isUser, removeUserOffer } from './quote.js';
 import { setTitle } from './shell.js';
+import { rankIfAdded } from './logic.js';
 import { bdBar, toggleCompare } from './compare.js';
 import { bindSheet, detailActsHTML, detailCatchesHTML, detailTopHTML, isPhone } from './mobile.js';
 
 import { renderResults } from './results.js';
 
 /* ---------------- detail drawer ---------------- */
+// "#3 of 54"; a quote you added has no rank of its own, so say where it would land among that trim's offers
+function trimRankText(o) {
+  const same = S.offers.filter((x) => trimKey(x) === trimKey(o) && !isUser(x));
+  if (!isUser(o)) return `#${o.rank_in_trim ?? '–'} of ${same.length}`;
+  const ranked = same.filter((x) => x.rank_in_trim != null).map((x) => ({ rank: x.rank_in_trim, true_cost: x.true_cost }));
+  return `≈#${rankIfAdded(ranked, trueMo(o))} of ${same.length + 1} (your quote)`;
+}
 function openDetail(id) {
   const o = S.offers.find((x) => x.id === id);
   if (!o) return;
@@ -49,7 +57,7 @@ function openDetail(id) {
         ${
           o.mode === 'lease'
             ? `<div class="box"><div class="hint">Advertised</div><div class="big">${a != null ? usd(a) : '–'}</div><div class="hint">per month · ${usd(o.price.due_at_signing)} ${gl('due at signing')}</div></div>
-        <div class="arrow">${a != null ? `+${usd(trueMo(o) - a)}<br/>not in the ad` : '&rarr;'}</div>`
+        <div class="arrow">${a != null ? `+${usdDiff(trueMo(o), a)}<br/>not in the ad` : '&rarr;'}</div>`
             : `<div class="box"><div class="hint">Out the door</div><div class="big">${otd(o) != null ? usd(otd(o)) : '–'}</div><div class="hint">sale ${usd(o.price.sale_price)} + tax + fees${o.mode === 'used' ? ` · ${o.vehicle.year ?? ''} · ${o.vehicle.mileage != null ? o.vehicle.mileage.toLocaleString() + ' mi' : 'mileage not listed'}` : ''}</div></div>
         <div class="arrow"><span class="hint">Financed (dealer)</span><br/>${esc(financed(o))}${myLoan(o) ? `<br/><span class="mine">With your ${myLoan(o).apr}% loan: <b>${usd(myLoan(o).pay)}/mo</b> over ${myLoan(o).n} mo</span>` : ''}</div>`
         }
@@ -82,7 +90,7 @@ function openDetail(id) {
         ${d.phone ? `<dt>Dealer phone</dt><dd>${esc(d.phone)} <span class="faint">(fictional)</span></dd>` : ''}
         <dt>Offer expires</dt><dd>${esc(o.flags?.expires || '–')}</dd>
         <dt>Status</dt><dd>${verifiedBadge(o)}</dd>
-        <dt>Rank in trim</dt><dd>#${o.rank_in_trim ?? '–'} of ${S.offers.filter((x) => trimKey(x) === trimKey(o)).length}</dd>
+        <dt>Rank in trim</dt><dd>${trimRankText(o)}</dd>
       </dl></section>
       ${
         isUser(o)

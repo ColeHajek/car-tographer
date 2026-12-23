@@ -374,7 +374,7 @@ t("first look: honest browser identity (no HeadlessChrome rewrite); docs link th
   assert.match(pw, /const userAgent = `\$\{baseUA\} \$\{UA_SUFFIX\}`;/);
   const docs = path.join(ENGINE_DIR, "..", "docs");
   const dealers = fs.readFileSync(path.join(docs, "DEALERS.md"), "utf8");
-  assert.match(dealers, /https:\/\/github\.com\/REPO_OWNER\/car-tographer\/issues\/new\?template=dealer-removal\.yml/);
+  assert.match(dealers, /https:\/\/github\.com\/ColeHajek\/car-tographer\/issues\/new\?template=dealer-removal\.yml/);
   assert.ok(!/REMOVAL_EMAIL/.test(dealers));
   for (const f of fs.readdirSync(docs).filter((x) => x.endsWith(".md"))) assert.ok(!/\]\(\.\.\/\.\.\/issues/.test(fs.readFileSync(path.join(docs, f), "utf8")), f);
   const arch = fs.readFileSync(path.join(docs, "ARCHITECTURE.md"), "utf8");

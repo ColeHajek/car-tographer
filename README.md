@@ -3,7 +3,7 @@
 
 **Maps car deals by true cost.** Tell it what you want in plain English. AI agents read local dealers' offers, fine print included, and rank every lease or purchase by what you'd actually pay each month.
 
-**[▶ Try the live demo](https://REPO_OWNER.github.io/car-tographer/)** · [How it works](#how-it-works) · [Quick start](#quick-start) · [Architecture](docs/ARCHITECTURE.md) · [Responsible use](docs/RESPONSIBLE_USE.md)
+**[▶ Try the live demo](https://ColeHajek.github.io/car-tographer/)** · [How it works](#how-it-works) · [Quick start](#quick-start) · [Architecture](docs/ARCHITECTURE.md) · [Responsible use](docs/RESPONSIBLE_USE.md)
 
 > **Status: early, working prototype.** Tested on real dealer websites in small runs of a few dealers at a time. Expect rough edges, and always confirm numbers with the dealer.
 
@@ -53,7 +53,7 @@ You need Google Chrome, [Node.js](https://nodejs.org/) 20 or newer, and a Claude
 1. **Install Claude Code**, following [Anthropic's setup guide](https://code.claude.com/docs/en/setup). Then run `claude` once and **sign in yourself**. Car-tographer never sees your sign-in.
 2. **Get the code:**
    ```bash
-   git clone https://github.com/REPO_OWNER/car-tographer.git
+   git clone https://github.com/ColeHajek/car-tographer.git
    cd car-tographer
    (cd engine && npm install)        # uses your installed Chrome; no browser download
    (cd web && npm install && npm run build)

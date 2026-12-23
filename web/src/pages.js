@@ -87,7 +87,7 @@ function installHTML() {
     <p>You need <b>Node.js 20</b> or newer, <b>Google Chrome</b>, and a <b>Claude Pro or Max</b> subscription you're signed in to (Car-tographer uses your own AI plan; nothing is sent to us).</p>
     <ol class="install-steps">
       <li><b>Install Claude Code</b> and run <code>claude</code> once to sign in yourself (Car-tographer never sees your sign-in).</li>
-      <li>Get the code and install it: <pre><code>git clone ${esc(REPO_URL ? REPO_URL.replace(/\/?$/, '.git') : 'https://github.com/REPO_OWNER/car-tographer.git')}
+      <li>Get the code and install it: <pre><code>git clone ${esc(REPO_URL ? REPO_URL.replace(/\/?$/, '.git') : 'https://github.com/ColeHajek/car-tographer.git')}
 cd car-tographer
 (cd engine &amp;&amp; npm install)        # uses your installed Chrome
 (cd web &amp;&amp; npm install &amp;&amp; npm run build)</code></pre></li>

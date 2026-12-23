@@ -18,7 +18,7 @@ This release publishes **no dealer directory**: the project lists no dealerships
 **Never visit my site** (`never_visit`): your domain goes on a list that every copy of Car-tographer enforces. The engine refuses to open any page on your domain, exactly like its built-in "never visit" list, even when a shopper pastes your address. No setting lets a user override it.
 
 ### How to ask
-- **Open a GitHub issue** with the form [**Dealer: never visit my site**](https://github.com/REPO_OWNER/car-tographer/issues/new?template=dealer-removal.yml). This is the way to ask. You only need your website domain. The issue is public, so don't put names, phone numbers or email addresses in it.
+- **Open a GitHub issue** with the form [**Dealer: never visit my site**](https://github.com/ColeHajek/car-tographer/issues/new?template=dealer-removal.yml). This is the way to ask. You only need your website domain. The issue is public, so don't put names, phone numbers or email addresses in it.
 - **Robots.txt already works**, with no request needed, and stops Car-tographer on your site immediately. To block only Car-tographer and leave search engines alone, add:
   ```
   User-agent: car-tographer

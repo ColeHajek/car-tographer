@@ -3,4 +3,4 @@
 export const AUTHOR_LINKS = [];
 
 // The public repository (filled in at publish). The header and footer show "View on GitHub" when it is set.
-export const REPO_URL = 'https://github.com/REPO_OWNER/car-tographer';
+export const REPO_URL = 'https://github.com/ColeHajek/car-tographer';

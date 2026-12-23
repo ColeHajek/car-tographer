@@ -1,0 +1,171 @@
+[
+ {
+  "id": "lease-civic-accord-sf",
+  "title": "Honda Civic & Accord leases near San Francisco, CA",
+  "mode": "lease",
+  "area": {
+   "label": "San Francisco Bay Area, CA",
+   "zip": "94103",
+   "radius_miles": 60,
+   "center": {
+    "lat": 37.7726,
+    "lng": -122.4099
+   }
+  },
+  "vehicles": [
+   "Honda Civic",
+   "Honda Accord"
+  ],
+  "assumptions": {
+   "tax_rate": 0.08625,
+   "miles_per_year": 10000,
+   "registration_first_year": 450,
+   "registration_renewal": 300,
+   "discount_rate": 0.05
+  },
+  "run": {
+   "started": "2026-12-22T10:00:00-08:00",
+   "minutes": 15,
+   "agents": 8,
+   "dealers_found": 42,
+   "dealers_read": 41,
+   "dealers_blocked": 1,
+   "offers_found": 260
+  },
+  "offers_file": "offers-lease-civic-accord-sf.json",
+  "dealers_file": "dealers-sf.json",
+  "data_note": {
+   "kind": "fictional",
+   "text": "Fully fictional demo data."
+  }
+ },
+ {
+  "id": "new-rav4-camry-austin",
+  "title": "New Toyota RAV4 & Camry near Austin, TX",
+  "mode": "new",
+  "area": {
+   "label": "Greater Austin, TX",
+   "zip": "78701",
+   "radius_miles": 40,
+   "center": {
+    "lat": 30.2711,
+    "lng": -97.7437
+   }
+  },
+  "vehicles": [
+   "Toyota RAV4",
+   "Toyota Camry"
+  ],
+  "assumptions": {
+   "tax_rate": 0.0625,
+   "miles_per_year": 10000,
+   "registration_first_year": 115,
+   "registration_renewal": 82,
+   "discount_rate": 0.05
+  },
+  "run": {
+   "started": "2026-12-22T10:00:00-08:00",
+   "minutes": 9,
+   "agents": 6,
+   "dealers_found": 18,
+   "dealers_read": 17,
+   "dealers_blocked": 1,
+   "offers_found": 120
+  },
+  "offers_file": "offers-new-rav4-camry-austin.json",
+  "dealers_file": "dealers-austin.json",
+  "data_note": {
+   "kind": "fictional",
+   "text": "Fully fictional demo data."
+  }
+ },
+ {
+  "id": "used-model3-modely-seattle",
+  "title": "Used Tesla Model 3 & Model Y near Seattle, WA",
+  "mode": "used",
+  "area": {
+   "label": "Greater Seattle, WA",
+   "zip": "98101",
+   "radius_miles": 40,
+   "center": {
+    "lat": 47.6114,
+    "lng": -122.3305
+   }
+  },
+  "vehicles": [
+   "Tesla Model 3",
+   "Tesla Model Y"
+  ],
+  "assumptions": {
+   "tax_rate": 0.1055,
+   "miles_per_year": 10000,
+   "registration_first_year": 450,
+   "registration_renewal": 300,
+   "discount_rate": 0.05
+  },
+  "run": {
+   "started": "2026-12-22T10:00:00-08:00",
+   "minutes": 7,
+   "agents": 5,
+   "dealers_found": 15,
+   "dealers_read": 15,
+   "dealers_blocked": 0,
+   "offers_found": 80
+  },
+  "offers_file": "offers-used-tesla-seattle.json",
+  "dealers_file": "dealers-seattle.json",
+  "data_note": {
+   "kind": "fictional",
+   "text": "Fully fictional demo data."
+  }
+ },
+ {
+  "id": "lease-civic-accord-ca",
+  "title": "Honda Civic & Accord leases, California",
+  "mode": "lease",
+  "area": {
+   "label": "California (6 metro areas)",
+   "zip": "90012",
+   "radius_miles": 500,
+   "center": {
+    "lat": 34.0614,
+    "lng": -118.2385
+   }
+  },
+  "vehicles": [
+   "Honda Civic",
+   "Honda Accord"
+  ],
+  "assumptions": {
+   "tax_rate": 0.0975,
+   "miles_per_year": 10000,
+   "registration_first_year": 450,
+   "registration_renewal": 300,
+   "discount_rate": 0.05
+  },
+  "run": {
+   "started": "2026-12-18T10:00:00-08:00",
+   "minutes": 15,
+   "agents": 8,
+   "dealers_found": 110,
+   "dealers_read": 110,
+   "dealers_blocked": 0,
+   "offers_found": 658
+  },
+  "offers_file": "offers-lease-civic-accord-ca.json",
+  "dealers_file": "dealers-ca.json",
+  "data_note": {
+   "kind": "real",
+   "text": "Real advertised lease offers collected from California Honda dealers in December 2026. Dealer names, locations, VINs and ad text are fictional or removed; numbers may contain errors."
+  },
+  "collected": "2026-12",
+  "collected_by": {
+   "method": "hand-run Claude agents, before this engine existed (not an engine run)",
+   "sites_visited": 127,
+   "offers_collected": 830,
+   "offers_in_demo": 658,
+   "dealers_in_demo": 110,
+   "note": "After checks and exclusions, this demo keeps the offers and dealers counted in run."
+  }
+ }
+]

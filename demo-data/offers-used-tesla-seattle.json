@@ -1,0 +1,4793 @@
+[
+ {
+  "id": "u-0048",
+  "dealer_id": "d-seattle-02",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2020,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 63030,
+   "vin": "DEMOD9X0UXDRKFS5K",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 311.11,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 18490,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 416.22,
+   "total": 22148,
+   "breakdown": {
+    "payments": 18667,
+    "due_at_signing": 2000,
+    "tax": 1951,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 21091
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "4.99% APR is from a credit union; you must qualify and join",
+   "63,030 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2020 Model 3 RWD with 63,030 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:51:00-08:00"
+  },
+  "rank": 1,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/drizzlecrown-motorworks/specials"
+ },
+ {
+  "id": "u-0019",
+  "dealer_id": "d-seattle-12",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2020,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 65080,
+   "vin": "DEMOKTR0C4YATDCPP",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 292.99,
+   "due_at_signing": 4000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 21190,
+   "apr": 6.99
+  },
+  "true_cost": {
+   "monthly_all_in": 422.97,
+   "total": 26373,
+   "breakdown": {
+    "payments": 21095,
+    "due_at_signing": 4000,
+    "tax": 2236,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 24076
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "65,080 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2020 Model Y Long Range with 65,080 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:21:00-08:00"
+  },
+  "rank": 2,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/glacierteasel-auto-center/specials"
+ },
+ {
+  "id": "u-0057",
+  "dealer_id": "d-seattle-02",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 57480,
+   "vin": "DEMOJ0L8TZVAARYAX",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 313.38,
+   "due_at_signing": 3000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 20390,
+   "apr": 8.99
+  },
+  "true_cost": {
+   "monthly_all_in": 425.88,
+   "total": 26554,
+   "breakdown": {
+    "payments": 22563,
+    "due_at_signing": 3000,
+    "tax": 2151,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 23191
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Listing mentions a prior accident; ask for the history report",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2021 Model 3 RWD with 57,480 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:19:00-08:00"
+  },
+  "rank": 3,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/drizzlecrown-motorworks/specials"
+ },
+ {
+  "id": "u-0049",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 56470,
+   "vin": "DEMO586CVJU5R6CEU",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 308.88,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 18790,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 433.38,
+   "total": 23061,
+   "breakdown": {
+    "payments": 18533,
+    "due_at_signing": 3000,
+    "tax": 1982,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 21422
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2021 Model 3 RWD with 56,470 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:53:00-08:00"
+  },
+  "rank": 4,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0034",
+  "dealer_id": "d-seattle-07",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 46480,
+   "vin": "DEMOJNYPX043EPH7T",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 356.1,
+   "due_at_signing": 2000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 23190,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 457.13,
+   "total": 28503,
+   "breakdown": {
+    "payments": 25639,
+    "due_at_signing": 2000,
+    "tax": 2447,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 26287
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 46,480 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:02:00-08:00"
+  },
+  "rank": 5,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/ferrylark-motorworks/specials"
+ },
+ {
+  "id": "u-0062",
+  "dealer_id": "d-seattle-01",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2020,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 72120,
+   "vin": "DEMOK616GNYV7K6JF",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 20490,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 457.84,
+   "total": 24363,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 20490,
+    "tax": 2162,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 23302
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "72,120 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2020 Model Y Long Range with 72,120 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:36:00-08:00"
+  },
+  "rank": 6,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/firmantle-motors/specials"
+ },
+ {
+  "id": "u-0044",
+  "dealer_id": "d-seattle-02",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 54060,
+   "vin": "DEMO0TL8VLV11TE5E",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 20990,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 468.23,
+   "total": 24915,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 20990,
+    "tax": 2214,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 23854
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2021 Model 3 RWD with 54,060 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T11:17:00-08:00"
+  },
+  "rank": 7,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/drizzlecrown-motorworks/specials"
+ },
+ {
+  "id": "u-0012",
+  "dealer_id": "d-seattle-09",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 36300,
+   "vin": "DEMO0BUEZV5WUXJX3",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 366.93,
+   "due_at_signing": 3000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 25790,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 488.34,
+   "total": 30449,
+   "breakdown": {
+    "payments": 26419,
+    "due_at_signing": 3000,
+    "tax": 2721,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 29161
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "4.99% APR is from a credit union; you must qualify and join"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 36,300 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:01:00-08:00"
+  },
+  "rank": 8,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/madronaquill-auto-group/specials"
+ },
+ {
+  "id": "u-0025",
+  "dealer_id": "d-seattle-08",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 61320,
+   "vin": "DEMOERTUUBWYGGUPP",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 21990,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 489.01,
+   "total": 26021,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 21990,
+    "tax": 2320,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 24960
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "61,320 miles: check what is left of the battery and drive unit warranty",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Pre-owned 2021 Model 3 RWD with 61,320 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:52:00-08:00"
+  },
+  "rank": 9,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/salalridge-auto-mall/specials"
+ },
+ {
+  "id": "u-0071",
+  "dealer_id": "d-seattle-06",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 48450,
+   "vin": "DEMO29BEE0FYW98DM",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 21990,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 489.01,
+   "total": 26021,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 21990,
+    "tax": 2320,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 24960
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2021 Model 3 RWD with 48,450 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:27:00-08:00"
+  },
+  "rank": 10,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/mossbeacon-auto-plaza/specials"
+ },
+ {
+  "id": "u-0027",
+  "dealer_id": "d-seattle-15",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 43880,
+   "vin": "DEMO17C6BL6BYRLDR",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 22090,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 491.09,
+   "total": 26131,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 22090,
+    "tax": 2330,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 25070
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 RWD with 43,880 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:57:00-08:00"
+  },
+  "rank": 11,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/tidemadrona-auto-group/specials"
+ },
+ {
+  "id": "u-0011",
+  "dealer_id": "d-seattle-15",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 46410,
+   "vin": "DEMOJPAJU62WEGM30",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 364.4,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 21190,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 493.44,
+   "total": 26256,
+   "breakdown": {
+    "payments": 21864,
+    "due_at_signing": 3000,
+    "tax": 2236,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 24076
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Listing mentions a prior accident; ask for the history report",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 RWD with 46,410 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:04:00-08:00"
+  },
+  "rank": 12,
+  "rank_in_trim": 10,
+  "source_url": "https://example.com/tidemadrona-auto-group/specials"
+ },
+ {
+  "id": "u-0003",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 45070,
+   "vin": "DEMON23SXHSG0FBKJ",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 22890,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 507.71,
+   "total": 27016,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 22890,
+    "tax": 2415,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 25955
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 45,070 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:09:00-08:00"
+  },
+  "rank": 13,
+  "rank_in_trim": 11,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0079",
+  "dealer_id": "d-seattle-07",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 50150,
+   "vin": "DEMOS5X3CUFJTE4N8",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 371.46,
+   "due_at_signing": 4000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 25490,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 508.39,
+   "total": 31699,
+   "breakdown": {
+    "payments": 26745,
+    "due_at_signing": 4000,
+    "tax": 2689,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 28829
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 Long Range with 50,150 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:57:00-08:00"
+  },
+  "rank": 14,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/ferrylark-motorworks/specials"
+ },
+ {
+  "id": "u-0017",
+  "dealer_id": "d-seattle-11",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 58860,
+   "vin": "DEMODH8W8SEMHTL6Z",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 362.08,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 22290,
+   "apr": 6.99
+  },
+  "true_cost": {
+   "monthly_all_in": 512.09,
+   "total": 27249,
+   "breakdown": {
+    "payments": 21725,
+    "due_at_signing": 4000,
+    "tax": 2352,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 25292
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2021 Model 3 Long Range with 58,860 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:09:00-08:00"
+  },
+  "rank": 15,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/alderwren-motors/specials"
+ },
+ {
+  "id": "u-0073",
+  "dealer_id": "d-seattle-12",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 37290,
+   "vin": "DEMOJM6G3LZBB40YX",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 23190,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 513.94,
+   "total": 27347,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 23190,
+    "tax": 2447,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 26287
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 RWD with 37,290 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:05:00-08:00"
+  },
+  "rank": 16,
+  "rank_in_trim": 12,
+  "source_url": "https://example.com/glacierteasel-auto-center/specials"
+ },
+ {
+  "id": "u-0056",
+  "dealer_id": "d-seattle-09",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 62490,
+   "vin": "DEMOKN3DWZ87J9WJ9",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 23490,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 520.17,
+   "total": 27679,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 23490,
+    "tax": 2478,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 26618
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "62,490 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 62,490 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:51:00-08:00"
+  },
+  "rank": 17,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/madronaquill-auto-group/specials"
+ },
+ {
+  "id": "u-0021",
+  "dealer_id": "d-seattle-02",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 66060,
+   "vin": "DEMOG42XYS9ECR1JA",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 23790,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 526.4,
+   "total": 28011,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 23790,
+    "tax": 2510,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 26950
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "66,060 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 66,060 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:56:00-08:00"
+  },
+  "rank": 18,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/drizzlecrown-motorworks/specials"
+ },
+ {
+  "id": "u-0023",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 37260,
+   "vin": "DEMOFAX0L9PNYVRL6",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 423.29,
+   "due_at_signing": 2000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 23490,
+   "apr": 8.99
+  },
+  "true_cost": {
+   "monthly_all_in": 527.92,
+   "total": 32917,
+   "breakdown": {
+    "payments": 30477,
+    "due_at_signing": 2000,
+    "tax": 2689,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 28828
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Requires a $1,999 reconditioning and protection package"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 37,260 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only. Required reconditioning package is added to the advertised price.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:34:00-08:00"
+  },
+  "rank": 19,
+  "rank_in_trim": 13,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0058",
+  "dealer_id": "d-seattle-06",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 55220,
+   "vin": "DEMO6Y2HY2FHC36R6",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 377.14,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 23990,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 530.47,
+   "total": 28227,
+   "breakdown": {
+    "payments": 22629,
+    "due_at_signing": 4000,
+    "tax": 2531,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 27171
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "4.99% APR is from a credit union; you must qualify and join"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 55,220 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:18:00-08:00"
+  },
+  "rank": 20,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/mossbeacon-auto-plaza/specials"
+ },
+ {
+  "id": "u-0002",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 55520,
+   "vin": "DEMOYPUERXXALCB9Y",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 24090,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 532.64,
+   "total": 28342,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 24090,
+    "tax": 2541,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 27281
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 55,520 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:09:00-08:00"
+  },
+  "rank": 21,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0008",
+  "dealer_id": "d-seattle-05",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 62020,
+   "vin": "DEMO3TM227HG4CEG8",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 24090,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 532.64,
+   "total": 28342,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 24090,
+    "tax": 2541,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 27281
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "62,020 miles: check what is left of the battery and drive unit warranty",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 62,020 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:41:00-08:00"
+  },
+  "rank": 22,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/sprucequay-car-company/specials"
+ },
+ {
+  "id": "u-0039",
+  "dealer_id": "d-seattle-10",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Performance",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 53990,
+   "mileage": 61840,
+   "vin": "DEMO62HCFFF82N4ST",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 394.75,
+   "due_at_signing": 4000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 27490,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 534.97,
+   "total": 33356,
+   "breakdown": {
+    "payments": 28422,
+    "due_at_signing": 4000,
+    "tax": 2900,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31040
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "61,840 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2021 Model 3 Performance with 61,840 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:22:00-08:00"
+  },
+  "rank": 23,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/orcaspire-motors/specials"
+ },
+ {
+  "id": "u-0054",
+  "dealer_id": "d-seattle-05",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 65980,
+   "vin": "DEMOMHNWH8TAZJP1C",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 419.7,
+   "due_at_signing": 3000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 26290,
+   "apr": 8.99
+  },
+  "true_cost": {
+   "monthly_all_in": 541.74,
+   "total": 33779,
+   "breakdown": {
+    "payments": 30218,
+    "due_at_signing": 3000,
+    "tax": 2774,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 29714
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "65,980 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Performance with 65,980 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:29:00-08:00"
+  },
+  "rank": 24,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/sprucequay-car-company/specials"
+ },
+ {
+  "id": "u-0065",
+  "dealer_id": "d-seattle-07",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 33680,
+   "vin": "DEMO95GVLW71VHL90",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 24590,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 543.02,
+   "total": 28895,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 24590,
+    "tax": 2594,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 27834
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 33,680 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:46:00-08:00"
+  },
+  "rank": 25,
+  "rank_in_trim": 14,
+  "source_url": "https://example.com/ferrylark-motorworks/specials"
+ },
+ {
+  "id": "u-0055",
+  "dealer_id": "d-seattle-02",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 45900,
+   "vin": "DEMO38PS40NGVTG1M",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 24690,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 545.1,
+   "total": 29006,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 24690,
+    "tax": 2605,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 27945
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 45,900 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:16:00-08:00"
+  },
+  "rank": 26,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/drizzlecrown-motorworks/specials"
+ },
+ {
+  "id": "u-0013",
+  "dealer_id": "d-seattle-02",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 62670,
+   "vin": "DEMOLCLLLDV3NMTRU",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 24790,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 547.18,
+   "total": 29116,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 24790,
+    "tax": 2615,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 28055
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "62,670 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 62,670 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:22:00-08:00"
+  },
+  "rank": 27,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/drizzlecrown-motorworks/specials"
+ },
+ {
+  "id": "u-0020",
+  "dealer_id": "d-seattle-08",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 21410,
+   "vin": "DEMO7E0BDVPUJ2W5L",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 24790,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 547.18,
+   "total": 29116,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 24790,
+    "tax": 2615,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 28055
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 21,410 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:19:00-08:00"
+  },
+  "rank": 28,
+  "rank_in_trim": 15,
+  "source_url": "https://example.com/salalridge-auto-mall/specials"
+ },
+ {
+  "id": "u-0051",
+  "dealer_id": "d-seattle-10",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 73250,
+   "vin": "DEMO62T04CW2TGRZS",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 398.86,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 24390,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 552.89,
+   "total": 29420,
+   "breakdown": {
+    "payments": 23931,
+    "due_at_signing": 4000,
+    "tax": 2573,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 27613
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "73,250 miles: check what is left of the battery and drive unit warranty",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 73,250 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:08:00-08:00"
+  },
+  "rank": 29,
+  "rank_in_trim": 10,
+  "source_url": "https://example.com/orcaspire-motors/specials"
+ },
+ {
+  "id": "u-0038",
+  "dealer_id": "d-seattle-15",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 44960,
+   "vin": "DEMOTK5VVBFJX89SM",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 447.76,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 24890,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 564.99,
+   "total": 30064,
+   "breakdown": {
+    "payments": 26866,
+    "due_at_signing": 2000,
+    "tax": 2626,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 28166
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2021 Model 3 Long Range with 44,960 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:13:00-08:00"
+  },
+  "rank": 30,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/tidemadrona-auto-group/specials"
+ },
+ {
+  "id": "u-0010",
+  "dealer_id": "d-seattle-03",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2020,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 63830,
+   "vin": "DEMO9MZ7UJ7WTE4E5",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 442.62,
+   "due_at_signing": 2000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 19790,
+   "apr": 8.99
+  },
+  "true_cost": {
+   "monthly_all_in": 568.14,
+   "total": 24773,
+   "breakdown": {
+    "payments": 21246,
+    "due_at_signing": 2000,
+    "tax": 2088,
+    "fees": 200,
+    "registration": 1350,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 22528
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "63,830 miles: check what is left of the battery and drive unit warranty",
+   "Rebuilt title: harder to insure, finance and resell"
+  ],
+  "fine_print": "Pre-owned 2020 Model 3 Long Range with 63,830 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T10:25:00-08:00"
+  },
+  "rank": 31,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/cedarorca-auto-group/specials"
+ },
+ {
+  "id": "u-0028",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 50790,
+   "vin": "DEMOK4RJEB4XA0FVD",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 441.55,
+   "due_at_signing": 2000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 20990,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 569.98,
+   "total": 24853,
+   "breakdown": {
+    "payments": 21195,
+    "due_at_signing": 2000,
+    "tax": 2214,
+    "fees": 200,
+    "registration": 1350,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 23854
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Terms changed since the previous check; confirm with the dealer",
+   "One-of-a-kind used car: only this VIN",
+   "5.49% APR is from a credit union; you must qualify and join"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 RWD with 50,790 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "changed",
+   "checked_at": "2026-12-22T11:13:00-08:00"
+  },
+  "rank": 32,
+  "rank_in_trim": 16,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0031",
+  "dealer_id": "d-seattle-03",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 46910,
+   "vin": "DEMOMSJZ7XDDUY7R1",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 25990,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 572.11,
+   "total": 30443,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 25990,
+    "tax": 2742,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 29382
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model Y Long Range with 46,910 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:52:00-08:00"
+  },
+  "rank": 33,
+  "rank_in_trim": 11,
+  "source_url": "https://example.com/cedarorca-auto-group/specials"
+ },
+ {
+  "id": "u-0053",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Performance",
+   "year": 2020,
+   "hybrid": false,
+   "msrp": 53990,
+   "mileage": 66440,
+   "vin": "DEMOCHM7SRLZSWX1Y",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 26090,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 574.19,
+   "total": 30553,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 26090,
+    "tax": 2752,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 29492
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "66,440 miles: check what is left of the battery and drive unit warranty"
+  ],
+  "fine_print": "Pre-owned 2020 Model 3 Performance with 66,440 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:32:00-08:00"
+  },
+  "rank": 34,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0024",
+  "dealer_id": "d-seattle-10",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 32530,
+   "vin": "DEMO1EWWZ033TJWS5",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 26290,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 578.34,
+   "total": 30775,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 26290,
+    "tax": 2774,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 29714
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Terms changed since the previous check; confirm with the dealer",
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 32,530 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "changed",
+   "checked_at": "2026-12-22T10:30:00-08:00"
+  },
+  "rank": 35,
+  "rank_in_trim": 17,
+  "source_url": "https://example.com/orcaspire-motors/specials"
+ },
+ {
+  "id": "u-0009",
+  "dealer_id": "d-seattle-14",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 32110,
+   "vin": "DEMO706XMFVAM84VV",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 26690,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 586.65,
+   "total": 31217,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 26690,
+    "tax": 2816,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30156
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Terms changed since the previous check; confirm with the dealer",
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 32,110 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "changed",
+   "checked_at": "2026-12-22T11:10:00-08:00"
+  },
+  "rank": 36,
+  "rank_in_trim": 18,
+  "source_url": "https://example.com/mistcedar-car-company/specials"
+ },
+ {
+  "id": "u-0005",
+  "dealer_id": "d-seattle-15",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 48390,
+   "vin": "DEMO8MCCXHXCFMW4E",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 25390,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 590.79,
+   "total": 31437,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 26889,
+    "tax": 2837,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30376
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Could not be re-checked; confirm it is still offered",
+   "One-of-a-kind used car: only this VIN",
+   "Requires a $1,499 reconditioning and protection package"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 48,390 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners. Required reconditioning package is added to the advertised price.",
+  "verified": {
+   "status": "unverified",
+   "checked_at": "2026-12-22T11:35:00-08:00"
+  },
+  "rank": 37,
+  "rank_in_trim": 12,
+  "source_url": "https://example.com/tidemadrona-auto-group/specials"
+ },
+ {
+  "id": "u-0067",
+  "dealer_id": "d-seattle-03",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 50170,
+   "vin": "DEMOGXU68Y39RKF0T",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 472.94,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 25890,
+   "apr": 6.99
+  },
+  "true_cost": {
+   "monthly_all_in": 592.05,
+   "total": 31504,
+   "breakdown": {
+    "payments": 28376,
+    "due_at_signing": 2000,
+    "tax": 2731,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 29271
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Long Range with 50,170 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:41:00-08:00"
+  },
+  "rank": 38,
+  "rank_in_trim": 13,
+  "source_url": "https://example.com/cedarorca-auto-group/specials"
+ },
+ {
+  "id": "u-0015",
+  "dealer_id": "d-seattle-05",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 37760,
+   "vin": "DEMO92VZ07UMAWR9N",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 463.41,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 26690,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 602.94,
+   "total": 32083,
+   "breakdown": {
+    "payments": 27805,
+    "due_at_signing": 3000,
+    "tax": 2816,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30156
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model Y Long Range with 37,760 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:08:00-08:00"
+  },
+  "rank": 39,
+  "rank_in_trim": 14,
+  "source_url": "https://example.com/sprucequay-car-company/specials"
+ },
+ {
+  "id": "u-0061",
+  "dealer_id": "d-seattle-05",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 51080,
+   "vin": "DEMO6N1ZR3HL930VM",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 25990,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 603.25,
+   "total": 32100,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 27489,
+    "tax": 2900,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31039
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Requires a $1,499 reconditioning and protection package"
+  ],
+  "fine_print": "Pre-owned 2022 Model Y Long Range with 51,080 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners. Required reconditioning package is added to the advertised price.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:13:00-08:00"
+  },
+  "rank": 40,
+  "rank_in_trim": 15,
+  "source_url": "https://example.com/sprucequay-car-company/specials"
+ },
+ {
+  "id": "u-0076",
+  "dealer_id": "d-seattle-12",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 30020,
+   "vin": "DEMOMZTN479M3MHG0",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 27590,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 605.35,
+   "total": 32212,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 27590,
+    "tax": 2911,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31151
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2022 Model Y Long Range with 30,020 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:47:00-08:00"
+  },
+  "rank": 41,
+  "rank_in_trim": 16,
+  "source_url": "https://example.com/glacierteasel-auto-center/specials"
+ },
+ {
+  "id": "u-0066",
+  "dealer_id": "d-seattle-04",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 45220,
+   "vin": "DEMO61NAF60LM6JNF",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 490.8,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 27090,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 612.21,
+   "total": 32577,
+   "breakdown": {
+    "payments": 29448,
+    "due_at_signing": 2000,
+    "tax": 2858,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30598
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 Long Range with 45,220 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:48:00-08:00"
+  },
+  "rank": 42,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/rainwillow-car-company/specials"
+ },
+ {
+  "id": "u-0050",
+  "dealer_id": "d-seattle-05",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 22270,
+   "vin": "DEMO1Z9SEE8098B6U",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 27990,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 613.66,
+   "total": 32654,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 27990,
+    "tax": 2953,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31593
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2024 Model 3 RWD with 22,270 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T11:06:00-08:00"
+  },
+  "rank": 43,
+  "rank_in_trim": 19,
+  "source_url": "https://example.com/sprucequay-car-company/specials"
+ },
+ {
+  "id": "u-0030",
+  "dealer_id": "d-seattle-12",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 51920,
+   "vin": "DEMO2FGVDBC8W3SDE",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28090,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 615.74,
+   "total": 32764,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 28090,
+    "tax": 2963,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31703
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 Long Range with 51,920 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:15:00-08:00"
+  },
+  "rank": 44,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/glacierteasel-auto-center/specials"
+ },
+ {
+  "id": "u-0001",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 42320,
+   "vin": "DEMOZAN14XKH5L58U",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 488.08,
+   "due_at_signing": 2000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 22190,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 619.21,
+   "total": 27000,
+   "breakdown": {
+    "payments": 23428,
+    "due_at_signing": 2000,
+    "tax": 2341,
+    "fees": 200,
+    "registration": 1350,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 25181
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Terms changed since the previous check; confirm with the dealer",
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 RWD with 42,320 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "changed",
+   "checked_at": "2026-12-22T11:13:00-08:00"
+  },
+  "rank": 45,
+  "rank_in_trim": 20,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0016",
+  "dealer_id": "d-seattle-05",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 57940,
+   "vin": "DEMO6WVZHB9P0TLPL",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28290,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 619.89,
+   "total": 32986,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 28290,
+    "tax": 2985,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31925
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model Y Long Range with 57,940 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:36:00-08:00"
+  },
+  "rank": 46,
+  "rank_in_trim": 17,
+  "source_url": "https://example.com/sprucequay-car-company/specials"
+ },
+ {
+  "id": "u-0037",
+  "dealer_id": "d-seattle-14",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Performance",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 53990,
+   "mileage": 40170,
+   "vin": "DEMO318TJZ1L9N2BZ",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 511.45,
+   "due_at_signing": 2000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 30090,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 626.05,
+   "total": 39035,
+   "breakdown": {
+    "payments": 36825,
+    "due_at_signing": 2000,
+    "tax": 3333,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35572
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Requires a $1,499 reconditioning and protection package"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 Performance with 40,170 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits. Required reconditioning package is added to the advertised price.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:50:00-08:00"
+  },
+  "rank": 47,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/mistcedar-car-company/specials"
+ },
+ {
+  "id": "u-0078",
+  "dealer_id": "d-seattle-03",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Performance",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 53990,
+   "mileage": 41390,
+   "vin": "DEMO6LWG6FPLSCTDP",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 514.56,
+   "due_at_signing": 2000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 32190,
+   "apr": 6.99
+  },
+  "true_cost": {
+   "monthly_all_in": 630.16,
+   "total": 39291,
+   "breakdown": {
+    "payments": 37049,
+    "due_at_signing": 2000,
+    "tax": 3396,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36236
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 Performance with 41,390 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:54:00-08:00"
+  },
+  "rank": 48,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/cedarorca-auto-group/specials"
+ },
+ {
+  "id": "u-0014",
+  "dealer_id": "d-seattle-05",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 39670,
+   "vin": "DEMOHSKJE5ZCRWGNT",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 29390,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 642.75,
+   "total": 34202,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 29390,
+    "tax": 3101,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33141
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Long Range with 39,670 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:24:00-08:00"
+  },
+  "rank": 49,
+  "rank_in_trim": 18,
+  "source_url": "https://example.com/sprucequay-car-company/specials"
+ },
+ {
+  "id": "u-0074",
+  "dealer_id": "d-seattle-10",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 41600,
+   "vin": "DEMO6VSZJCKDPP704",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 29390,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 642.75,
+   "total": 34202,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 29390,
+    "tax": 3101,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33141
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Long Range with 41,600 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:59:00-08:00"
+  },
+  "rank": 50,
+  "rank_in_trim": 19,
+  "source_url": "https://example.com/orcaspire-motors/specials"
+ },
+ {
+  "id": "u-0064",
+  "dealer_id": "d-seattle-15",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 34670,
+   "vin": "DEMOEGDESXSAAL7K2",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 29490,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 644.83,
+   "total": 34312,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 29490,
+    "tax": 3111,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33251
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 Long Range with 34,670 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:34:00-08:00"
+  },
+  "rank": 51,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/tidemadrona-auto-group/specials"
+ },
+ {
+  "id": "u-0047",
+  "dealer_id": "d-seattle-04",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 46160,
+   "vin": "DEMOTZPH37J3X6MW1",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 29590,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 646.9,
+   "total": 34423,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 29590,
+    "tax": 3122,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33362
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Rebuilt title: harder to insure, finance and resell"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 Long Range with 46,160 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:13:00-08:00"
+  },
+  "rank": 52,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/rainwillow-car-company/specials"
+ },
+ {
+  "id": "u-0075",
+  "dealer_id": "d-seattle-04",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 21780,
+   "vin": "DEMORPNE3H07LHAHV",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 506.2,
+   "due_at_signing": 4000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 32090,
+   "apr": 8.99
+  },
+  "true_cost": {
+   "monthly_all_in": 653.74,
+   "total": 40761,
+   "breakdown": {
+    "payments": 36446,
+    "due_at_signing": 4000,
+    "tax": 3385,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36125
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2024 Model Y Long Range with 21,780 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:24:00-08:00"
+  },
+  "rank": 53,
+  "rank_in_trim": 20,
+  "source_url": "https://example.com/rainwillow-car-company/specials"
+ },
+ {
+  "id": "u-0007",
+  "dealer_id": "d-seattle-04",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 39100,
+   "vin": "DEMO7N0YWKDY0FWY0",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30190,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 659.37,
+   "total": 35086,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 30190,
+    "tax": 3185,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34025
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 Long Range with 39,100 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:36:00-08:00"
+  },
+  "rank": 54,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/rainwillow-car-company/specials"
+ },
+ {
+  "id": "u-0068",
+  "dealer_id": "d-seattle-09",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 32070,
+   "vin": "DEMOT87E42PM2WBED",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30190,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 659.37,
+   "total": 35086,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 30190,
+    "tax": 3185,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34025
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Long Range with 32,070 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:23:00-08:00"
+  },
+  "rank": 55,
+  "rank_in_trim": 21,
+  "source_url": "https://example.com/madronaquill-auto-group/specials"
+ },
+ {
+  "id": "u-0018",
+  "dealer_id": "d-seattle-08",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 24010,
+   "vin": "DEMODD11BPU8XA9D0",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 518.66,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28890,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 662.32,
+   "total": 35243,
+   "breakdown": {
+    "payments": 31120,
+    "due_at_signing": 3000,
+    "tax": 3048,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32588
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Pre-owned 2024 Model 3 RWD with 24,010 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:49:00-08:00"
+  },
+  "rank": 56,
+  "rank_in_trim": 21,
+  "source_url": "https://example.com/salalridge-auto-mall/specials"
+ },
+ {
+  "id": "u-0052",
+  "dealer_id": "d-seattle-15",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 25410,
+   "vin": "DEMOCYEW83EGKKX44",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30390,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 663.52,
+   "total": 35307,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 30390,
+    "tax": 3206,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34246
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 Long Range with 25,410 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T11:01:00-08:00"
+  },
+  "rank": 57,
+  "rank_in_trim": 10,
+  "source_url": "https://example.com/tidemadrona-auto-group/specials"
+ },
+ {
+  "id": "u-0040",
+  "dealer_id": "d-seattle-03",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2021,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 53160,
+   "vin": "DEMOLSEA9ZCHAABR2",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 549.76,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28490,
+   "apr": 8.99
+  },
+  "true_cost": {
+   "monthly_all_in": 673.7,
+   "total": 35849,
+   "breakdown": {
+    "payments": 32986,
+    "due_at_signing": 2000,
+    "tax": 3006,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32146
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Rebuilt title: harder to insure, finance and resell"
+  ],
+  "fine_print": "Pre-owned 2021 Model Y Performance with 53,160 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T11:36:00-08:00"
+  },
+  "rank": 58,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/cedarorca-auto-group/specials"
+ },
+ {
+  "id": "u-0032",
+  "dealer_id": "d-seattle-04",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 37840,
+   "vin": "DEMOFD3858R8UJ8CP",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 551.23,
+   "due_at_signing": 3000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 34890,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 687.28,
+   "total": 42853,
+   "breakdown": {
+    "payments": 39688,
+    "due_at_signing": 3000,
+    "tax": 3681,
+    "fees": 200,
+    "registration": 1950,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39221
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Performance with 37,840 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T10:28:00-08:00"
+  },
+  "rank": 59,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/rainwillow-car-company/specials"
+ },
+ {
+  "id": "u-0033",
+  "dealer_id": "d-seattle-14",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 24980,
+   "vin": "DEMO93X1JD344DH49",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32590,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 709.23,
+   "total": 37739,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 32590,
+    "tax": 3438,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36678
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Being transferred from another lot; not on site yet"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Long Range with 24,980 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:04:00-08:00"
+  },
+  "rank": 60,
+  "rank_in_trim": 22,
+  "source_url": "https://example.com/mistcedar-car-company/specials"
+ },
+ {
+  "id": "u-0036",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 27220,
+   "vin": "DEMO8T5JRH7H876L0",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32590,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 709.23,
+   "total": 37739,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 32590,
+    "tax": 3438,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36678
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2024 Model 3 Long Range with 27,220 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:23:00-08:00"
+  },
+  "rank": 61,
+  "rank_in_trim": 11,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0022",
+  "dealer_id": "d-seattle-10",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 17160,
+   "vin": "DEMOCHJYKT50TR0MT",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 578.43,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32290,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 709.79,
+   "total": 37769,
+   "breakdown": {
+    "payments": 34706,
+    "due_at_signing": 2000,
+    "tax": 3407,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36347
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "5.49% APR is from a credit union; you must qualify and join",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2024 Model 3 Long Range with 17,160 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:40:00-08:00"
+  },
+  "rank": 62,
+  "rank_in_trim": 12,
+  "source_url": "https://example.com/orcaspire-motors/specials"
+ },
+ {
+  "id": "u-0077",
+  "dealer_id": "d-seattle-10",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Performance",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 53990,
+   "mileage": 31860,
+   "vin": "DEMOFUESGUP1WMFXG",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32890,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 715.46,
+   "total": 38071,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 32890,
+    "tax": 3470,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37010
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 Performance with 31,860 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:52:00-08:00"
+  },
+  "rank": 63,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/orcaspire-motors/specials"
+ },
+ {
+  "id": "u-0042",
+  "dealer_id": "d-seattle-13",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Performance",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 53990,
+   "mileage": 45520,
+   "vin": "DEMOND7UJZTRJD8Z7",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 547.53,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31990,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 716,
+   "total": 38100,
+   "breakdown": {
+    "payments": 32852,
+    "due_at_signing": 4000,
+    "tax": 3375,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36015
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 Performance with 45,520 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:35:00-08:00"
+  },
+  "rank": 64,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/kelpfinch-auto-mall/specials"
+ },
+ {
+  "id": "u-0080",
+  "dealer_id": "d-seattle-04",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Performance",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 53990,
+   "mileage": 40690,
+   "vin": "DEMOHJS8H9BHTDSTS",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 573.9,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31990,
+   "apr": 6.99
+  },
+  "true_cost": {
+   "monthly_all_in": 723.48,
+   "total": 38497,
+   "breakdown": {
+    "payments": 34434,
+    "due_at_signing": 3000,
+    "tax": 3375,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36015
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 Performance with 40,690 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:06:00-08:00"
+  },
+  "rank": 65,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/rainwillow-car-company/specials"
+ },
+ {
+  "id": "u-0041",
+  "dealer_id": "d-seattle-11",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Performance",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 53990,
+   "mileage": 40240,
+   "vin": "DEMOFPGUZN98YSKFA",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33990,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 738.32,
+   "total": 39287,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 33990,
+    "tax": 3586,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38226
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 Performance with 40,240 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:14:00-08:00"
+  },
+  "rank": 66,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/alderwren-motors/specials"
+ },
+ {
+  "id": "u-0059",
+  "dealer_id": "d-seattle-07",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 27210,
+   "vin": "DEMOW4KVDE393NHZ0",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 34390,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 746.63,
+   "total": 39729,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 34390,
+    "tax": 3628,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38668
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Listing mentions a prior accident; ask for the history report"
+  ],
+  "fine_print": "Pre-owned 2024 Model Y Long Range with 27,210 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:25:00-08:00"
+  },
+  "rank": 67,
+  "rank_in_trim": 23,
+  "source_url": "https://example.com/ferrylark-motorworks/specials"
+ },
+ {
+  "id": "u-0072",
+  "dealer_id": "d-seattle-09",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 40470,
+   "vin": "DEMOTDTMCSK8VRBDP",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 594.47,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33390,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 746.74,
+   "total": 39735,
+   "breakdown": {
+    "payments": 35668,
+    "due_at_signing": 3000,
+    "tax": 3523,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37563
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Performance with 40,470 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:27:00-08:00"
+  },
+  "rank": 68,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/madronaquill-auto-group/specials"
+ },
+ {
+  "id": "u-0045",
+  "dealer_id": "d-seattle-14",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 15990,
+   "vin": "DEMOKLXRW430EGG6U",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 34790,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 754.94,
+   "total": 40171,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 34790,
+    "tax": 3670,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39110
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2024 Model Y Long Range with 15,990 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:14:00-08:00"
+  },
+  "rank": 69,
+  "rank_in_trim": 24,
+  "source_url": "https://example.com/mistcedar-car-company/specials"
+ },
+ {
+  "id": "u-0043",
+  "dealer_id": "d-seattle-01",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 27900,
+   "vin": "DEMO3KDCM5WN7MJC0",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 36090,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 781.94,
+   "total": 41608,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 36090,
+    "tax": 3807,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 40547
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2024 Model Y Performance with 27,900 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:23:00-08:00"
+  },
+  "rank": 70,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/firmantle-motors/specials"
+ },
+ {
+  "id": "u-0026",
+  "dealer_id": "d-seattle-01",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 33860,
+   "vin": "DEMO472UMJG1PW4KC",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 613.78,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 29390,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 807.68,
+   "total": 35218,
+   "breakdown": {
+    "payments": 29462,
+    "due_at_signing": 4000,
+    "tax": 3101,
+    "fees": 200,
+    "registration": 1350,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33141
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Long Range with 33,860 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:39:00-08:00"
+  },
+  "rank": 71,
+  "rank_in_trim": 25,
+  "source_url": "https://example.com/firmantle-motors/specials"
+ },
+ {
+  "id": "u-0029",
+  "dealer_id": "d-seattle-05",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 29400,
+   "vin": "DEMOKADSGRVDSKSFU",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 645.23,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35090,
+   "apr": 8.99
+  },
+  "true_cost": {
+   "monthly_all_in": 819.45,
+   "total": 43604,
+   "breakdown": {
+    "payments": 38714,
+    "due_at_signing": 4000,
+    "tax": 3702,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39442
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Performance with 29,400 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:15:00-08:00"
+  },
+  "rank": 72,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/sprucequay-car-company/specials"
+ },
+ {
+  "id": "u-0060",
+  "dealer_id": "d-seattle-09",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 13840,
+   "vin": "DEMOUZB8MS202YSY1",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 686.94,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 37290,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 846.55,
+   "total": 45046,
+   "breakdown": {
+    "payments": 41216,
+    "due_at_signing": 3000,
+    "tax": 3934,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 41874
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Ask whether charging cable and both key cards are included"
+  ],
+  "fine_print": "Pre-owned 2024 Model Y Performance with 13,840 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:06:00-08:00"
+  },
+  "rank": 73,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/madronaquill-auto-group/specials"
+ },
+ {
+  "id": "u-0006",
+  "dealer_id": "d-seattle-15",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 14990,
+   "vin": "DEMOLBS3DCGWLH2E1",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 728.31,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 38790,
+   "apr": 6.99
+  },
+  "true_cost": {
+   "monthly_all_in": 871.94,
+   "total": 46397,
+   "breakdown": {
+    "payments": 43699,
+    "due_at_signing": 2000,
+    "tax": 4092,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 43532
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2024 Model Y Performance with 14,990 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:07:00-08:00"
+  },
+  "rank": 74,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/tidemadrona-auto-group/specials"
+ },
+ {
+  "id": "u-0069",
+  "dealer_id": "d-seattle-11",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Performance",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 54490,
+   "mileage": 35170,
+   "vin": "DEMOJW509RL8KAEJY",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 701.59,
+   "due_at_signing": 3000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 32590,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 879.93,
+   "total": 38369,
+   "breakdown": {
+    "payments": 33676,
+    "due_at_signing": 3000,
+    "tax": 3438,
+    "fees": 200,
+    "registration": 1350,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36678
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model Y Performance with 35,170 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:34:00-08:00"
+  },
+  "rank": 75,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/alderwren-motors/specials"
+ },
+ {
+  "id": "u-0035",
+  "dealer_id": "d-seattle-08",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "Long Range",
+   "year": 2024,
+   "hybrid": false,
+   "msrp": 47240,
+   "mileage": 25330,
+   "vin": "DEMO45TGYC910ZCMJ",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 713.42,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 32090,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 918.28,
+   "total": 40040,
+   "breakdown": {
+    "payments": 34244,
+    "due_at_signing": 4000,
+    "tax": 3596,
+    "fees": 200,
+    "registration": 1350,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38335
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "One-of-a-kind used car: only this VIN",
+   "Requires a $1,999 reconditioning and protection package",
+   "Rebuilt title: harder to insure, finance and resell",
+   "Ask whether charging cable and both key cards are included",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Pre-owned 2024 Model 3 Long Range with 25,330 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only. Required reconditioning package is added to the advertised price.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:00:00-08:00"
+  },
+  "rank": 76,
+  "rank_in_trim": 13,
+  "source_url": "https://example.com/salalridge-auto-mall/specials"
+ },
+ {
+  "id": "u-0004",
+  "dealer_id": "d-seattle-09",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 46130,
+   "vin": "DEMO0XSWNAL175XKB",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 454.23,
+   "due_at_signing": 3000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 21790,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 607.47,
+   "total": 26488,
+   "breakdown": {
+    "payments": 21803,
+    "due_at_signing": 3000,
+    "tax": 2299,
+    "fees": 200,
+    "registration": 1350,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 24739
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2026-12-01",
+   "stale": true,
+   "expired": true
+  },
+  "catches": [
+   "The dealer page says this offer expired on 2026-12-01",
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2022 Model 3 RWD with 46,130 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only. Offer expires 2026-12-01.",
+  "verified": {
+   "status": "unverified",
+   "checked_at": "2026-12-22T11:52:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/madronaquill-auto-group/specials"
+ },
+ {
+  "id": "u-0046",
+  "dealer_id": "d-seattle-11",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 42690,
+   "vin": "DEMOUL2SK97X1DLEX",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 583.04,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 28590,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 775.13,
+   "total": 33799,
+   "breakdown": {
+    "payments": 27986,
+    "due_at_signing": 4000,
+    "tax": 3016,
+    "fees": 200,
+    "registration": 1350,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32256
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "No longer on the dealer site at the last check",
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2022 Model Y Long Range with 42,690 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Software features may not transfer between owners.",
+  "verified": {
+   "status": "gone",
+   "checked_at": "2026-12-22T11:43:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/alderwren-motors/specials"
+ },
+ {
+  "id": "u-0063",
+  "dealer_id": "d-seattle-15",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model 3",
+   "body": "sedan",
+   "trim": "RWD",
+   "year": 2023,
+   "hybrid": false,
+   "msrp": 40240,
+   "mileage": 27450,
+   "vin": "DEMO0ZTE5WVA0YK76",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 465.02,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 27490,
+   "apr": 6.99
+  },
+  "true_cost": {
+   "monthly_all_in": 624.92,
+   "total": 33253,
+   "breakdown": {
+    "payments": 27901,
+    "due_at_signing": 4000,
+    "tax": 2900,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31040
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "No longer on the dealer site at the last check",
+   "One-of-a-kind used car: only this VIN"
+  ],
+  "fine_print": "Pre-owned 2023 Model 3 RWD with 27,450 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Range estimates depend on battery condition and driving habits.",
+  "verified": {
+   "status": "gone",
+   "checked_at": "2026-12-22T11:06:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/tidemadrona-auto-group/specials"
+ },
+ {
+  "id": "u-0070",
+  "dealer_id": "d-seattle-09",
+  "mode": "used",
+  "vehicle": {
+   "make": "Tesla",
+   "model": "Model Y",
+   "body": "suv",
+   "trim": "Long Range",
+   "year": 2022,
+   "hybrid": false,
+   "msrp": 50490,
+   "mileage": 47680,
+   "vin": "DEMOL4098HJZSCYPG",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 574.73,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28690,
+   "apr": 7.49
+  },
+  "true_cost": {
+   "monthly_all_in": 702.93,
+   "total": 37404,
+   "breakdown": {
+    "payments": 34484,
+    "due_at_signing": 2000,
+    "tax": 3238,
+    "fees": 200,
+    "registration": 1650,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34577
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "No longer on the dealer site at the last check",
+   "One-of-a-kind used car: only this VIN",
+   "Requires a $1,999 reconditioning and protection package"
+  ],
+  "fine_print": "Pre-owned 2022 Model Y Long Range with 47,680 miles; price excludes tax, license and $200 documentary service fee. Vehicle subject to prior sale and may have open recalls. Sold with balance of any remaining factory warranty only. Required reconditioning package is added to the advertised price.",
+  "verified": {
+   "status": "gone",
+   "checked_at": "2026-12-22T10:02:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/madronaquill-auto-group/specials"
+ }
+]

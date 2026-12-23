@@ -1,0 +1,31 @@
+{
+  "name": "car-tographer-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "prebuild": "node scripts/copy-data.mjs",
+    "predev": "node scripts/copy-data.mjs",
+    "dev": "vite --port 4302",
+    "build": "vite build",
+    "preview": "vite preview --port 4302 --strictPort",
+    "lint": "eslint src scripts test",
+    "format": "prettier --write \"src/**/*.{js,css}\" \"scripts/**/*.mjs\" \"test/**/*.mjs\" eslint.config.js",
+    "format:check": "prettier --check \"src/**/*.{js,css}\" \"scripts/**/*.mjs\" \"test/**/*.mjs\" eslint.config.js",
+    "test": "node --test test/",
+    "check:390": "node scripts/check-390.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "prettier": "^3.10.3",
+    "us-atlas": "^3.0.1",
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "topojson-client": "^3.1.0"
+  }
+}

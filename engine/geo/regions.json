@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "what": "Named search regions as county lists (county names as in counties.json). Editable; regions are conventions, not official boundaries.",
+  "license": "CC0 1.0"
+ },
+ "regions": {
+  "socal": {
+   "label": "Southern California",
+   "state": "CA",
+   "names": [
+    "southern california",
+    "socal",
+    "so cal",
+    "so-cal",
+    "southern cal"
+   ],
+   "counties": [
+    "Imperial",
+    "Kern",
+    "Los Angeles",
+    "Orange",
+    "Riverside",
+    "San Bernardino",
+    "San Diego",
+    "San Luis Obispo",
+    "Santa Barbara",
+    "Ventura"
+   ]
+  },
+  "norcal": {
+   "label": "Northern California",
+   "state": "CA",
+   "names": [
+    "northern california",
+    "norcal",
+    "nor cal",
+    "no cal",
+    "northern cal"
+   ],
+   "all_state_except": "socal"
+  },
+  "bay_area": {
+   "label": "SF Bay Area",
+   "state": "CA",
+   "names": [
+    "bay area",
+    "sf bay area",
+    "san francisco bay area",
+    "the bay",
+    "east bay",
+    "south bay",
+    "peninsula"
+   ],
+   "counties": [
+    "Alameda",
+    "Contra Costa",
+    "Marin",
+    "Napa",
+    "San Francisco",
+    "San Mateo",
+    "Santa Clara",
+    "Solano",
+    "Sonoma"
+   ]
+  },
+  "greater_sacramento": {
+   "label": "Greater Sacramento",
+   "state": "CA",
+   "names": [
+    "greater sacramento",
+    "sacramento area",
+    "sacramento region",
+    "sac area"
+   ],
+   "counties": [
+    "Sacramento",
+    "Placer",
+    "El Dorado",
+    "Yolo",
+    "Sutter",
+    "Yuba"
+   ]
+  },
+  "central_valley": {
+   "label": "Central Valley",
+   "state": "CA",
+   "names": [
+    "central valley",
+    "san joaquin valley",
+    "the valley"
+   ],
+   "counties": [
+    "Butte",
+    "Colusa",
+    "Fresno",
+    "Glenn",
+    "Kern",
+    "Kings",
+    "Madera",
+    "Merced",
+    "Sacramento",
+    "San Joaquin",
+    "Shasta",
+    "Stanislaus",
+    "Sutter",
+    "Tehama",
+    "Tulare",
+    "Yolo",
+    "Yuba"
+   ]
+  },
+  "inland_empire": {
+   "label": "Inland Empire",
+   "state": "CA",
+   "names": [
+    "inland empire",
+    "the ie",
+    "ie",
+    "the inland empire"
+   ],
+   "counties": [
+    "Riverside",
+    "San Bernardino"
+   ]
+  },
+  "greater_los_angeles": {
+   "label": "Greater Los Angeles",
+   "state": "CA",
+   "names": [
+    "greater los angeles",
+    "la area",
+    "los angeles area",
+    "greater la",
+    "la metro",
+    "southland"
+   ],
+   "counties": [
+    "Los Angeles",
+    "Orange",
+    "Riverside",
+    "San Bernardino",
+    "Ventura"
+   ]
+  },
+  "central_coast": {
+   "label": "Central Coast",
+   "state": "CA",
+   "names": [
+    "central coast"
+   ],
+   "counties": [
+    "Monterey",
+    "San Benito",
+    "Santa Cruz",
+    "San Luis Obispo",
+    "Santa Barbara"
+   ]
+  },
+  "nyc": {
+   "label": "New York City",
+   "state": "NY",
+   "names": [
+    "new york city",
+    "nyc",
+    "the five boroughs"
+   ],
+   "counties": [
+    "New York",
+    "Kings",
+    "Queens",
+    "Bronx",
+    "Richmond"
+   ]
+  },
+  "long_island": {
+   "label": "Long Island",
+   "state": "NY",
+   "names": [
+    "long island"
+   ],
+   "counties": [
+    "Nassau",
+    "Suffolk"
+   ]
+  },
+  "dfw": {
+   "label": "Dallas-Fort Worth",
+   "state": "TX",
+   "names": [
+    "dfw",
+    "dallas fort worth",
+    "dallas-fort worth",
+    "metroplex",
+    "the metroplex",
+    "dfw area",
+    "dallas area",
+    "dallas fort worth area"
+   ],
+   "counties": [
+    "Dallas",
+    "Tarrant",
+    "Collin",
+    "Denton",
+    "Rockwall",
+    "Ellis",
+    "Johnson",
+    "Kaufman",
+    "Parker"
+   ]
+  },
+  "chicagoland": {
+   "label": "Chicagoland",
+   "state": "IL",
+   "names": [
+    "chicagoland",
+    "chicago area",
+    "greater chicago"
+   ],
+   "counties": [
+    "Cook",
+    "DuPage",
+    "Lake",
+    "Will",
+    "Kane",
+    "McHenry"
+   ]
+  },
+  "puget_sound": {
+   "label": "Puget Sound",
+   "state": "WA",
+   "names": [
+    "puget sound",
+    "seattle area",
+    "greater seattle"
+   ],
+   "counties": [
+    "King",
+    "Pierce",
+    "Snohomish",
+    "Kitsap"
+   ]
+  },
+  "houston": {
+   "label": "Greater Houston",
+   "state": "TX",
+   "names": [
+    "houston area",
+    "greater houston",
+    "h-town",
+    "htown"
+   ],
+   "counties": [
+    "Harris",
+    "Fort Bend",
+    "Montgomery",
+    "Brazoria",
+    "Galveston"
+   ]
+  },
+  "san_gabriel_valley": {
+   "label": "San Gabriel Valley",
+   "state": "CA",
+   "names": [
+    "sgv",
+    "san gabriel valley",
+    "the sgv"
+   ],
+   "counties": [],
+   "polygon": [
+    [
+     34.2,
+     -118.2
+    ],
+    [
+     34.2,
+     -117.7
+    ],
+    [
+     33.95,
+     -117.7
+    ],
+    [
+     33.95,
+     -118.2
+    ]
+   ]
+  }
+ }
+}

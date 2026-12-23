@@ -1,0 +1,25 @@
+# secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+secrets*
+credentials*
+# deps / builds
+node_modules/
+dist/
+.venv/
+__pycache__/
+# local run output (real scraped data stays local)
+runs/
+*.local.*
+.claude/settings.local.json
+
+# real scraped output never committed
+data/
+engine/runs/
+engine/screenshots/
+evidence/
+
+# logs
+*.log

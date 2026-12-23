@@ -1,0 +1,35 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Engine tests (no browser, no network)
+        working-directory: engine
+        run: |
+          npm ci --omit=optional
+          npm run test:ci
+      - name: Build the web demo
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
+      - name: Web lint, format check and unit tests
+        working-directory: web
+        run: |
+          npm run lint
+          npm run format:check
+          npm test
+      - name: Validate the dealer directory
+        run: |
+          node directory/tools/validate.mjs
+          node directory/tools/test.mjs

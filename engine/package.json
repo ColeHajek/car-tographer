@@ -1,0 +1,25 @@
+{
+  "name": "car-tographer-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local engine for Car-tographer: drives an LLM provider (default: the user's own Claude Code) with neutral browser tools to read dealer offers and rank them by true monthly cost.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "car-tographer": "bin/car-tographer.mjs"
+  },
+  "scripts": {
+    "start": "node server",
+    "dry-run": "node server --dry-run",
+    "doctor": "node bin/car-tographer.mjs doctor",
+    "test": "node test/run-tests.mjs && node test/parse-tests.mjs && node test/policy-tests.mjs && node test/intake-tests.mjs && node test/area-tests.mjs && node test/talk-tests.mjs && node test/import-tests.mjs && node test/dealer-urls-tests.mjs && node test/hardening-tests.mjs && node ../directory/tools/validate.mjs && node ../directory/tools/test.mjs && node test/browser-test.mjs && node test/efficient-tests.mjs",
+    "test:agent": "node test/agent-smoke.mjs",
+    "test:ci": "node test/run-tests.mjs && node test/parse-tests.mjs && node test/policy-tests.mjs && node test/intake-tests.mjs && node test/area-tests.mjs && node test/talk-tests.mjs && node test/import-tests.mjs && node test/dealer-urls-tests.mjs && node test/hardening-tests.mjs && node ../directory/tools/validate.mjs && node ../directory/tools/test.mjs"
+  },
+  "optionalDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

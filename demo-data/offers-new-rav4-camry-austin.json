@@ -1,0 +1,7252 @@
+[
+ {
+  "id": "n-0104",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 398.72,
+   "due_at_signing": 3000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 29250,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 484.42,
+   "total": 30204,
+   "breakdown": {
+    "payments": 28708,
+    "due_at_signing": 3000,
+    "tax": 1828,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31343
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "72-month loan: lower payment, but more interest",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 2.99% APR for 72 months with $3,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:52:00-08:00"
+  },
+  "rank": 1,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0012",
+  "dealer_id": "d-austin-14",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 390.21,
+   "due_at_signing": 5000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 30690,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 509.47,
+   "total": 31766,
+   "breakdown": {
+    "payments": 28095,
+    "due_at_signing": 5000,
+    "tax": 1918,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32873
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "72-month loan: lower payment, but more interest",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 2.99% APR for 72 months with $5,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:02:00-08:00"
+  },
+  "rank": 2,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/dustplover-motors/specials"
+ },
+ {
+  "id": "n-0075",
+  "dealer_id": "d-austin-11",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 431.69,
+   "due_at_signing": 5000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 31430,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 551.52,
+   "total": 34388,
+   "breakdown": {
+    "payments": 31081,
+    "due_at_signing": 5000,
+    "tax": 1964,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33659
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "72-month loan: lower payment, but more interest",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 5.49% APR for 72 months with $5,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:30:00-08:00"
+  },
+  "rank": 3,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/flintagave-car-company/specials"
+ },
+ {
+  "id": "n-0110",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 419.82,
+   "due_at_signing": 5000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28370,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 555.8,
+   "total": 29575,
+   "breakdown": {
+    "payments": 25189,
+    "due_at_signing": 5000,
+    "tax": 1773,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30408
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 2.99% APR for 60 months with $5,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:35:00-08:00"
+  },
+  "rank": 4,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0013",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 452.33,
+   "due_at_signing": 4000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 33780,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 558.4,
+   "total": 34817,
+   "breakdown": {
+    "payments": 32568,
+    "due_at_signing": 4000,
+    "tax": 2111,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36156
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "72-month loan: lower payment, but more interest",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. 2.99% APR for 72 months with $4,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T10:38:00-08:00"
+  },
+  "rank": 5,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0064",
+  "dealer_id": "d-austin-07",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 452.4,
+   "due_at_signing": 5000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 31920,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 572.63,
+   "total": 35704,
+   "breakdown": {
+    "payments": 32572,
+    "due_at_signing": 5000,
+    "tax": 1995,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34180
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Terms changed since the previous check; confirm with the dealer",
+   "72-month loan: lower payment, but more interest",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 72 months with $5,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "changed",
+   "checked_at": "2026-12-22T11:36:00-08:00"
+  },
+  "rank": 6,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/sotolridge-auto-plaza/specials"
+ },
+ {
+  "id": "n-0023",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 456.99,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28820,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 574.54,
+   "total": 30572,
+   "breakdown": {
+    "payments": 27419,
+    "due_at_signing": 4000,
+    "tax": 1801,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30886
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $4,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T11:57:00-08:00"
+  },
+  "rank": 7,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0051",
+  "dealer_id": "d-austin-03",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 457.01,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 29440,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 575.29,
+   "total": 30612,
+   "breakdown": {
+    "payments": 27421,
+    "due_at_signing": 4000,
+    "tax": 1840,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31545
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 2.99% APR for 60 months with $4,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:09:00-08:00"
+  },
+  "rank": 8,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/mesquitelark-auto-group/specials"
+ },
+ {
+  "id": "n-0031",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 454.8,
+   "due_at_signing": 5000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 32450,
+   "apr": 5.99
+  },
+  "true_cost": {
+   "monthly_all_in": 575.55,
+   "total": 35887,
+   "breakdown": {
+    "payments": 32745,
+    "due_at_signing": 5000,
+    "tax": 2028,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34743
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $910 more than the loyalty-only price",
+   "Car is still in transit; you may need a deposit to hold it",
+   "72-month loan: lower payment, but more interest",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 5.99% APR for 72 months with $5,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:41:00-08:00"
+  },
+  "rank": 9,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0079",
+  "dealer_id": "d-austin-10",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 477.06,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28910,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 575.84,
+   "total": 30641,
+   "breakdown": {
+    "payments": 28623,
+    "due_at_signing": 3000,
+    "tax": 1807,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30982
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:33:00-08:00"
+  },
+  "rank": 10,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/mockingmesa-auto-group/specials"
+ },
+ {
+  "id": "n-0095",
+  "dealer_id": "d-austin-11",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": "DEMO0DP5BZR4LND79",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 486.71,
+   "due_at_signing": 3000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 33230,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 576.04,
+   "total": 35917,
+   "breakdown": {
+    "payments": 35043,
+    "due_at_signing": 3000,
+    "tax": 2077,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35572
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "72-month loan: lower payment, but more interest",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 72 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T10:24:00-08:00"
+  },
+  "rank": 11,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/flintagave-car-company/specials"
+ },
+ {
+  "id": "n-0005",
+  "dealer_id": "d-austin-16",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28970,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 588.89,
+   "total": 31336,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 28970,
+    "tax": 1811,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31046
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:20:00-08:00"
+  },
+  "rank": 12,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/stonetanager-auto-plaza/specials"
+ },
+ {
+  "id": "n-0004",
+  "dealer_id": "d-austin-11",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": "DEMORPVW29YEWBY07",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 516.18,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 29030,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 596.15,
+   "total": 31722,
+   "breakdown": {
+    "payments": 30971,
+    "due_at_signing": 2000,
+    "tax": 1814,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31109
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 5.49% APR for 60 months with $2,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:58:00-08:00"
+  },
+  "rank": 13,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/flintagave-car-company/specials"
+ },
+ {
+  "id": "n-0087",
+  "dealer_id": "d-austin-16",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 460.59,
+   "due_at_signing": 5000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 28830,
+   "apr": 5.99
+  },
+  "true_cost": {
+   "monthly_all_in": 596.94,
+   "total": 31764,
+   "breakdown": {
+    "payments": 27635,
+    "due_at_signing": 5000,
+    "tax": 1802,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30897
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 5.99% APR for 60 months with $5,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:00:00-08:00"
+  },
+  "rank": 14,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/stonetanager-auto-plaza/specials"
+ },
+ {
+  "id": "n-0105",
+  "dealer_id": "d-austin-08",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": "DEMOSB45AFS7N50H0",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 478.71,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30000,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 597.56,
+   "total": 31797,
+   "breakdown": {
+    "payments": 28723,
+    "due_at_signing": 4000,
+    "tax": 1875,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32140
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $4,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:51:00-08:00"
+  },
+  "rank": 15,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/grackleford-car-company/specials"
+ },
+ {
+  "id": "n-0080",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": "DEMO1R7B918DCCKAJ",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 29590,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 601.27,
+   "total": 31994,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 29590,
+    "tax": 1849,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31704
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Photos are for illustration only.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T10:08:00-08:00"
+  },
+  "rank": 16,
+  "rank_in_trim": 10,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0111",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": "DEMOV8NZBXGBHBH4M",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 519.53,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30920,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 601.7,
+   "total": 32018,
+   "breakdown": {
+    "payments": 31172,
+    "due_at_signing": 2000,
+    "tax": 1933,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33118
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 2.99% APR for 60 months with $2,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T11:12:00-08:00"
+  },
+  "rank": 17,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0062",
+  "dealer_id": "d-austin-07",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 510.91,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30080,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 610.93,
+   "total": 32508,
+   "breakdown": {
+    "payments": 30655,
+    "due_at_signing": 3000,
+    "tax": 1880,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32225
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:27:00-08:00"
+  },
+  "rank": 18,
+  "rank_in_trim": 11,
+  "source_url": "https://example.com/sotolridge-auto-plaza/specials"
+ },
+ {
+  "id": "n-0050",
+  "dealer_id": "d-austin-11",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": "DEMO4S4B9UM6D13WH",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30090,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 611.25,
+   "total": 32526,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 30090,
+    "tax": 1881,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32236
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:52:00-08:00"
+  },
+  "rank": 19,
+  "rank_in_trim": 12,
+  "source_url": "https://example.com/flintagave-car-company/specials"
+ },
+ {
+  "id": "n-0063",
+  "dealer_id": "d-austin-11",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 534.96,
+   "due_at_signing": 2000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 37220,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 612.05,
+   "total": 38163,
+   "breakdown": {
+    "payments": 38517,
+    "due_at_signing": 2000,
+    "tax": 2326,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39811
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "72-month loan: lower payment, but more interest",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 2.99% APR for 72 months with $2,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:21:00-08:00"
+  },
+  "rank": 20,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/flintagave-car-company/specials"
+ },
+ {
+  "id": "n-0026",
+  "dealer_id": "d-austin-16",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 536.18,
+   "due_at_signing": 2000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 37300,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 613.34,
+   "total": 38243,
+   "breakdown": {
+    "payments": 38605,
+    "due_at_signing": 2000,
+    "tax": 2331,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39896
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "72-month loan: lower payment, but more interest",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 2.99% APR for 72 months with $2,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:42:00-08:00"
+  },
+  "rank": 21,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/stonetanager-auto-plaza/specials"
+ },
+ {
+  "id": "n-0099",
+  "dealer_id": "d-austin-07",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 502.04,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30610,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 621.51,
+   "total": 33072,
+   "breakdown": {
+    "payments": 30122,
+    "due_at_signing": 4000,
+    "tax": 1913,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32788
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $4,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:27:00-08:00"
+  },
+  "rank": 22,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/sotolridge-auto-plaza/specials"
+ },
+ {
+  "id": "n-0011",
+  "dealer_id": "d-austin-07",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30670,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 622.83,
+   "total": 33142,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 30670,
+    "tax": 1917,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32852
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:03:00-08:00"
+  },
+  "rank": 23,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/sotolridge-auto-plaza/specials"
+ },
+ {
+  "id": "n-0003",
+  "dealer_id": "d-austin-12",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": "DEMOPDEC2AEB8U5WZ",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 507.59,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30580,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 627,
+   "total": 33364,
+   "breakdown": {
+    "payments": 30455,
+    "due_at_signing": 4000,
+    "tax": 1911,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32756
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 5.49% APR for 60 months with $4,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:40:00-08:00"
+  },
+  "rank": 24,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/burrowoak-motors/specials"
+ },
+ {
+  "id": "n-0045",
+  "dealer_id": "d-austin-12",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 526.19,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30890,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 627.1,
+   "total": 33369,
+   "breakdown": {
+    "payments": 31571,
+    "due_at_signing": 3000,
+    "tax": 1931,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33086
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $950 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:08:00-08:00"
+  },
+  "rank": 25,
+  "rank_in_trim": 13,
+  "source_url": "https://example.com/burrowoak-motors/specials"
+ },
+ {
+  "id": "n-0059",
+  "dealer_id": "d-austin-13",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 527.89,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30980,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 628.89,
+   "total": 33464,
+   "breakdown": {
+    "payments": 31673,
+    "due_at_signing": 3000,
+    "tax": 1936,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33181
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $800 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:15:00-08:00"
+  },
+  "rank": 26,
+  "rank_in_trim": 14,
+  "source_url": "https://example.com/sunquarry-motors/specials"
+ },
+ {
+  "id": "n-0040",
+  "dealer_id": "d-austin-10",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 510.75,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30110,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 629.6,
+   "total": 33502,
+   "breakdown": {
+    "payments": 30645,
+    "due_at_signing": 4000,
+    "tax": 1882,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32257
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 60 months with $4,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T10:01:00-08:00"
+  },
+  "rank": 27,
+  "rank_in_trim": 15,
+  "source_url": "https://example.com/mockingmesa-auto-group/specials"
+ },
+ {
+  "id": "n-0018",
+  "dealer_id": "d-austin-08",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 549.21,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31110,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 631.49,
+   "total": 33602,
+   "breakdown": {
+    "payments": 32952,
+    "due_at_signing": 2000,
+    "tax": 1944,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33319
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $2,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:36:00-08:00"
+  },
+  "rank": 28,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/grackleford-car-company/specials"
+ },
+ {
+  "id": "n-0022",
+  "dealer_id": "d-austin-11",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36100,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 528.19,
+   "due_at_signing": 4000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 35430,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 635.59,
+   "total": 39630,
+   "breakdown": {
+    "payments": 38029,
+    "due_at_signing": 4000,
+    "tax": 2214,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37909
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "72-month loan: lower payment, but more interest",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 SE excludes tax, title, license and $150 documentary fee. 6.49% APR for 72 months with $4,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:23:00-08:00"
+  },
+  "rank": 29,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/flintagave-car-company/specials"
+ },
+ {
+  "id": "n-0061",
+  "dealer_id": "d-austin-12",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 534.68,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31340,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 636.08,
+   "total": 33847,
+   "breakdown": {
+    "payments": 32081,
+    "due_at_signing": 3000,
+    "tax": 1959,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33564
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $800 more than the loyalty-only price",
+   "Priced $345 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:47:00-08:00"
+  },
+  "rank": 30,
+  "rank_in_trim": 16,
+  "source_url": "https://example.com/burrowoak-motors/specials"
+ },
+ {
+  "id": "n-0036",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31510,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 639.61,
+   "total": 34034,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 31510,
+    "tax": 1969,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33744
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:47:00-08:00"
+  },
+  "rank": 31,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0118",
+  "dealer_id": "d-austin-09",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 538.27,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31530,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 639.87,
+   "total": 34049,
+   "breakdown": {
+    "payments": 32296,
+    "due_at_signing": 3000,
+    "tax": 1971,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33766
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $950 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:54:00-08:00"
+  },
+  "rank": 32,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/yauponvale-auto-mall/specials"
+ },
+ {
+  "id": "n-0053",
+  "dealer_id": "d-austin-02",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31610,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 641.6,
+   "total": 34141,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 31610,
+    "tax": 1976,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33851
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:59:00-08:00"
+  },
+  "rank": 33,
+  "rank_in_trim": 10,
+  "source_url": "https://example.com/pecanspire-car-company/specials"
+ },
+ {
+  "id": "n-0025",
+  "dealer_id": "d-austin-15",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31620,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 641.8,
+   "total": 34151,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 31620,
+    "tax": 1976,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33861
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:44:00-08:00"
+  },
+  "rank": 34,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/yuccaforge-car-company/specials"
+ },
+ {
+  "id": "n-0089",
+  "dealer_id": "d-austin-09",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 560.44,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30650,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 642.13,
+   "total": 34169,
+   "breakdown": {
+    "payments": 33626,
+    "due_at_signing": 2000,
+    "tax": 1916,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32831
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $610 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 60 months with $2,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:14:00-08:00"
+  },
+  "rank": 35,
+  "rank_in_trim": 17,
+  "source_url": "https://example.com/yauponvale-auto-mall/specials"
+ },
+ {
+  "id": "n-0019",
+  "dealer_id": "d-austin-13",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": "DEMOJUFCJ55SC13UF",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31720,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 643.8,
+   "total": 34257,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 31720,
+    "tax": 1983,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33968
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:43:00-08:00"
+  },
+  "rank": 36,
+  "rank_in_trim": 11,
+  "source_url": "https://example.com/sunquarry-motors/specials"
+ },
+ {
+  "id": "n-0029",
+  "dealer_id": "d-austin-12",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 522.49,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30890,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 644.78,
+   "total": 34310,
+   "breakdown": {
+    "payments": 31349,
+    "due_at_signing": 4000,
+    "tax": 2068,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35418
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Requires $2,195 of dealer add-ons",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 2.99% APR for 60 months with $4,000 down on approved credit. Photos are for illustration only. Price does not include required dealer-installed protection package.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:16:00-08:00"
+  },
+  "rank": 37,
+  "rank_in_trim": 12,
+  "source_url": "https://example.com/burrowoak-motors/specials"
+ },
+ {
+  "id": "n-0088",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 538.44,
+   "due_at_signing": 4000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 36040,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 646.41,
+   "total": 40304,
+   "breakdown": {
+    "payments": 38768,
+    "due_at_signing": 4000,
+    "tax": 2253,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38558
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "72-month loan: lower payment, but more interest",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 6.49% APR for 72 months with $4,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:12:00-08:00"
+  },
+  "rank": 38,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0102",
+  "dealer_id": "d-austin-12",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 525.81,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31870,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 646.67,
+   "total": 34410,
+   "breakdown": {
+    "payments": 31549,
+    "due_at_signing": 4000,
+    "tax": 1992,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34127
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $4,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:22:00-08:00"
+  },
+  "rank": 39,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/burrowoak-motors/specials"
+ },
+ {
+  "id": "n-0091",
+  "dealer_id": "d-austin-06",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 547.28,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32470,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 651.13,
+   "total": 34647,
+   "breakdown": {
+    "payments": 32837,
+    "due_at_signing": 3000,
+    "tax": 2092,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35822
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Requires $995 of dealer add-ons",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 2.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price does not include required dealer-installed protection package.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:33:00-08:00"
+  },
+  "rank": 40,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/limewren-auto-center/specials"
+ },
+ {
+  "id": "n-0076",
+  "dealer_id": "d-austin-09",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": "DEMO3ZS221GF0ATU1",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32620,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 661.77,
+   "total": 35214,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 32620,
+    "tax": 2039,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34924
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:47:00-08:00"
+  },
+  "rank": 41,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/yauponvale-auto-mall/specials"
+ },
+ {
+  "id": "n-0002",
+  "dealer_id": "d-austin-08",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": "DEMO397VDK50PVHVW",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 540.44,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32820,
+   "apr": 4.74
+  },
+  "true_cost": {
+   "monthly_all_in": 662.35,
+   "total": 35245,
+   "breakdown": {
+    "payments": 32427,
+    "due_at_signing": 4000,
+    "tax": 2051,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35136
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "4.74% APR is from a credit union; you must qualify and join",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.74% APR for 60 months with $4,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:59:00-08:00"
+  },
+  "rank": 42,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/grackleford-car-company/specials"
+ },
+ {
+  "id": "n-0043",
+  "dealer_id": "d-austin-10",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32650,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 662.37,
+   "total": 35246,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 32650,
+    "tax": 2041,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34956
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:47:00-08:00"
+  },
+  "rank": 43,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/mockingmesa-auto-group/specials"
+ },
+ {
+  "id": "n-0070",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 561.38,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33490,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 665.2,
+   "total": 35396,
+   "breakdown": {
+    "payments": 33683,
+    "due_at_signing": 3000,
+    "tax": 2093,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35848
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $980 more than the loyalty-only price",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $3,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:45:00-08:00"
+  },
+  "rank": 44,
+  "rank_in_trim": 10,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0094",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 563.92,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32890,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 667.02,
+   "total": 35493,
+   "breakdown": {
+    "payments": 33835,
+    "due_at_signing": 3000,
+    "tax": 2056,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35211
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $800 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:45:00-08:00"
+  },
+  "rank": 45,
+  "rank_in_trim": 11,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0032",
+  "dealer_id": "d-austin-14",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": "DEMO0LFUF2TD8SBCY",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 584.58,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33750,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 669.81,
+   "total": 35642,
+   "breakdown": {
+    "payments": 35075,
+    "due_at_signing": 2000,
+    "tax": 2109,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36124
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $2,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:10:00-08:00"
+  },
+  "rank": 46,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/dustplover-motors/specials"
+ },
+ {
+  "id": "n-0035",
+  "dealer_id": "d-austin-08",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 585.32,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33790,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 670.59,
+   "total": 35683,
+   "breakdown": {
+    "payments": 35119,
+    "due_at_signing": 2000,
+    "tax": 2112,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36167
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $810 more than the loyalty-only price",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $2,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:31:00-08:00"
+  },
+  "rank": 47,
+  "rank_in_trim": 12,
+  "source_url": "https://example.com/grackleford-car-company/specials"
+ },
+ {
+  "id": "n-0069",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": "DEMOYJM8DXA54UZPX",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33070,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 670.75,
+   "total": 35692,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 33070,
+    "tax": 2067,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35402
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:49:00-08:00"
+  },
+  "rank": 48,
+  "rank_in_trim": 13,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0008",
+  "dealer_id": "d-austin-02",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33320,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 675.75,
+   "total": 35957,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 33320,
+    "tax": 2083,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35668
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Priced $825 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:49:00-08:00"
+  },
+  "rank": 49,
+  "rank_in_trim": 13,
+  "source_url": "https://example.com/pecanspire-car-company/specials"
+ },
+ {
+  "id": "n-0107",
+  "dealer_id": "d-austin-06",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 574.68,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33460,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 678.4,
+   "total": 36099,
+   "breakdown": {
+    "payments": 34481,
+    "due_at_signing": 3000,
+    "tax": 2091,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35816
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $950 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:06:00-08:00"
+  },
+  "rank": 50,
+  "rank_in_trim": 14,
+  "source_url": "https://example.com/limewren-auto-center/specials"
+ },
+ {
+  "id": "n-0016",
+  "dealer_id": "d-austin-06",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 597.15,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33270,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 681.76,
+   "total": 36278,
+   "breakdown": {
+    "payments": 35829,
+    "due_at_signing": 2000,
+    "tax": 2079,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35614
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 5.49% APR for 60 months with $2,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:29:00-08:00"
+  },
+  "rank": 51,
+  "rank_in_trim": 15,
+  "source_url": "https://example.com/limewren-auto-center/specials"
+ },
+ {
+  "id": "n-0066",
+  "dealer_id": "d-austin-10",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33690,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 683.13,
+   "total": 36351,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 33690,
+    "tax": 2106,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36061
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Priced $1,195 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:42:00-08:00"
+  },
+  "rank": 52,
+  "rank_in_trim": 14,
+  "source_url": "https://example.com/mockingmesa-auto-group/specials"
+ },
+ {
+  "id": "n-0014",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 563.37,
+   "due_at_signing": 4000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32800,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 685.16,
+   "total": 36458,
+   "breakdown": {
+    "payments": 33802,
+    "due_at_signing": 4000,
+    "tax": 2050,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35115
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 60 months with $4,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:37:00-08:00"
+  },
+  "rank": 53,
+  "rank_in_trim": 16,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0117",
+  "dealer_id": "d-austin-13",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33910,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 687.53,
+   "total": 36584,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 33910,
+    "tax": 2119,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36294
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Priced $560 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:12:00-08:00"
+  },
+  "rank": 54,
+  "rank_in_trim": 17,
+  "source_url": "https://example.com/sunquarry-motors/specials"
+ },
+ {
+  "id": "n-0046",
+  "dealer_id": "d-austin-07",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 587.77,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33410,
+   "apr": 5.99
+  },
+  "true_cost": {
+   "monthly_all_in": 691.38,
+   "total": 36789,
+   "breakdown": {
+    "payments": 35266,
+    "due_at_signing": 3000,
+    "tax": 2088,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35763
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. 5.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:14:00-08:00"
+  },
+  "rank": 55,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/sotolridge-auto-plaza/specials"
+ },
+ {
+  "id": "n-0033",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 557.37,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 28690,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 699.1,
+   "total": 30483,
+   "breakdown": {
+    "payments": 26754,
+    "due_at_signing": 4000,
+    "tax": 1793,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 30748
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 3.99% APR for 48 months with $4,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:09:00-08:00"
+  },
+  "rank": 56,
+  "rank_in_trim": 18,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0034",
+  "dealer_id": "d-austin-14",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36100,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 596.94,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 34640,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 701.96,
+   "total": 37352,
+   "breakdown": {
+    "payments": 35816,
+    "due_at_signing": 3000,
+    "tax": 2165,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37070
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 SE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:05:00-08:00"
+  },
+  "rank": 57,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/dustplover-motors/specials"
+ },
+ {
+  "id": "n-0042",
+  "dealer_id": "d-austin-15",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XSE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36795,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 34800,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 705.3,
+   "total": 37530,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 34800,
+    "tax": 2175,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37240
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry XSE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "new",
+   "checked_at": "2026-12-22T10:05:00-08:00"
+  },
+  "rank": 58,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/yuccaforge-car-company/specials"
+ },
+ {
+  "id": "n-0017",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": "DEMOE966B00E53WD2",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 619.96,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 34860,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 706.35,
+   "total": 37586,
+   "breakdown": {
+    "payments": 37197,
+    "due_at_signing": 2000,
+    "tax": 2179,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37304
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $2,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:53:00-08:00"
+  },
+  "rank": 59,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0073",
+  "dealer_id": "d-austin-02",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35150,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 712.29,
+   "total": 37902,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 35150,
+    "tax": 2197,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37612
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:29:00-08:00"
+  },
+  "rank": 60,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/pecanspire-car-company/specials"
+ },
+ {
+  "id": "n-0113",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 608.64,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35260,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 714.34,
+   "total": 38011,
+   "breakdown": {
+    "payments": 36518,
+    "due_at_signing": 3000,
+    "tax": 2204,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37729
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $640 more than the loyalty-only price",
+   "Priced $1,270 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:19:00-08:00"
+  },
+  "rank": 61,
+  "rank_in_trim": 18,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0116",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35480,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 718.88,
+   "total": 38252,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 35480,
+    "tax": 2218,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37963
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:24:00-08:00"
+  },
+  "rank": 62,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0106",
+  "dealer_id": "d-austin-13",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 612.65,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35870,
+   "apr": 4.49
+  },
+  "true_cost": {
+   "monthly_all_in": 719.04,
+   "total": 38261,
+   "breakdown": {
+    "payments": 36759,
+    "due_at_signing": 3000,
+    "tax": 2242,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38377
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "4.49% APR is from a credit union; you must qualify and join",
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 4.49% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:29:00-08:00"
+  },
+  "rank": 63,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/sunquarry-motors/specials"
+ },
+ {
+  "id": "n-0068",
+  "dealer_id": "d-austin-08",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35490,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 719.08,
+   "total": 38263,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 35490,
+    "tax": 2218,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37973
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:54:00-08:00"
+  },
+  "rank": 64,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/grackleford-car-company/specials"
+ },
+ {
+  "id": "n-0120",
+  "dealer_id": "d-austin-18",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 578.64,
+   "due_at_signing": 5000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35670,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 722.53,
+   "total": 38447,
+   "breakdown": {
+    "payments": 34718,
+    "due_at_signing": 5000,
+    "tax": 2229,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38164
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $950 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $5,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:50:00-08:00"
+  },
+  "rank": 65,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/lanternmesa-auto-mall/specials"
+ },
+ {
+  "id": "n-0085",
+  "dealer_id": "d-austin-10",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36100,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 618.92,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 34640,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 723.85,
+   "total": 38517,
+   "breakdown": {
+    "payments": 37135,
+    "due_at_signing": 3000,
+    "tax": 2165,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37070
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 SE excludes tax, title, license and $150 documentary fee. 6.49% APR for 60 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:20:00-08:00"
+  },
+  "rank": 66,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/mockingmesa-auto-group/specials"
+ },
+ {
+  "id": "n-0056",
+  "dealer_id": "d-austin-03",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": "DEMOPE3DWT5VEFX54",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35730,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 723.87,
+   "total": 38518,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 35730,
+    "tax": 2233,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38228
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:38:00-08:00"
+  },
+  "rank": 67,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/mesquitelark-auto-group/specials"
+ },
+ {
+  "id": "n-0084",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": "DEMO65WZLGUA85Z81",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 584.14,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 29370,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 726.73,
+   "total": 31688,
+   "breakdown": {
+    "payments": 28039,
+    "due_at_signing": 4000,
+    "tax": 1836,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31471
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 48 months with $4,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:59:00-08:00"
+  },
+  "rank": 68,
+  "rank_in_trim": 19,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0090",
+  "dealer_id": "d-austin-14",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XSE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36795,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35970,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 728.66,
+   "total": 38773,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 35970,
+    "tax": 2248,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38483
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry XSE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:08:00-08:00"
+  },
+  "rank": 69,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/dustplover-motors/specials"
+ },
+ {
+  "id": "n-0108",
+  "dealer_id": "d-austin-15",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 628.47,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35910,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 734.85,
+   "total": 39102,
+   "breakdown": {
+    "payments": 37708,
+    "due_at_signing": 3000,
+    "tax": 2244,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38419
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Terms changed since the previous check; confirm with the dealer",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 5.49% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "changed",
+   "checked_at": "2026-12-22T11:32:00-08:00"
+  },
+  "rank": 70,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/yuccaforge-car-company/specials"
+ },
+ {
+  "id": "n-0054",
+  "dealer_id": "d-austin-09",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 590.47,
+   "due_at_signing": 5000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 37070,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 735.96,
+   "total": 39161,
+   "breakdown": {
+    "payments": 35428,
+    "due_at_signing": 5000,
+    "tax": 2317,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39652
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $5,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:10:00-08:00"
+  },
+  "rank": 71,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/yauponvale-auto-mall/specials"
+ },
+ {
+  "id": "n-0074",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 630.76,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 33750,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 736.35,
+   "total": 39182,
+   "breakdown": {
+    "payments": 37846,
+    "due_at_signing": 3000,
+    "tax": 2203,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37713
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Priced $400 over MSRP",
+   "Requires $1,495 of dealer add-ons",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price does not include required dealer-installed protection package.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:01:00-08:00"
+  },
+  "rank": 72,
+  "rank_in_trim": 19,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0006",
+  "dealer_id": "d-austin-06",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36100,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 648.66,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 37230,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 737.71,
+   "total": 39255,
+   "breakdown": {
+    "payments": 38919,
+    "due_at_signing": 2000,
+    "tax": 2327,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39822
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Could not be re-checked; confirm it is still offered",
+   "Priced $1,130 over MSRP",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 SE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $2,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "unverified",
+   "checked_at": "2026-12-22T11:21:00-08:00"
+  },
+  "rank": 73,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/limewren-auto-center/specials"
+ },
+ {
+  "id": "n-0020",
+  "dealer_id": "d-austin-16",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XSE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36795,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 36630,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 741.84,
+   "total": 39474,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 36630,
+    "tax": 2289,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39184
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry XSE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:06:00-08:00"
+  },
+  "rank": 74,
+  "rank_in_trim": 3,
+  "source_url": "https://example.com/stonetanager-auto-plaza/specials"
+ },
+ {
+  "id": "n-0060",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": "DEMOHH4NZ2UEAPUA9",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 635.21,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 37500,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 743.43,
+   "total": 39559,
+   "breakdown": {
+    "payments": 38113,
+    "due_at_signing": 3000,
+    "tax": 2344,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 40109
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:13:00-08:00"
+  },
+  "rank": 75,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0039",
+  "dealer_id": "d-austin-07",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": "DEMO2RRZPCP922TEZ",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 598.64,
+   "due_at_signing": 5000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 36730,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 743.69,
+   "total": 39573,
+   "breakdown": {
+    "payments": 35918,
+    "due_at_signing": 5000,
+    "tax": 2296,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39291
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $5,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:07:00-08:00"
+  },
+  "rank": 76,
+  "rank_in_trim": 10,
+  "source_url": "https://example.com/sotolridge-auto-plaza/specials"
+ },
+ {
+  "id": "n-0028",
+  "dealer_id": "d-austin-18",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": "DEMOENGW9WVSNH66P",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 623.06,
+   "due_at_signing": 3000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 30600,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 744.32,
+   "total": 32455,
+   "breakdown": {
+    "payments": 29907,
+    "due_at_signing": 3000,
+    "tax": 1913,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32778
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 3.99% APR for 48 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:17:00-08:00"
+  },
+  "rank": 77,
+  "rank_in_trim": 15,
+  "source_url": "https://example.com/lanternmesa-auto-mall/specials"
+ },
+ {
+  "id": "n-0119",
+  "dealer_id": "d-austin-11",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 637.26,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 37400,
+   "apr": 4.24
+  },
+  "true_cost": {
+   "monthly_all_in": 745.35,
+   "total": 39661,
+   "breakdown": {
+    "payments": 38236,
+    "due_at_signing": 3000,
+    "tax": 2338,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 40003
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "4.24% APR is from a credit union; you must qualify and join",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 4.24% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:55:00-08:00"
+  },
+  "rank": 78,
+  "rank_in_trim": 11,
+  "source_url": "https://example.com/flintagave-car-company/specials"
+ },
+ {
+  "id": "n-0044",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35340,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 745.93,
+   "total": 39692,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 36835,
+    "tax": 2302,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39402
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Requires $1,495 of dealer add-ons",
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale. Price does not include required dealer-installed protection package.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:07:00-08:00"
+  },
+  "rank": 79,
+  "rank_in_trim": 8,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0057",
+  "dealer_id": "d-austin-09",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 582.56,
+   "due_at_signing": 5000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 29570,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 748.39,
+   "total": 32633,
+   "breakdown": {
+    "payments": 27963,
+    "due_at_signing": 5000,
+    "tax": 1848,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 31683
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Terms changed since the previous check; confirm with the dealer",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 48 months with $5,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "changed",
+   "checked_at": "2026-12-22T11:57:00-08:00"
+  },
+  "rank": 80,
+  "rank_in_trim": 20,
+  "source_url": "https://example.com/yauponvale-auto-mall/specials"
+ },
+ {
+  "id": "n-0092",
+  "dealer_id": "d-austin-09",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 628.71,
+   "due_at_signing": 3000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 31410,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 751.11,
+   "total": 32751,
+   "breakdown": {
+    "payments": 30178,
+    "due_at_signing": 3000,
+    "tax": 1963,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33638
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 2.99% APR for 48 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:23:00-08:00"
+  },
+  "rank": 81,
+  "rank_in_trim": 16,
+  "source_url": "https://example.com/yauponvale-auto-mall/specials"
+ },
+ {
+  "id": "n-0114",
+  "dealer_id": "d-austin-08",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 652.96,
+   "due_at_signing": 2000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 30640,
+   "apr": 4.49
+  },
+  "true_cost": {
+   "monthly_all_in": 751.23,
+   "total": 32756,
+   "breakdown": {
+    "payments": 31342,
+    "due_at_signing": 2000,
+    "tax": 1915,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32820
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Priced $445 over MSRP",
+   "4.49% APR is from a credit union; you must qualify and join",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.49% APR for 48 months with $2,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:32:00-08:00"
+  },
+  "rank": 82,
+  "rank_in_trim": 21,
+  "source_url": "https://example.com/grackleford-car-company/specials"
+ },
+ {
+  "id": "n-0038",
+  "dealer_id": "d-austin-16",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 648.64,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 37380,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 756.66,
+   "total": 40263,
+   "breakdown": {
+    "payments": 38918,
+    "due_at_signing": 3000,
+    "tax": 2336,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39981
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $800 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:55:00-08:00"
+  },
+  "rank": 83,
+  "rank_in_trim": 12,
+  "source_url": "https://example.com/stonetanager-auto-plaza/specials"
+ },
+ {
+  "id": "n-0049",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36100,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 668.95,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 36610,
+   "apr": 5.99
+  },
+  "true_cost": {
+   "monthly_all_in": 757.19,
+   "total": 40291,
+   "breakdown": {
+    "payments": 40137,
+    "due_at_signing": 2000,
+    "tax": 2288,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39163
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $930 more than the loyalty-only price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 SE excludes tax, title, license and $150 documentary fee. 5.99% APR for 60 months with $2,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:44:00-08:00"
+  },
+  "rank": 84,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0055",
+  "dealer_id": "d-austin-10",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 672.77,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 37230,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 761.72,
+   "total": 40532,
+   "breakdown": {
+    "payments": 40366,
+    "due_at_signing": 2000,
+    "tax": 2327,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39822
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 5.49% APR for 60 months with $2,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:40:00-08:00"
+  },
+  "rank": 85,
+  "rank_in_trim": 13,
+  "source_url": "https://example.com/mockingmesa-auto-group/specials"
+ },
+ {
+  "id": "n-0078",
+  "dealer_id": "d-austin-03",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 662.9,
+   "due_at_signing": 2000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 29760,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 763.01,
+   "total": 33270,
+   "breakdown": {
+    "payments": 31819,
+    "due_at_signing": 2000,
+    "tax": 1997,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34217
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": true,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Requires $2,195 of dealer add-ons",
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 2.99% APR for 48 months with $2,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price does not include required dealer-installed protection package.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:32:00-08:00"
+  },
+  "rank": 86,
+  "rank_in_trim": 22,
+  "source_url": "https://example.com/mesquitelark-auto-group/specials"
+ },
+ {
+  "id": "n-0037",
+  "dealer_id": "d-austin-13",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 622.47,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 30510,
+   "apr": 5.99
+  },
+  "true_cost": {
+   "monthly_all_in": 766.54,
+   "total": 33424,
+   "breakdown": {
+    "payments": 29878,
+    "due_at_signing": 4000,
+    "tax": 1907,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32682
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Priced $315 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 5.99% APR for 48 months with $4,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:57:00-08:00"
+  },
+  "rank": 87,
+  "rank_in_trim": 23,
+  "source_url": "https://example.com/sunquarry-motors/specials"
+ },
+ {
+  "id": "n-0115",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 38040,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 769.99,
+   "total": 40972,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 38040,
+    "tax": 2378,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 40683
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Priced $490 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:50:00-08:00"
+  },
+  "rank": 88,
+  "rank_in_trim": 14,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0081",
+  "dealer_id": "d-austin-16",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 604.14,
+   "due_at_signing": 5000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 31630,
+   "apr": 4.24
+  },
+  "true_cost": {
+   "monthly_all_in": 772.83,
+   "total": 33698,
+   "breakdown": {
+    "payments": 28999,
+    "due_at_signing": 5000,
+    "tax": 1977,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33872
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": true,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "4.24% APR is from a credit union; you must qualify and join",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.24% APR for 48 months with $5,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:26:00-08:00"
+  },
+  "rank": 89,
+  "rank_in_trim": 20,
+  "source_url": "https://example.com/stonetanager-auto-plaza/specials"
+ },
+ {
+  "id": "n-0103",
+  "dealer_id": "d-austin-03",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XSE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36795,
+   "mileage": null,
+   "vin": "DEMOW786BMDGW6HGG",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 38240,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 773.99,
+   "total": 41185,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 38240,
+    "tax": 2390,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 40895
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "Priced $1,445 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry XSE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:19:00-08:00"
+  },
+  "rank": 90,
+  "rank_in_trim": 4,
+  "source_url": "https://example.com/mesquitelark-auto-group/specials"
+ },
+ {
+  "id": "n-0098",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 680.72,
+   "due_at_signing": 2000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 32760,
+   "apr": 2.99
+  },
+  "true_cost": {
+   "monthly_all_in": 781.9,
+   "total": 34094,
+   "breakdown": {
+    "payments": 32674,
+    "due_at_signing": 2000,
+    "tax": 2048,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35073
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "2.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 2.99% APR for 48 months with $2,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:32:00-08:00"
+  },
+  "rank": 91,
+  "rank_in_trim": 21,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0058",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": "DEMOLHW66XVHZC2EJ",
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 637.73,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 32250,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 784.23,
+   "total": 34196,
+   "breakdown": {
+    "payments": 30611,
+    "due_at_signing": 4000,
+    "tax": 2016,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34531
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Only one car (one VIN) at this price",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 3.99% APR for 48 months with $4,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:39:00-08:00"
+  },
+  "rank": 92,
+  "rank_in_trim": 17,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0071",
+  "dealer_id": "d-austin-15",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 670.48,
+   "due_at_signing": 3000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 32120,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 793.73,
+   "total": 34610,
+   "breakdown": {
+    "payments": 32183,
+    "due_at_signing": 3000,
+    "tax": 2008,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34393
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 4.99% APR for 48 months with $3,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:37:00-08:00"
+  },
+  "rank": 93,
+  "rank_in_trim": 18,
+  "source_url": "https://example.com/yuccaforge-car-company/specials"
+ },
+ {
+  "id": "n-0010",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": "DEMOYS704N138WBGC",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 681.44,
+   "due_at_signing": 5000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 33740,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 852.83,
+   "total": 37187,
+   "breakdown": {
+    "payments": 32709,
+    "due_at_signing": 5000,
+    "tax": 2109,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 36114
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $630 more than the loyalty-only price",
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 48 months with $5,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:40:00-08:00"
+  },
+  "rank": 94,
+  "rank_in_trim": 22,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0082",
+  "dealer_id": "d-austin-03",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36100,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 718.37,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 35200,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 868.77,
+   "total": 37882,
+   "breakdown": {
+    "payments": 34482,
+    "due_at_signing": 4000,
+    "tax": 2200,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37665
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 SE excludes tax, title, license and $150 documentary fee. 4.99% APR for 48 months with $4,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:42:00-08:00"
+  },
+  "rank": 95,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/mesquitelark-auto-group/specials"
+ },
+ {
+  "id": "n-0093",
+  "dealer_id": "d-austin-11",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "Limited",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 44750,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 44380,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 896.59,
+   "total": 47709,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 44380,
+    "tax": 2774,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 47419
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2027 RAV4 Limited excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:33:00-08:00"
+  },
+  "rank": 96,
+  "rank_in_trim": 1,
+  "source_url": "https://example.com/flintagave-car-company/specials"
+ },
+ {
+  "id": "n-0109",
+  "dealer_id": "d-austin-10",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 730.99,
+   "due_at_signing": 5000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 35830,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 905.17,
+   "total": 39469,
+   "breakdown": {
+    "payments": 35088,
+    "due_at_signing": 5000,
+    "tax": 2239,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38334
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Terms changed since the previous check; confirm with the dealer",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 6.49% APR for 48 months with $5,000 down on approved credit. Photos are for illustration only.",
+  "verified": {
+   "status": "changed",
+   "checked_at": "2026-12-22T10:02:00-08:00"
+  },
+  "rank": 97,
+  "rank_in_trim": 15,
+  "source_url": "https://example.com/mockingmesa-auto-group/specials"
+ },
+ {
+  "id": "n-0024",
+  "dealer_id": "d-austin-06",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XSE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36795,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 790.98,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 37360,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 944.17,
+   "total": 41169,
+   "breakdown": {
+    "payments": 37967,
+    "due_at_signing": 4000,
+    "tax": 2335,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39960
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Open to anyone; $630 more than the loyalty-only price",
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry XSE excludes tax, title, license and $150 documentary fee. 6.49% APR for 48 months with $4,000 down on approved credit. Subject to prior sale.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:00:00-08:00"
+  },
+  "rank": 98,
+  "rank_in_trim": 5,
+  "source_url": "https://example.com/limewren-auto-center/specials"
+ },
+ {
+  "id": "n-0112",
+  "dealer_id": "d-austin-02",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "Limited",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 44750,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 944.86,
+   "due_at_signing": 3000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 42850,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 1082.34,
+   "total": 47194,
+   "breakdown": {
+    "payments": 45353,
+    "due_at_signing": 3000,
+    "tax": 2678,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 45793
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 RAV4 Limited excludes tax, title, license and $150 documentary fee. 6.49% APR for 48 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:06:00-08:00"
+  },
+  "rank": 99,
+  "rank_in_trim": 2,
+  "source_url": "https://example.com/pecanspire-car-company/specials"
+ },
+ {
+  "id": "n-0086",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 439.72,
+   "due_at_signing": 5000,
+   "term_months": 72,
+   "miles_per_year": null,
+   "sale_price": 31540,
+   "apr": 5.99
+  },
+  "true_cost": {
+   "monthly_all_in": 559.63,
+   "total": 34894,
+   "breakdown": {
+    "payments": 31660,
+    "due_at_signing": 5000,
+    "tax": 1971,
+    "fees": 150,
+    "registration": 525,
+    "registration_years": 6,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 33776
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $910 higher (about $15/mo more)",
+   "Car is still in transit; you may need a deposit to hold it",
+   "72-month loan: lower payment, but more interest",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 5.99% APR for 72 months with $5,000 down on approved credit. Photos are for illustration only. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:41:00-08:00"
+  },
+  "rank": 100,
+  "rank_in_trim": 19,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0041",
+  "dealer_id": "d-austin-12",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 508.27,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 29940,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 608.13,
+   "total": 32360,
+   "breakdown": {
+    "payments": 30496,
+    "due_at_signing": 3000,
+    "tax": 1871,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32076
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $950 higher (about $18/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:08:00-08:00"
+  },
+  "rank": 101,
+  "rank_in_trim": 24,
+  "source_url": "https://example.com/burrowoak-motors/specials"
+ },
+ {
+  "id": "n-0096",
+  "dealer_id": "d-austin-13",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 512.8,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30180,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 612.92,
+   "total": 32615,
+   "breakdown": {
+    "payments": 30768,
+    "due_at_signing": 3000,
+    "tax": 1886,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32331
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $800 higher (about $15/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:15:00-08:00"
+  },
+  "rank": 102,
+  "rank_in_trim": 25,
+  "source_url": "https://example.com/sunquarry-motors/specials"
+ },
+ {
+  "id": "n-0072",
+  "dealer_id": "d-austin-12",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 519.59,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30540,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 620.11,
+   "total": 32997,
+   "breakdown": {
+    "payments": 31175,
+    "due_at_signing": 3000,
+    "tax": 1909,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32714
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $800 higher (about $15/mo more)",
+   "Priced $345 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:47:00-08:00"
+  },
+  "rank": 103,
+  "rank_in_trim": 26,
+  "source_url": "https://example.com/burrowoak-motors/specials"
+ },
+ {
+  "id": "n-0001",
+  "dealer_id": "d-austin-09",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 32495,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 520.34,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30580,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 620.91,
+   "total": 33040,
+   "breakdown": {
+    "payments": 31221,
+    "due_at_signing": 3000,
+    "tax": 1911,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32756
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $950 higher (about $18/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry SE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:54:00-08:00"
+  },
+  "rank": 104,
+  "rank_in_trim": 20,
+  "source_url": "https://example.com/yauponvale-auto-mall/specials"
+ },
+ {
+  "id": "n-0065",
+  "dealer_id": "d-austin-09",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 548.5,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30040,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 629.53,
+   "total": 33498,
+   "breakdown": {
+    "payments": 32910,
+    "due_at_signing": 2000,
+    "tax": 1878,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32183
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $610 higher (about $12/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 60 months with $2,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:14:00-08:00"
+  },
+  "rank": 105,
+  "rank_in_trim": 27,
+  "source_url": "https://example.com/yauponvale-auto-mall/specials"
+ },
+ {
+  "id": "n-0021",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 543.34,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32510,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 646.08,
+   "total": 34379,
+   "breakdown": {
+    "payments": 32600,
+    "due_at_signing": 3000,
+    "tax": 2032,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34807
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $980 higher (about $18/mo more)",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $3,000 down on approved credit. Photos are for illustration only. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:45:00-08:00"
+  },
+  "rank": 106,
+  "rank_in_trim": 23,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0083",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 548.83,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32090,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 651.05,
+   "total": 34644,
+   "breakdown": {
+    "payments": 32930,
+    "due_at_signing": 3000,
+    "tax": 2006,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34361
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $800 higher (about $15/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Photos are for illustration only. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:45:00-08:00"
+  },
+  "rank": 107,
+  "rank_in_trim": 24,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0015",
+  "dealer_id": "d-austin-08",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 570.4,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32980,
+   "apr": 3.99
+  },
+  "true_cost": {
+   "monthly_all_in": 654.79,
+   "total": 34842,
+   "breakdown": {
+    "payments": 34224,
+    "due_at_signing": 2000,
+    "tax": 2061,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35306
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $810 higher (about $15/mo more)",
+   "3.99% APR is for top credit tiers only",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 3.99% APR for 60 months with $2,000 down on approved credit. Subject to prior sale. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:31:00-08:00"
+  },
+  "rank": 108,
+  "rank_in_trim": 25,
+  "source_url": "https://example.com/grackleford-car-company/specials"
+ },
+ {
+  "id": "n-0009",
+  "dealer_id": "d-austin-06",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 556.75,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 32510,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 659.44,
+   "total": 35090,
+   "breakdown": {
+    "payments": 33405,
+    "due_at_signing": 3000,
+    "tax": 2032,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34807
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $950 higher (about $18/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:06:00-08:00"
+  },
+  "rank": 109,
+  "rank_in_trim": 26,
+  "source_url": "https://example.com/limewren-auto-center/specials"
+ },
+ {
+  "id": "n-0030",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 596.56,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 34620,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 701.56,
+   "total": 37331,
+   "breakdown": {
+    "payments": 35794,
+    "due_at_signing": 3000,
+    "tax": 2164,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37049
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $640 higher (about $12/mo more)",
+   "Priced $1,270 over MSRP",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:19:00-08:00"
+  },
+  "rank": 110,
+  "rank_in_trim": 27,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0100",
+  "dealer_id": "d-austin-18",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XLE",
+   "year": 2027,
+   "hybrid": true,
+   "msrp": 35700,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 560.72,
+   "due_at_signing": 5000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 34720,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 703.57,
+   "total": 37438,
+   "breakdown": {
+    "payments": 33643,
+    "due_at_signing": 5000,
+    "tax": 2170,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 37155
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $950 higher (about $18/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2027 Camry XLE excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $5,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:50:00-08:00"
+  },
+  "rank": 111,
+  "rank_in_trim": 9,
+  "source_url": "https://example.com/lanternmesa-auto-mall/specials"
+ },
+ {
+  "id": "n-0067",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36100,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 650.97,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35680,
+   "apr": 5.99
+  },
+  "true_cost": {
+   "monthly_all_in": 738.19,
+   "total": 39280,
+   "breakdown": {
+    "payments": 39058,
+    "due_at_signing": 2000,
+    "tax": 2230,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38175
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $930 higher (about $18/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 SE excludes tax, title, license and $150 documentary fee. 5.99% APR for 60 months with $2,000 down on approved credit. Subject to prior sale. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T10:44:00-08:00"
+  },
+  "rank": 112,
+  "rank_in_trim": 7,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0101",
+  "dealer_id": "d-austin-16",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 633.54,
+   "due_at_signing": 3000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 36580,
+   "apr": 4.99
+  },
+  "true_cost": {
+   "monthly_all_in": 740.69,
+   "total": 39413,
+   "breakdown": {
+    "payments": 38013,
+    "due_at_signing": 3000,
+    "tax": 2286,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39131
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $800 higher (about $15/mo more)",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. 4.99% APR for 60 months with $3,000 down on approved credit. Subject to prior sale. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:55:00-08:00"
+  },
+  "rank": 113,
+  "rank_in_trim": 16,
+  "source_url": "https://example.com/stonetanager-auto-plaza/specials"
+ },
+ {
+  "id": "n-0052",
+  "dealer_id": "d-austin-04",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": "DEMOYS704N138WBGC",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 666.5,
+   "due_at_signing": 5000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 33110,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 837.05,
+   "total": 36498,
+   "breakdown": {
+    "payments": 31992,
+    "due_at_signing": 5000,
+    "tax": 2069,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 35444
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $630 higher (about $15/mo more)",
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 6.49% APR for 48 months with $5,000 down on approved credit. In-stock units only; dealer not responsible for typographical errors. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:40:00-08:00"
+  },
+  "rank": 114,
+  "rank_in_trim": 28,
+  "source_url": "https://example.com/calichecrown-motors/specials"
+ },
+ {
+  "id": "n-0077",
+  "dealer_id": "d-austin-06",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "XSE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36795,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": 776.04,
+   "due_at_signing": 4000,
+   "term_months": 48,
+   "miles_per_year": null,
+   "sale_price": 36730,
+   "apr": 6.49
+  },
+  "true_cost": {
+   "monthly_all_in": 928.39,
+   "total": 40481,
+   "breakdown": {
+    "payments": 37250,
+    "due_at_signing": 4000,
+    "tax": 2296,
+    "fees": 150,
+    "registration": 361,
+    "registration_years": 4,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39291
+  },
+  "flags": {
+   "loyalty_required": true,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "Loyalty only: you must already own a Toyota. Without it the price is $630 higher (about $15/mo more)",
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry XSE excludes tax, title, license and $150 documentary fee. 6.49% APR for 48 months with $4,000 down on approved credit. Subject to prior sale. Price includes owner loyalty cash; proof of current Toyota ownership required.",
+  "verified": {
+   "status": "live",
+   "checked_at": "2026-12-22T11:00:00-08:00"
+  },
+  "rank": 115,
+  "rank_in_trim": 6,
+  "source_url": "https://example.com/limewren-auto-center/specials"
+ },
+ {
+  "id": "n-0007",
+  "dealer_id": "d-austin-16",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "SE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 36100,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 35560,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 720.47,
+   "total": 38337,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 35560,
+    "tax": 2223,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 38048
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2026-12-16",
+   "stale": true,
+   "expired": true
+  },
+  "catches": [
+   "The dealer page says this offer expired on 2026-12-16",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 SE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors. Offer expires 2026-12-16.",
+  "verified": {
+   "status": "unverified",
+   "checked_at": "2026-12-22T11:31:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/stonetanager-auto-plaza/specials"
+ },
+ {
+  "id": "n-0027",
+  "dealer_id": "d-austin-17",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 33350,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": 571.18,
+   "due_at_signing": 2000,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 31910,
+   "apr": 5.49
+  },
+  "true_cost": {
+   "monthly_all_in": 654.3,
+   "total": 34816,
+   "breakdown": {
+    "payments": 34271,
+    "due_at_signing": 2000,
+    "tax": 1994,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 34169
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2026-12-11",
+   "stale": true,
+   "expired": true
+  },
+  "catches": [
+   "The dealer page says this offer expired on 2026-12-11",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 LE excludes tax, title, license and $150 documentary fee. 5.49% APR for 60 months with $2,000 down on approved credit. Subject to prior sale. Offer expires 2026-12-11.",
+  "verified": {
+   "status": "unverified",
+   "checked_at": "2026-12-22T11:57:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/pricklefinch-motors/specials"
+ },
+ {
+  "id": "n-0047",
+  "dealer_id": "d-austin-10",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": "DEMOW085W6WCLR2JD",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 36600,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 741.24,
+   "total": 39442,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 36600,
+    "tax": 2288,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39153
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "No longer on the dealer site at the last check",
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Subject to prior sale.",
+  "verified": {
+   "status": "gone",
+   "checked_at": "2026-12-22T11:54:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/mockingmesa-auto-group/specials"
+ },
+ {
+  "id": "n-0048",
+  "dealer_id": "d-austin-05",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "RAV4",
+   "body": "suv",
+   "trim": "XLE Premium",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 37550,
+   "mileage": null,
+   "vin": "DEMO922SVMH5MYCRH",
+   "image_hint": "suv"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 36900,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 747.23,
+   "total": 39761,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 36900,
+    "tax": 2306,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 39471
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": true,
+   "in_transit": false,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-04",
+   "stale": false
+  },
+  "catches": [
+   "No longer on the dealer site at the last check",
+   "Only one car (one VIN) at this price",
+   "$150 documentary fee, tax and registration are not in the advertised price",
+   "Read from a banner image; confirm the numbers"
+  ],
+  "fine_print": "Sale price on new 2026 RAV4 XLE Premium excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. Photos are for illustration only.",
+  "verified": {
+   "status": "gone",
+   "checked_at": "2026-12-22T11:05:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/agavemont-auto-plaza/specials"
+ },
+ {
+  "id": "n-0097",
+  "dealer_id": "d-austin-02",
+  "mode": "new",
+  "vehicle": {
+   "make": "Toyota",
+   "model": "Camry",
+   "body": "sedan",
+   "trim": "LE",
+   "year": 2026,
+   "hybrid": true,
+   "msrp": 30195,
+   "mileage": null,
+   "vin": null,
+   "image_hint": "sedan"
+  },
+  "price": {
+   "monthly": null,
+   "due_at_signing": null,
+   "term_months": 60,
+   "miles_per_year": null,
+   "sale_price": 30160,
+   "apr": null
+  },
+  "true_cost": {
+   "monthly_all_in": 612.65,
+   "total": 32600,
+   "breakdown": {
+    "payments": 0,
+    "due_at_signing": 30160,
+    "tax": 1885,
+    "fees": 150,
+    "registration": 443,
+    "registration_years": 5,
+    "mileage_penalty": 0
+   },
+   "out_the_door": 32310
+  },
+  "flags": {
+   "loyalty_required": false,
+   "single_vin": false,
+   "in_transit": true,
+   "addons_required": false,
+   "credit_union_lender": false,
+   "expires": "2027-01-31",
+   "stale": false
+  },
+  "catches": [
+   "No longer on the dealer site at the last check",
+   "Car is still in transit; you may need a deposit to hold it",
+   "$150 documentary fee, tax and registration are not in the advertised price"
+  ],
+  "fine_print": "Sale price on new 2026 Camry LE excludes tax, title, license and $150 documentary fee. Cash price; financing may change the price. In-stock units only; dealer not responsible for typographical errors.",
+  "verified": {
+   "status": "gone",
+   "checked_at": "2026-12-22T11:55:00-08:00"
+  },
+  "rank": null,
+  "rank_in_trim": null,
+  "source_url": "https://example.com/pecanspire-car-company/specials"
+ }
+]

@@ -1,0 +1,85 @@
+[
+ {
+  "id": "c-1",
+  "question": "Which Accord deal is the best value?",
+  "answer": "The lowest true cost on an Accord is a 2026 Accord LX at Fogwren Motorworks (San Francisco): $159/mo, $1,999 due at signing, 24 months, 5,000 mi/yr, about $383/mo all-in. It has strings (only 5,000 miles a year). If you want one without loyalty, add-on, single-car or low-mileage strings, take the 2026 Accord LX at Copperfern Auto Center (South San Francisco): $239/mo, $2,499 due at signing, 39 months, 10,000 mi/yr, about $392/mo.",
+  "offer_ids": [
+   "o-0218",
+   "o-0011"
+  ]
+ },
+ {
+  "id": "c-2",
+  "question": "What's the catch with the $99 offer?",
+  "answer": "It needs $6,999 at signing and applies to one specific car. Over 36 months, with tax, fees and registration, it works out to about $367/mo, not $99. It ranks #26 of 248 live offers.",
+  "offer_ids": [
+   "o-0206"
+  ]
+ },
+ {
+  "id": "c-3",
+  "question": "Is the Sport worth $20 more than the LX?",
+  "answer": "Comparing the cheapest no-strings Civic of each: LX $330/mo all-in at Bramblepeak Motors (Vallejo), Sport $346/mo at Otterbend Motorworks (San Leandro), a real gap of $16/mo. For about $20 or less, yes: the Sport adds bigger wheels and sportier styling and seats.",
+  "offer_ids": [
+   "o-0137",
+   "o-0180"
+  ]
+ },
+ {
+  "id": "c-4",
+  "question": "Which deals need loyalty?",
+  "answer": "38 live offers are loyalty-only (you must already lease or own a Honda). The cheapest three: 2026 Civic LX at Saltcairn Motorworks (Palo Alto), $331/mo; 2026 Civic LX at Glasswillow Motorworks (Hayward), $335/mo; 2026 Civic LX at Starlingford Motors (Dublin), $346/mo. Each has a version open to anyone at the same dealer for $10 to $20 more a month.",
+  "offer_ids": [
+   "o-0204",
+   "o-0150",
+   "o-0025"
+  ]
+ },
+ {
+  "id": "c-5",
+  "question": "What's the cheapest deal with no strings attached?",
+  "answer": "A 2026 Civic LX at Bramblepeak Motors (Vallejo): $209/mo, $1,499 due at signing, 36 months, 10,000 mi/yr, about $330/mo all-in. No loyalty, add-ons, credit-union requirement, single-car limit or reduced mileage. Check the fine print for the acquisition fee.",
+  "offer_ids": [
+   "o-0137"
+  ]
+ },
+ {
+  "id": "c-6",
+  "question": "I drive about 10,000 miles a year. Are the 5,000-mile leases a good idea?",
+  "answer": "Usually not. There are 28 of them live. The cheapest, a 2026 Civic Sport at Brinecrest Motors (Berkeley), shows $179/mo, but driving 10,000 miles would add about $3,000 in mileage charges. With that included it is $358/mo, compared with $330/mo for the best no-strings 10,000-mile offer.",
+  "offer_ids": [
+   "o-0250",
+   "o-0137"
+  ]
+ },
+ {
+  "id": "c-7",
+  "question": "What if I don't want to pay much up front?",
+  "answer": "With under $2,000 at signing and no strings, look at the 2026 Civic LX at Bramblepeak Motors (Vallejo): $209/mo, $1,499 due at signing, 36 months, 10,000 mi/yr, about $330/mo all-in.",
+  "offer_ids": [
+   "o-0137"
+  ]
+ },
+ {
+  "id": "c-8",
+  "question": "What changed since the last check, and did you miss anything?",
+  "answer": "9 offers changed terms, 7 disappeared and 5 are still posted although the page says they expired. Gone and expired ones are left out of the ranking. I could not read Sagebeacon Auto Plaza because the site blocks automated visits, so check it yourself.",
+  "offer_ids": [
+   "o-0010",
+   "o-0028",
+   "o-0022"
+  ]
+ },
+ {
+  "id": "c-9",
+  "question": "Are these leases?",
+  "answer": "Each offer shows its own kind: a lease, or a new or used purchase. In a lease search every offer is a lease: you pay monthly for a set number of months and miles, then return the car. A buy-new or used search shows sale prices and loan payments instead. A search open to both shows both, ranked together by true monthly cost.",
+  "offer_ids": []
+ },
+ {
+  "id": "c-10",
+  "question": "What's due at signing?",
+  "answer": "Due at signing is the money you pay on the day you sign: usually the first month's payment, fees and taxes, plus any down payment, so it is more than just the down payment. Each offer lists its own due-at-signing amount, and the true monthly cost spreads it over the months you'd have the car.",
+  "offer_ids": []
+ }
+]

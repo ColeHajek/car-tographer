@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Car-tographer: maps car deals by true cost (demo)</title>
+<meta name="description" content="Car-tographer maps car deals by true cost. Agents read dealer websites, then rank lease, new and used offers by what you would really pay each month, catches spelled out. Demo with fictional dealers." />
+<meta name="application-name" content="Car-tographer" />
+<meta name="theme-color" content="#0D141B" />
+<meta property="og:title" content="Car-tographer: maps car deals by true cost" />
+<meta property="og:description" content="Agents read dealer websites and rank car deals by what you would really pay each month. Demo with fictional dealers." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230D141B'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%237FD3DC'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23D7707A' stroke-width='2' stroke-dasharray='3 4'/%3E%3C/svg%3E" />
+<script src="./theme-init.js"></script>
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/search" aria-label="Car-tographer home">
+    <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="5" fill="var(--accent)"/><circle cx="16" cy="16" r="12" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 4"/></svg>
+    <span>Car-tographer</span><span class="pill demo" data-tip="The hosted site shows example searches (simulated, or built from real ads) with fictional dealer names. Real searches run on your own computer.">demo</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/search" data-nav="search">Search</a>
+    <a href="#/run" data-nav="run">Live run</a>
+    <a href="#/results" data-nav="results">Results</a>
+    <a href="#/compare" data-nav="compare">Compare <span class="count" id="cmpCount" hidden></span></a>
+    <a href="#/how" data-nav="how">How it works</a>
+  </nav>
+  <div class="top-actions">
+    <button class="kbd-btn" id="openPalette" data-tip="Command palette: jump anywhere, open any offer">
+      <span>Search commands</span><kbd>Ctrl</kbd><kbd>K</kbd>
+    </button>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle light or dark mode" data-tip="Light / dark mode (T)">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+<div class="shell">
+<div class="content">
+<main id="view" tabindex="-1"></main>
+<footer class="foot">
+  <p class="foot-links" id="footLinks"></p>
+  <p>Car-tographer maps car deals by true cost; an independent, open-source project. <strong>The example results use fictional dealer names and are not offers from real dealers. The map shows real dealer locations from public directories (sources and removal: <a class="dealers-doc" href="docs/DEALERS.md">docs/DEALERS.md</a>); none of the example offers come from the dealers you pick.</strong> Not affiliated with any manufacturer or dealer. Not affiliated with Anthropic; trademarks belong to their owners. Estimates only; not financial, legal or tax advice. Verify every offer with the dealer. If you run it yourself, follow each site's terms and robots.txt. Provided as is, use at your own risk. <a href="#/disclaimer">Full disclaimer</a> · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors. · Press <kbd>?</kbd> for keyboard shortcuts.</p>
+</footer>
+</div>
+<aside class="chat" id="chat" aria-label="Ask about these deals">
+  <div class="chat-head" id="chatHead">
+    <span class="chat-icon" aria-hidden="true">&#x25C9;</span>
+    <div class="chat-title"><b>Ask your AI</b><span id="chatCtx" class="chat-ctx"></span></div>
+    <button class="icon-btn" id="chatToggle" aria-controls="chatBody" aria-expanded="true" aria-label="Collapse chat" data-tip="Show / hide the chat (A to ask)">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <p class="chat-note" id="chatNote">Ask anything about the offers on screen. In this hosted demo the answers are pre-written; run it locally and your AI answers anything.</p>
+    <div class="chat-sugg" id="chatSugg" aria-label="Suggested questions"></div>
+    <div class="chat-log" id="chatLog" aria-live="polite"></div>
+    <form class="chat-bar" id="chatForm">
+      <label class="sr" for="chatInput">Ask about these deals</label>
+      <input id="chatInput" autocomplete="off" placeholder="Is the higher trim worth it?" />
+      <button type="submit" class="send" aria-label="Send question">&#x203A;</button>
+    </form>
+  </div>
+</aside>
+</div>
+
+<div class="overlay" id="palette" hidden>
+  <div class="palette" role="dialog" aria-modal="true" aria-label="Command palette">
+    <input id="paletteInput" aria-label="Search commands, offers and dealers" placeholder="Type a command or search offers, dealers, trims..." autocomplete="off" role="combobox" aria-controls="paletteList" aria-expanded="true" />
+    <ul id="paletteList" role="listbox"></ul>
+    <div class="palette-foot"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</div>
+<div class="overlay" id="help" hidden>
+  <div class="palette help" role="dialog" aria-modal="true" aria-label="Keyboard shortcuts">
+    <h2>Keyboard shortcuts</h2>
+    <dl class="keys">
+      <dt><kbd>Ctrl</kbd><kbd>K</kbd></dt><dd>Command palette</dd>
+      <dt><kbd>/</kbd></dt><dd>Filter offers</dd>
+      <dt><kbd>J</kbd> / <kbd>K</kbd></dt><dd>Next / previous offer</dd>
+      <dt><kbd>Enter</kbd></dt><dd>Open offer detail</dd>
+      <dt><kbd>X</kbd></dt><dd>Add / remove offer from compare</dd>
+      <dt><kbd>C</kbd></dt><dd>Open compare</dd>
+      <dt><kbd>A</kbd></dt><dd>Ask a question (chat)</dd>
+      <dt><kbd>T</kbd></dt><dd>Light / dark mode</dd>
+      <dt><kbd>S</kbd> / <kbd>Esc</kbd></dt><dd>Skip the replay / close panels</dd>
+      <dt><kbd>G</kbd> then <kbd>S</kbd>/<kbd>R</kbd>/<kbd>H</kbd></dt><dd>Go to Search / Results / How it works</dd>
+    </dl>
+    <label class="check keys-toggle"><input type="checkbox" id="keysToggle" checked/> Single-key shortcuts on (turn off if you use speech input or press keys by accident)</label>
+    <button class="btn" data-close>Close</button>
+  </div>
+</div>
+<div id="tip" role="tooltip" hidden></div>
+<div id="tipLive" class="sr" aria-live="polite"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

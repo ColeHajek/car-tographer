@@ -1,0 +1,5 @@
+# Extra domains Car-tographer must never open, one per line (subdomains included). Edit freely.
+# This ADDS to the built-in list in browser/policy.mjs (Facebook, Craigslist, Zillow, Apartments.com/CoStar, Amazon,
+# eBay, Cars.com, Carvana, Kayak, Expedia, Best Buy and others), which always applies and cannot be removed here.
+# Example:
+# example-dealer-that-asked-not-to-be-crawled.com

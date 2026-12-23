@@ -34,7 +34,7 @@ export function resolveShim(cmdFile) {
   const hits = [...txt.matchAll(/"%(?:~?dp0)%?\\([^"%\r\n]+?\.(?:js|cjs|mjs|exe))"/gi)].map((m) => m[1]);
   const rel = hits.at(-1);
   if (!rel) return null;
-  const target = path.resolve(dir, rel);
+  const target = path.resolve(dir, ...rel.split(/[\\/]+/));          // the shim writes Windows separators
   if (!target.startsWith(dir + path.sep) || !fs.existsSync(target)) return null;   // must stay beside the shim
   return /\.exe$/i.test(target) ? { file: target, pre: [] } : { file: process.execPath, pre: [target] };
 }
